@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["rawl failure ", "lv failure ", "lv failure ", "lv fail ", "cabinet "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

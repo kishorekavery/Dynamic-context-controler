@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <!-- Google tag (gtag.js)
+     <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8XD047HE5"></script>
+     <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+ 
+     gtag('config', 'G-T8XD047HE5');
+     </script> -->
+     
+     <title>Dost Chatbot | Zero code framework </title>
+     <link rel="shortcut icon" href="static/images/logo_icon.png?4">
+
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cogxta - 404 not found">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="static/assets/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="static/assets/bootstrap-icons.css"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="static/assets/all.min.css">
+    <link href="static/assets/css/themify-icons.css" rel="stylesheet" />
+    <link href="static/assets/css/flaticon-set.css" rel="stylesheet" />
+    <link href="static/assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="static/assets/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="static/assets/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="static/assets/css/animate.css" rel="stylesheet" />
+    <link href="static/assets/css/bootsnav.css" rel="stylesheet" />
+    <link href="static/assets/style.css" rel="stylesheet">
+    <link href="static/assets/css/responsive.css" rel="stylesheet" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="static/assets/js/html5/html5shiv.min.js"></script>
+      <script src="static/assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- ========== Google Fonts ========== -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700;800&display=swap" rel="stylesheet"> -->
+    
+    
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> -->
+    
+    <!-- <link rel="stylesheet" href="static/assetsv1/css/chat.css"> -->
+    <script type="application/ld+json">{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		"name": "Zero Code chatbot platform",
+		"url": "https://cogxta.com",
+		"logo": "https://cogxta.com/chatUI/logo_black.png?4",
+        "description": "cogxta.ai is a smart chatbot framework with adaptive intelligence and domain agnostic learning architecture to train Q&A data, documents and conversational data."
+    }</script>
+
+</head>
+
+<body class="dark-layout">
+
+    <!-- Preloader Start -->
+    <div class="se-pre-con"></div>
+    <!-- Preloader Ends -->
+
+    
+    <header id="home">
+        {% include "header.html" %}
+    </header>
+    <!-- End Header -->
+  
+
+    <!-- Start Our About -->
+    <div class="about-area pb-5 text-center bg-gray" style="position: relative; top:90px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="about-items">
+                        <div class="row">
+                                <div class="center-tabs w-100">
+                                    <ul id="tabs" class="nav nav-tabs">
+                                        <li class="nav-item">
+                                            <a href="" data-target="#tab1" data-toggle="tab" class="active nav-link">Get Started</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="" data-target="#tab2" data-toggle="tab" class="nav-link">Build Schema</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="" data-target="#tab3" data-toggle="tab" class="nav-link">Manage Bots</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a href="" data-target="#tab4" data-toggle="tab" class="nav-link">Test Bots</a>
+                                        </li>
+                                       
+                                    </ul>
+                                    <div id="tabsContent" class="tab-content wow fadeInUp" data-wow-delay="0.5s">
+                                        <div id="tab1" class="tab-pane fade active show w-100">
+                                            <div class="row">
+                                                <div class="col-lg-8 col-md-12 info">
+                                                    <h3>Configure, Train and Deploy intelligent chatbots in minutes with zero coding
+                                                        efforts.</h3>
+                                                    <p class="stage">1. Login here</p>
+                                                    <p class="stage">2. Decide a persona for your Bot such as HealthBot, TechSupport ...etc. And, collect relevant data for training as follows:
+                                                     </p>
+                                                     <div class="card mb-4" style="background-color: transparent;border-color: #fff;">
+                                                        <div class="card-body">
+                                                            <div>
+                                                                <p>
+                                                                    I) <a style="color: yellowgreen;">Q&A data</a> - Use .txt file to train. Each question and answer pair formatted as <b>" question <> answer || "</b>
+                                                                </p>
+                                                                
+                                                                <p>II) <a style="color: yellowgreen;">Complex Conversation</a> - Use our <b>Schema Builder</b> and download json files to train.
+                                                                You can configure for fulfilment such as trigger automations, call external APIs and display images in conversation.  
+                                                                Refer <a href="static/references/Schema_Guide/PowerPoint Presentation.pdf" class="text-primary">Developer Guide</a> for support.
+                                                                </p>
+                                                                <p class="mb-0">III) <a style="color: yellowgreen;">Document Search</a> - You can use any pdf to train and search for documents at page level. 
+                                                                    </p>
+                                                            </div>
+                                                        </div>
+                                                     </div>
+                                                    <p class="stage">3. Create New Bot in Portal and train with .txt / .json / .pdf File</p>
+                                                    <p class="stage">4. Use our Chat interface to talk to the bot</p>
+                                                    <p class="stage mb-0">5. To integrate with your application, refer API Details <a href="/api" target="_blank" class="text-primary">API Reference</a></p>
+                                                </div>
+                                                <div class="col-lg-4 col-md-12 thumb position-relative">
+                                                    <img src="static/images/robot-assistant.png" style="width:50px;">
+                                                    <h3>Welcome to DOST</h3>
+                                                    <a class="nav-link fs-6 text signinlink btn circle btn-md btn-gradient wow fadeInUp px-5 py-2" href="javascript:;" data-bs-toggle="modal"
+                                                        data-bs-target="#loginModal">Login</a>
+                                                    <div class="nav-item dropdown fs-6 pb-5" id="ustatus">
+                                                        <a href="#" id="user_mail" class="nav-link dropdown-toggle ustatus btn btn-outline-primary px-4 py-2" data-bs-toggle="dropdown" style="border-color: #fff;"></a>
+                                                        <div class="bg-dark mt-2">
+                                                            <a href="javascript:;" class="" onclick="signout();">Signout</a>
+                                                        </div>
+                                                    </div>
+                                                     <img src="static/assets/img/illustration/9.png" class="mt-4" alt="Thumb">
+                                                </div>
+                                            </div>
+                                        </div>
+        
+                                        <div id="tab2" class="tab-pane fade w-100">
+                                            <div class="row align-center">
+                                                <div class="col-lg-12 col-md-12 info">
+                                                    <div class="row d-flex align-items-center">
+                                                        <h4 class="col-12 col-lg-4">DC2 Schema Builder</h4>
+                                                        <div class="col-12 col-lg-8 form-group d-flex align-items-center">
+                                                            <label class="form-label m-0 me-3"><h6>Upload to Modify Schema:</h6></label>
+                                                            <input type="file" class="form-control w-50" id="schema_upload" style="min-height: inherit;" />
+                                                        </div>
+                                                    </div>
+                                                    <p><a href="" class="text-primary" target="_blank">
+                                                        <span class="fa fa-sticky-note me-3"></span><b>View Developer Guide</b></a> &nbsp; | &nbsp; For support: <a href="mailto: connect@cogxta.com">connect@cogxta.com</a> </p>
+                                                    <div class="card border-0">
+                                                        <div class="card-header btn-gradient py-2">
+                                                            <h6 class="m-0 text-center text-light">Schema Level Configurations</h6>
+                                                        </div>
+                                                        <div class="card-body text-dark">
+                                                            <div class="row">
+                                                                <div class="col-12 col-lg-5 mb-3">
+                                                                    <label class="form-label fw-semibold">Schema Name: <span class="text-danger">(No
+                                                                            spaces)</span></label>
+                                                                    <input id="schema_name" type="text" autocomplete="off" placeholder=""
+                                                                        class="form-control border-secondary">
+                                                                </div>
+                                                                <div class="col-12 col-lg-5 mb-3">
+                                                                    <label class="form-label fw-semibold">Invoke Intents: <span
+                                                                            class="text-danger">(seperate by ";")</span></label>
+                                                                    <input id="invoke_intents" type="text" autocomplete="off" placeholder=""
+                                                                        class="form-control border-secondary">
+                                                                </div>
+                                                                <div class="col-12 col-lg-2 mb-3">
+                                                                    <label class="form-label fw-semibold">Intent Type</label>
+                                                                    <select name="intent_type" id="intent_type" class="form-control border-secondary">
+                                                                        <option value="nil"></option>
+                                                                        <option value="primary">primary</option>
+                                                                        <option value="secondary">secondary</option>
+                                                                    </select>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div id="schema_div">
+                                
+                                                    </div>
+                                                    <div class="row mt-3">
+                                                        <div class="col-12 d-flex align-items-center justify-content-between">
+                                                            <div>
+                                                                <button onclick="add_step();" class="btn btn-sm btn-gradient wow fadeInUp">Add New Step</button>
+                                                                <button onclick="remove_step();" class="btn btn-sm btn-outline-primary"><i class="fa fa-times-circle me-2"></i>Remove Step</button>
+                                                            </div>
+                                                            <button onclick="save_schema();" class="btn btn-sm btn-gradient wow fadeInUp">Save Schema</button>
+                                                        </div>
+                                                    </div>
+                                                    
+                                                </div>
+                                                <div class="col-lg-1 col-md-12 thumb">
+                                                    <!-- <img src="static/assets/img/illustration/1.png" alt="Thumb" style="width:200px;"> -->
+                                                </div>
+                                                
+                                            </div>
+                                        </div>
+        
+                                        <div id="tab3" class="tab-pane fade w-100">
+                                            <div class="row align-center">
+                                                <div class="col-lg-12 col-md-12 info">
+                                                    <h4>Add / Choose a Bot</h4>
+                                                    <div style="padding-bottom:20px;">
+                                                        <a class="btn btn-sm circle btn-gradient" data-bs-toggle="modal" data-bs-target="#botModal">Add New Bot <i class="fa fa-plus"></i></a>
+                                                    </div>
+                                
+                                                
+                                                    <div class="botlist">
+                                                        <div class="row listbot">
+                                                            
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-0 col-md-12 thumb">
+                                                    <!-- <img src="static/assets/img/illustration/1.png" alt="Thumb"> -->
+                                                </div>
+                                            </div>
+                                        </div>
+        
+                                        <div id="tab4" class="tab-pane fade w-100">
+                                            <div class="row align-center">
+                                                <div class="col-lg-12 col-md-12 info">
+                                                    <h5>Choose the source you want to query, or let your Bot decide.</h5>
+                                                    <!-- chat settings -->
+                                                    <div class="row setsgroup">
+                                                        <div class="col-12 col-lg-2">
+                                                            <div class="form-check d-flex align-center">
+                                                                <input id="cb1" class="form-check-input" type="checkbox" checked value="Trained Schema" name="sources[]"
+                                                                    required>
+                                                                <label class="form-check-label m-0 ms-2 pt-1" for="flexCheckDefault2">
+                                                                    Trained Schema
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-12 col-lg-2">
+                                                            <div class="form-check d-flex align-center">
+                                                                <input class="form-check-input" type="checkbox" checked value="Q&A" name="sources[]" required>
+                                                                <label class="form-check-label m-0 ms-2 pt-1" for="flexCheckChecked2">
+                                                                    Q&A
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-12 col-lg-2">
+                                                            <div class="form-check d-flex align-center">
+                                                                <input class="form-check-input" type="checkbox" checked value="Documents" name="sources[]"
+                                                                    required>
+                                                                <label class="form-check-label m-0 ms-2 pt-1" for="flexCheckChecked2">
+                                                                    Documents
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-12 col-lg-2">
+                                                            <div class="form-check d-flex align-center">
+                                                                <input class="form-check-input" type="checkbox" checked value="Defects" name="sources[]" required>
+                                                                <label class="form-check-label m-0 ms-2 pt-1" for="flexCheckChecked2">
+                                                                    Defects
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                        <!-- <div class="col-12 col-lg-2">
+                                                            <div class="form-check d-flex align-center">
+                                                                <input class="form-check-input" type="checkbox" checked value="Web" name="sources[]"
+                                                                    required>
+                                                                <label class="form-check-label m-0 ms-2 pt-1" for="flexCheckChecked2">
+                                                                    Web
+                                                                </label>
+                                                            </div>
+                                                        </div> -->
+                                                    </div>
+                                        
+                                        
+                                                    <!-- Page Content  -->
+                                                    <div class="p-0 pt-3 section-list">
+                                                        <section>
+                                                            <div class="row">
+                                                                <div class="col-12">
+                                                                    <!-- <h5 class="fs-6 text-center fw-medium">Hybrid architecture for on-prim chatbot implementations with the power of Generative AI and unique conversational schema with Dynamic Context Controller (DC2).</h5> -->
+                                                                    <div id="knowledgeBotId" class="knowledgeBot position-relative shadow-sm"
+                                                                        style="display:none;">
+                                                                        <h5 class="px-3 py-2 m-0 chatbot_name btn-gradient" style="color: #f1f1f1;">Bot: <span>asasdas</span></h5>
+                                                                        <div class="chat_box fancyscroll chat_box_colors_a w-100 p-4" id="mainBody">
+                                                                            <div class="chat_message_wrapper ps-2">
+                                                                                <ul class="chat_message list-unstyled">
+                                                                                    <li>
+                                                                                        <div id="chatDescriptionId" class="wordBreak fs-5">
+                                                                                            <img src="static/images/robot-assistant.png" width="50px"
+                                                                                                style="margin-left: -12px;">
+                                                                                            Hello, I'm here to help you.
+                                                                                        </div>
+                                                                                        <span class="chat_message_time" id="spanId"></span>
+                                                                                    </li>
+                                                                                </ul>
+                                                                            </div>
+                                                                            <div id="chatListId"></div>
+                                                                        </div>
+                                        
+                                                                        <div class="chat_submit_box pt-4 px-4">
+                                                                            <form>
+                                                                                <div class="form-group">
+                                                                                    <div class="position-relative">
+                                                                                        <div>
+                                                                                            <textarea
+                                                                                                class="txtarea chatext border border-secondary py-2 px-3 w-100 fs-6"
+                                                                                                rows="1" id="sendMsgId" placeholder="Type a message"
+                                                                                                spellcheck="false"></textarea>
+                                                                                                <div class="row">
+                                                                                                    <div class="col-12 col-lg-9">
+                                                                                                        <b class="pe-3">Quick Help:</b>
+                                                                                                        <a href="javascript:;" class="fw-semibold text-primary m-0" onclick="cancelling();"><u>
+                                                                                                        Cancel this conversation</u></a>
+                                                                                                        <b class="text-primary">|</b>
+                                                                                                        <a href="javascript:;" class="fw-semibold text-primary m-0" onclick="correction();"><u>
+                                                                                                                Modify my response</u></a>
+                                                                                                    </div>
+                                                                                                    <div class="col-12 col-lg-3 d-flex align-items-center justify-content-end">
+                                                                                                        <p id="status" class="mb-0 me-3"></p> 
+                                                                                                        <img src='static/images/micon.jpg' id="startButton" style="height: 40px;"></img>
+                                                                                                        <img src='static/images/micoff.jpg' id="stopButton" style="display: none; height: 40px;"></img>
+                                                                                                        
+                                                                                                        <img id="loader" src="static/images/loader.gif" style="width: 100px; display: none; margin: auto;"></img> 
+                                                                                                        <!-- <span style="font-size: 11px;">Powered By Cogxta</span> -->
+                                                                                                    </div>
+                                                                                                </div>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </form>
+                                                                        </div>
+                                        
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </section>
+                                                </div>
+                                                <div class="col-lg-0 col-md-12 thumb">
+                                                    <!-- <img src="static/assets/img/illustration/4.png" alt="Thumb"> -->
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Our About -->
+
+    <!-- Start Services Area-->
+    <div class="modal fade" id="settingModal" tabindex="-1" aria-labelledby="settingModalLabel" aria-hidden="true">
+        <form name="chatsettings" method="post" id="chatsettings" class="chatsettings" onsubmit="return settingBot(event);" enctype="multipart/form-data">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header btn-gradient p-3 d-flex align-items-center">
+                        <h3 class="modal-title fs-5" id="settingModalLabel">Train your Bot</h3>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-dark fs-6">
+                        <div class="mb-3">
+                            <h5 class="text-success chatbot_name"><span></span></h5>
+                            <input type="hidden" class="form-control chatbot_input_name" name="botname" required="">
+                            <input type="hidden" class="form-control" name="domain" value="">
+                        </div>
+                        <hr class="border-dark mb-0" />
+                        <div class="bg-light py-3 px-2">
+                            <h6 class="m-0" style="color: black;">Train files: <i class="bi bi-files"></i> <small class="text-danger">(json
+                                    schema, Q&A text files ,pdf and image)</small></h6>
+                        </div>
+                        <hr class="border-dark mt-0" />
+                        <div class="col-12">
+                            <div class="bg-light p-3">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <input type="file" name="filename" id="filename" required=""></input>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Short Description</label>
+                            <textarea class="form-control" rows="2" name="description"></textarea>
+                        </div>
+
+                        <hr>
+                        <br>
+                        <!-- <div class="row">
+                            <div class="col-12 col-lg-12">
+                                <h3 style="color: black;">Ask a question from custom context</h3>
+                                <p style="color: black;">(paste a paragraph and just close this form. Do not refresh window.)</p>
+                                <div class="bg-light p-3">
+                                    <textarea id="ctx" class="form-control border text-start"
+                                        style="height: 150px !important;">
+
+                                    </textarea>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                    
+                    <div class="modal-footer">
+                        <button type="submit" id="setting_btn"
+                            class="btn btn-sm btn-gradient">
+                            <div class="spinner-border text-white spinner-border-sm login-spinner d-none" role="status">
+                                <!-- <span class="visually-hidden">Loading...</span> -->
+                            </div>
+                            <span>Save changes</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!-- <div class="modal fade" id="chatModal" tabindex="-1" aria-labelledby="chatModalLabel" aria-hidden="true"></div>
+        <form name="chatconfig" method="post" id="chatconfig" class="chatconfig" enctype="multipart/form-data">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="chatModalLabel">Chat Configurations</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-dark fs-6">
+                        <div class="mb-3">
+                            <h5 class="text-success chatbot_name"><span></span></h5>
+                        </div>
+                        <div class="setsgroup">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" checked value="Trained Schema" name="sources[]"
+                                    required>
+                                <label class="form-check-label" for="flexCheckDefault2">
+                                    Trained Schema
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" checked value="Q&A" name="sources[]" required>
+                                <label class="form-check-label" for="flexCheckChecked2">
+                                    Q&A
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" checked value="Documents" name="sources[]"
+                                    required>
+                                <label class="form-check-label" for="flexCheckChecked2">
+                                    Documents
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" checked value="Symptom Checker" name="sources[]" required>
+                                <label class="form-check-label" for="flexCheckChecked2">
+                                    Symptom Checker
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" checked value="Web References" name="sources[]"
+                                    required>
+                                <label class="form-check-label" for="flexCheckChecked2">
+                                    Web References
+                                </label>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div> -->
+
+    <!-- Admin -->
+    <div class="modal fade" id="botModal" tabindex="-1" aria-labelledby="botModalLabel" aria-hidden="true">
+        <form name="createbot" method="post" id="createbot" class="createbot" onsubmit="return registerBot(event);" enctype="multipart/form-data">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header btn-gradient d-flex align-items-center p-3">
+                        <h3 class="modal-title text-white fs-5" id="botModalLabel">Train New Bot</h3>
+                        <a href="javascript:;" data-bs-dismiss="modal" aria-label="Close"><span
+                                class="bi bi-x-lg text-white"></span></a>
+                    </div>
+                    <div class="modal-body text-dark fs-6">
+                        <div class="mb-3">
+                            <label class="form-label">Bot Name</label>
+                            <input type="text" class="form-control" name="botname" required="">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Short Description</label>
+                            <textarea class="form-control" rows="2" name="domain"></textarea>
+                        </div>
+                        <hr class="border-dark mb-0" />
+                        <div class="bg-light py-3 px-2">
+                            <h6 class="m-0" style="color: black;">Train files: <i class="bi bi-files"></i> <small class="text-danger">(json
+                                    schema, Q&A text files, pdf and image)</small></h6>
+                        </div>
+                        <hr class="border-dark mt-0" />
+                        <div class="col-12">
+                            <div class="bg-light p-3">
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <input type="file" name="filename" id="filename" required=""></input>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="submit" id="regbot_btn"
+                            class="btn btn-success btn-gradient circle btn-sm">
+                            <div class="spinner-border text-white spinner-border-sm login-spinner d-none" role="status">
+                                <!-- <span class="visually-hidden">Loading...</span> -->
+                            </div>
+                            <span>Save changes</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!-- Full Screen Login Start -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+                <div class="modal-body">
+                    <form name="logform" method="post" class="logform">
+                        <div class="text-center mb-4">
+                            <img src="static/images/newlogo.png" width="150">
+                            <p class="modal-title mt-3 text-dark" id="exampleModalLabel"><strong>Please signIn to access the
+                                    platform</strong></p>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 col-lg-8 mx-auto">
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text" id="basic-addon1"><i class="fa fa-user"></i></span>
+                                    <input type="email" id="signin_mail" name="signin_mail" class="form-control"
+                                        placeholder="Enter Email" required>
+                                </div>
+                                <div class="input-group mb-4">
+                                    <span class="input-group-text" id="basic-addon1"><i class="fa fa-key"></i></span>
+                                    <input type="password" id="signin_password" name="signin_password"
+                                        class="form-control" placeholder="Enter Password" required>
+                                </div>
+                                <div class="input-group">
+                                    <button type="submit" id="signin_btn" onclick="signin_call(event);"
+                                        class="btn btn-success mx-auto btn-gradient circle btn-sm">
+                                        <div class="spinner-border text-white spinner-border-sm login-spinner d-none"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <span>Sign In</span>
+                                    </button>
+                                </div>
+                                <p class="text-center text-dark py-4">
+                                    <strong>First time user? <a href="javascript:;" onclick="register()"
+                                            class="text-primary">SignUp</a> here.</strong>
+                                </p>
+                                <p class="text-center text-dark">
+                                    <a id="reset" class="text-primary" href="/reset"><strong>Forgot
+                                            password?</strong></a>
+                                </p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Login End -->
+
+    <!-- Full Screen Register Start -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form method="post">
+                        <div class="text-center mb-4">
+                            <img src="static/images/newlogo.png" width="150">
+                            <p class="modal-title mt-3 text-dark" id="exampleModalLabel"><strong>Please register to access the
+                                    platform</strong></p>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 col-lg-8 mx-auto">
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text"><i class="fa fa-user"></i></span>
+                                    <input id="signup_name" type="text" placeholder="Enter Name" name="name" required=""
+                                        class="form-control">
+                                </div>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text"><i class="fa fa-mobile"></i></span>
+                                    <input id="signup_mobile" type="text" placeholder="91 99xxxxxxxx" name="mobile"
+                                        autocomplete="off" required="" class="form-control">
+                                </div>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text"><i class="fa fa-envelope"></i></span>
+                                    <input id="signup_mail" type="email" placeholder="Enter Email" name="email"
+                                        autocomplete="off" required="" class="form-control">
+                                </div>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text"><i class="fa fa-globe"></i></span>
+                                    <input id="signup_org" type="text" placeholder="Company / College" name="org"
+                                        autocomplete="off" required class="form-control">
+                                </div>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text"><i class="fa fa-key"></i></span>
+                                    <input id="signup_password" type="password" placeholder="Enter Password" name="psw"
+                                        autocomplete="off" required="" class="form-control">
+                                </div>
+                                <div class="input-group mb-3">
+                                    <span class="input-group-text"><i class="fa fa-key"></i></span>
+                                    <input id="signup_repassword" type="password" placeholder="Re-enter Password"
+                                        name="psw" autocomplete="off" required="" class="form-control">
+                                </div>
+                                <div class="input-group">
+                                    <button type="submit" id="signup_btn" class="btn btn-success mx-auto btn-gradient circle btn-sm">
+                                        <div class="spinner-border text-white spinner-border-sm login-spinner d-none"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <span>Sign Up</span>
+                                    </button>
+                                </div>
+                                <p class="text-center text-dark py-4">
+                                    <strong>Existing user? <a href="javascript:;" onclick="login()"
+                                            class="text-primary">Login</a> here.</strong>
+                                </p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Register End -->
+    <div class="modal fade" id="otpModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="popup-form" action="#">
+                        <div class="text-center mb-4">
+                            <imgsrc="static/images/newlogo.png" width="150">
+                            <p class="modal-title text-dark mt-3" id="exampleModalLabel"><strong>Enter the OTP Sent to your Mail
+                                    ID</strong></p>
+                        </div>
+                        <div class="row">
+                            <div class="col-12 col-lg-8 mx-auto">
+                                <div class="row mb-4">
+                                    <div class="col-2 px-1"><input type="text" id='ist' class="form-control"
+                                            maxlength="1" onkeyup="clickEvent(this,'sec')" autocomplete="off"></div>
+                                    <div class="col-2 px-1"><input type="text" id="sec" class="form-control"
+                                            maxlength="1" onkeyup="clickEvent(this,'third')" autocomplete="off"></div>
+                                    <div class="col-2 px-1"><input type="text" id="third" class="form-control"
+                                            maxlength="1" onkeyup="clickEvent(this,'fourth')" autocomplete="off"></div>
+                                    <div class="col-2 px-1"><input type="text" id="fourth" class="form-control"
+                                            maxlength="1" onkeyup="clickEvent(this,'fifth')" autocomplete="off"></div>
+                                    <div class="col-2 px-1"><input type="text" id="fifth" class="form-control"
+                                            maxlength="1" onkeyup="clickEvent(this,'sixth')" autocomplete="off"></div>
+                                    <div class="col-2 px-1"><input type="text" id="sixth" class="form-control"
+                                            maxlength="1" autocomplete="off"></div>
+                                </div>
+                                <div class="input-group mb-3">
+                                    <button type="button" id="verifyOtpBtn" class="btn btn-dark mx-auto btn-gradient circle btn-sm">
+                                        <div class="spinner-border text-white spinner-border-sm login-spinner d-none"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <span>Verify OTP</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Comments modal -->
+    <div class="modal fade" id="commentModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title text-dark">Comment</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form method="post">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="input-group mb-3">
+                                    <textarea placeholder="Enter Your Comments" name="comments" id="comments" required=""
+                                    class="form-control"></textarea>
+                                    <input type="hidden" name="imgid" id="imgid" />
+                                </div>
+                                <div class="text-end">
+                                    <button type="submit" onclick="addComment()" id="commbtn" class="btn btn-success btn-gradient circle btn-sm">
+                                        <div class="spinner-border text-white spinner-border-sm login-spinner d-none"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <span>Submit</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Star Footer -->
+   <div class="mt-4">
+     {% include "footer.html" %}
+    </div>
+
+    <script>
+        var stt_url = "http://localhost:5004/stt";
+        // var stt_url = "https://llm.cogxta.com/stt"
+        var listner_time = 20000;
+        
+        // const clickEvent = new MouseEvent('click');
+        
+        var input_param = {
+                "user": "",
+                "ai": "",
+                "level": 0,
+                "message": "",
+                "action":""
+            } 
+        
+        
+        function clear_history(){
+          recurinput = input_param;
+          recurinput["action"] = "clear";
+          fetch_api(recurinput, []);
+        }
+        
+        
+        async function fetch_api(recurinput, blob){
+           // Send audio data to Flask API
+            recurinput = JSON.stringify(recurinput);
+            document.getElementById('status').innerText = 'Processing...';
+            document.getElementById('loader').style.display = 'block';
+            var formData = new FormData();
+            formData.append('audio', blob);
+            formData.append('json', recurinput);
+        
+           await fetch(stt_url, {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        // alert(JSON.stringify(data));
+        
+                        recurinput = JSON.stringify(data);
+                        
+                        if (data["level"]==1){
+                          document.getElementById('sendMsgId').value = data["message"];
+                          fetch_api(recurinput, blob);
+                          // alert(data["level"]);
+                        }
+        
+                        else if (data["level"]==2){
+                          document.getElementById('sendMsgId').value = data["message"];
+                          // fetch_api(recurinput, blob);
+                          document.getElementById('status').innerText = 'Completed';
+                          document.getElementById('loader').style.display = 'none';
+                        //   speakText(data['ai']);
+                        //   document.dispatchEvent(clickEvent);
+                          document.getElementById('startButton').style.display = 'block';
+                          // alert(data["level"]);
+                        }
+                       
+                        /*
+                        else if (data["level"]==3){
+                          document.getElementById('sendMsgId').value = data['ai'];
+                          document.getElementById('status').innerText = 'Completed';
+                          document.getElementById('loader').style.display = 'none';
+                          speakText(data['ai']);
+                          document.dispatchEvent(clickEvent);
+                          document.getElementById('startButton').style.display = 'block';
+                          // alert(data["level"]);
+                        }
+                        */
+        
+                        else{
+                          document.getElementById('sendMsgId').value = data["message"];
+                          document.getElementById('loader').style.display = 'none';
+                          document.getElementById('status').innerText = '';
+                        }
+                        
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        document.getElementById('status').innerText = error;
+                    });
+        }
+        
+        let mediaRecorder;
+        let audioChunks = [];
+        
+        // Function to start capturing microphone input
+        function startCapture() {
+            // Update status message
+            document.getElementById('status').innerText = 'Listening...';
+            document.getElementById('sendMsgId').value = "";
+         
+            navigator.mediaDevices.getUserMedia({ audio: true })
+                .then(stream => {
+                    mediaRecorder = new MediaRecorder(stream);
+                    audioChunks.length = 0;
+                    mediaRecorder.addEventListener('dataavailable', event => {
+                        audioChunks.push(event.data);
+                    });
+                    mediaRecorder.addEventListener('stop', () => {
+                        var blob = new Blob(audioChunks, { 'type' : 'audio/mp3; codecs=opus' });
+                        recurinput = input_param;
+                        recurinput["action"] = "chat";
+                        fetch_api(recurinput, blob);
+        
+                        // const audioUrl = URL.createObjectURL(audioBlob);
+                        // const audio = new Audio(audioUrl);
+                        // audio.controls = true;
+                        // document.body.appendChild(audio);
+                       
+                    });
+                    mediaRecorder.start();
+        
+                    setTimeout(function() {
+                     stopCapture();
+                    }, listner_time);
+                
+                });
+                
+            // Update button states
+            document.getElementById('startButton').style.display = 'none';
+            document.getElementById('stopButton').style.display = 'block';
+        }
+        
+        // Function to stop capturing microphone input
+        function stopCapture() {
+            mediaRecorder.stop();
+            
+            // Update button states
+            document.getElementById('startButton').style.display = 'block';
+            document.getElementById('stopButton').style.display = 'none';
+        }
+        
+        // Event listeners for start and stop buttons
+        document.getElementById('startButton').addEventListener('click', startCapture);
+        document.getElementById('stopButton').addEventListener('click', stopCapture);
+        
+        
+        // // Function to handle button click event
+        // function startRecording() {
+        //     // Audio constraints
+        //     var constraints = { audio: {
+        //         sampleRate: 44100, // Sample rate (Hz)
+        //         channelCount: 2     // Number of audio channels (e.g., stereo)
+        //     }};
+        //     // Update status message
+        //     document.getElementById('status').innerText = 'Listening...';
+        //     document.getElementById('sendMsgId').value = "";
+        //     document.getElementById('recordButton').disabled = true;
+        
+        //     // Start capturing microphone input
+        //     navigator.mediaDevices.getUserMedia(constraints)
+        //     .then(function(stream) {
+        //         var mediaRecorder = new MediaRecorder(stream);
+        //         var chunks = [];
+        
+        //         // Event handler for when data is available
+        //         mediaRecorder.ondataavailable = function(event) {
+        //             chunks.push(event.data);
+        //         }
+        
+        //         // Event handler for when recording stops
+        //         mediaRecorder.onstop = function(event) {
+        //             var blob = new Blob(chunks, { 'type' : 'audio/mp3; codecs=opus' });
+        //             recurinput = input_param;
+        //             recurinput["action"] = "chat";
+        //             fetch_api(recurinput, blob);
+        //         }
+        
+        //         // Start recording
+        //         mediaRecorder.start();
+        
+        //         // Stop recording after 5 seconds (adjust as needed)
+        //         setTimeout(function() {
+        //             mediaRecorder.stop();
+        //         }, listner_time);
+        //     })
+        //     .catch(function(error) {
+        //         console.error('Error:', error);
+        //         document.getElementById('status').innerText = 'Error occurred.';
+        //     });
+        // }
+        
+        
+        
+        
+        // function startCounter() {
+        //   let count = listner_time/1000;
+        //   const counterElement = document.getElementById('counter');
+        
+        //   // Function to update the counter text and decrement count
+        //   function updateCounter() {
+        //     counterElement.textContent = count;
+        //     count--;
+        
+        //     // Stop the counter when it reaches zero
+        //     if (count < 0) {
+        //       clearInterval(intervalId);
+        //       counterElement.textContent = '';
+        //     }
+        //   }
+        
+        //   // Update the counter immediately and then every second
+        //   updateCounter();
+        //   const intervalId = setInterval(updateCounter, 1000);
+        // }
+        
+        
+        // Add event listener to the record button
+        // document.getElementById('recordButton').addEventListener('click', startRecording);
+        // document.getElementById('recordButton').addEventListener('click', startCounter);
+        
+        
+        
+        
+        // function speakText(text) {
+        //   // alert(text);
+        //   // Check if the browser supports the SpeechSynthesis API
+        //   if ('speechSynthesis' in window) {
+        //     // Create a new SpeechSynthesisUtterance object
+        //     const msg = new SpeechSynthesisUtterance();
+        
+        //     // Set the text to be spoken
+        //     msg.text = text;
+        
+        //     // Set the voice
+        //     msg.voice = speechSynthesis.getVoices().find(voice => voice.name === 'Google US English');
+        
+        //     // Optionally, you can set other properties such as rate, pitch, etc.
+        //     // msg.rate = 1.0; // Speaking rate
+        //     // msg.pitch = 1.0; // Speaking pitch
+        
+        //     // Speak the text when user activates
+        //     document.addEventListener('click', function() {
+        //       speechSynthesis.speak(msg);
+        //     }, { once: true });
+        //   } else {
+        //     alert('Speech synthesis not supported in this browser.');
+        //   }
+        // }
+        
+        // Example usage:
+        //speakText("Welcome to coxta");
+        
+        
+        
+        </script>
+        
+
+
+</body>
+
+</html>

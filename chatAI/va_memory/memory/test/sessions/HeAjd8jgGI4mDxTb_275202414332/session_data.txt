@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["procedure for load fault ", "cms dmfc 2 is not getting switched on . ", "cms dmfc 2 is not getting switched on . ", "correlator failure ", "correlator failure "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

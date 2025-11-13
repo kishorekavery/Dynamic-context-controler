@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["healty lifestyle tips "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["healty lifestyle tips "]}

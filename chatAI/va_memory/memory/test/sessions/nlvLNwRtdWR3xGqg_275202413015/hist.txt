@@ -1,0 +1,1 @@
+{1: {'user': 'power supply is introduced in vextms ', 'bot': ["Sorry, can't get relevant information."]}}

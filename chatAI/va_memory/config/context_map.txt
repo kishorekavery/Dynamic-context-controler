@@ -1,0 +1,12 @@
+[
+{"gi_tag":["greet"], "exact_match":0, "response_set":"greet", "type":"system"},
+{"gi_tag":["thank"], "exact_match":0, "response_set":"thank", "type":"system"},
+{"gi_tag":["good"], "exact_match":1, "response_set":"good", "type":"system"},
+{"gi_tag":["bad","reject","good"], "exact_match":1, "response_set":"bad", "type":"system"},
+{"gi_tag":["intro","profile"], "exact_match":1, "response_set":"profile", "type":"system"},
+{"gi_tag":["quest1", "profile"], "exact_match":1, "response_set":"profile", "type":"system"},
+{"gi_tag":["quest1", "intro", "profile"], "exact_match":1, "response_set":"profile", "type":"system"},
+{"gi_tag":["blind_ask"], "exact_match":1, "response_set":"touchbase", "type":"system"},
+{"gi_tag":["profile", "blind_ask"], "exact_match":1, "response_set":"touchbase", "type":"system"},
+{"gi_tag":["quest2","profile", "blind_ask"], "exact_match":1, "response_set":"touchbase", "type":"system"}
+]

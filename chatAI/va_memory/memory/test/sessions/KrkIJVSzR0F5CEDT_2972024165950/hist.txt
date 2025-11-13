@@ -1,0 +1,1 @@
+{1: {'user': 'antenna not rotating ', 'bot': ['I am unable to get any relevant information.']}}

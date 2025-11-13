@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["antenna not rotating ", "what is apple "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

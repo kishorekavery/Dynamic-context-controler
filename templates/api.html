@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <link rel="canonical" href="" />
+    <title>cogxta.ai API</title>
+    <link rel="shortcut icon" href="static/images/logo_dark.png?4">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TZEXQLSFDK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-TZEXQLSFDK');
+    </script>
+    <!-- End Google tag (gtag.js) -->
+    <script type="application/ld+json">{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		"name": "Zero Code chatbot platform",
+		"url": "https://cogxta.com",
+		"logo": "https://cogxta.com/chatUI/logo_dark.png?4",
+        "description": "CogxtaChat is a smart chatbot framework with adaptive intelligence and domain agnostic learning architecture to train Q&A data, documents and conversational data."
+    }</script>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+        }
+
+        /* header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        } */
+
+        section {
+            max-width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        code {
+            font-family: 'Courier New', monospace;
+            color: #000;
+            font-size: large !important;
+        }
+
+        .response {
+            margin-top: 20px;
+        }
+
+        .sample-code {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #062e4d;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body style="background-image: url('static/images/1.png'); background-color: #062e4d;">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4V2C8T" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+
+    <div class="section-header" style="color:white; text-align: center; padding-top: 20px;">
+        <img src="static/images/logo_white.png" style="width: 120px;" />
+    </div>
+
+    <section>
+        <h4>Endpoint</h4>
+        <a style="color: blue;">https://cogxta.ai/ai/chat</a>
+    </section>    
+    <section>
+        <h4>Input</h4>
+        <pre>
+            <code>
+        {
+            'query': 'hi', 
+            'userid': '123', 
+            'bot_name': 'test', 
+            'sessionid': 'ejSKKBZ8l0vY8Ed4_212202423118', 
+            'gender': 'both', 
+            'sources': '|Trained Schema|Q&A|Documents|Symptom Checker|Web References'
+        }
+
+            </code>
+        </pre>
+
+        <h4>Response</h4>(mail to connect@cogxta.com for more support and custom implementations.)
+        <div class="response">
+            <pre>
+                <code>
+        {
+            'query': ['hi'], 
+            'userid': '123', 
+            'chat': ['Hi. I am here to help. What can I do for you today?'], 
+            'next_search': {}, 
+            'search': {}, 
+            'filtered': {}, 
+            'response_status': 1, 
+            'domain': {}, 
+            'response_code': 0, 
+            'ff_data': {}, 
+            'options': [], 
+            'meta_data': {}, 
+            'source_type': '', 
+            'score': 0, 
+            'sessionid': 'ejSKKBZ8l0vY8Ed4_212202423118', 
+            'hist_data': {}, 
+            'summary': '', 
+            'risk_data': {}, 
+            'risk_report': '', 
+            'dx_report': {}, 
+            'bot_name': 'test'}
+
+                </code>
+            </pre>
+        </div>
+
+        <h4>Sample Implementation (Python)</h4>
+        <div class="sample-code">
+            <pre>
+                <code>
+import requests
+import json
+
+# API endpoint URL
+    api_url = 'https://chatbot.cogxta.com/ai/chat'
+   
+    # JSON data to be sent in the POST request
+    payload = {
+            'query': 'hi', 
+            'userid': '123', 
+            'bot_name': 'test', 
+            'sessionid': 'ejSKKBZ8l0vY8Ed4_212202423118', 
+            'gender': 'both', 
+            'sources': '|Trained Schema|Q&A|Documents|Symptom Checker|Web References'
+    }
+
+    # Convert payload to JSON format
+    json_payload = json.dumps(payload)
+
+    # Set headers (if required by the API)
+    headers = {
+        'Content-Type': 'application/json'
+    }
+
+    try:
+        # Make POST request with JSON data
+        response = requests.post(api_url, data=json_payload, headers=headers)
+       
+        # Check if the request was successful (status code 200)
+        if response.status_code == 200:
+            # Print the API response
+            print("API Response:")
+            print(response.json())  # Print the JSON response
+            return response.json()["chat_response"]
+
+        else:
+            print(f"Request failed with status code: {response.status_code}")
+            
+
+    except requests.RequestException as e:
+        print(f"Request Exception: {e}")
+        response{};
+        response["Error":str(e)]
+        return response
+
+                </code>
+            </pre>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Cogxta Technologies</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["car engine part ", "powersupply modules fail ", "reciever cabinet video ", "transmitter cabinet water flow insufficient ", "transmitter cabinet water flow insufficient ", "txc power supply "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

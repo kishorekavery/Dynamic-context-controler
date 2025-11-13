@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) 
+     <script async src="https://www.googletagmanager.com/gtag/js?id=G-T8XD047HE5"></script>
+     <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+ 
+     gtag('config', 'G-T8XD047HE5');
+     </script>-->
+
+    <title>Dost Chatbot | Zero code framework</title>
+    <link rel="shortcut icon" href="static/chatUI/logo_dark.png?4" />
+
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Cogxta - 404 not found" />
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link
+      href="static/assets/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="static/assets/bootstrap-icons.css"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="static/assets/all.min.css" />
+    <link rel="stylesheet" href="static/assets/dataTables.dataTables.min.css" />
+    <link href="static/assets/css/themify-icons.css" rel="stylesheet" />
+    <link href="static/assets/css/flaticon-set.css" rel="stylesheet" />
+    <link href="static/assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="static/assets/css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="static/assets/css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="static/assets/css/animate.css" rel="stylesheet" />
+    <link href="static/assets/css/bootsnav.css" rel="stylesheet" />
+    <link href="static/assets/style.css" rel="stylesheet" />
+    <link href="static/assets/css/responsive.css" rel="stylesheet" />
+    <link rel="stylesheet" href="static/assets/tempusdominus-bootstrap-4.css" />
+    <!-- ========== End Stylesheet ========== -->
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="static/assets/js/html5/html5shiv.min.js"></script>
+      <script src="static/assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- ========== Google Fonts ========== -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700;800&display=swap" rel="stylesheet">
+    -->
+
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> -->
+
+    <!-- <link rel="stylesheet" href="static/assetsv1/css/chat.css"> -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Zero Code chatbot platform",
+        "url": "https://cogxta.com",
+        "logo": "https://cogxta.com/chatUI/logo_dark.png?4",
+        "description": "cogxta.ai is a smart chatbot framework with adaptive intelligence and domain agnostic learning architecture to train Q&A data, documents and conversational data."
+      }
+    </script>
+    <style>
+      div.dt-container .dt-search input {
+        padding: 0 4px;
+      }
+    </style>
+  </head>
+
+  <body class="dark-layout">
+    <!-- Preloader Start -->
+    <div class="se-pre-con"></div>
+    <!-- Preloader Ends -->
+
+    <header id="home">{% include "header.html" %}</header>
+    <!-- End Header -->
+    <div
+      class="about-area pb-5 text-center bg-gray"
+      style="position: relative; top: 90px"
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="about-items">
+              <div class="row">
+                <div class="center-tabs w-100">
+                  <ul id="tabs" class="nav nav-tabs">
+                    <li class="nav-item">
+                      <a
+                        href=""
+                        data-target="#tab1"
+                        data-toggle="tab"
+                        class="active nav-link"
+                        >Dashboard</a
+                      >
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        href=""
+                        data-target="#tab2"
+                        data-toggle="tab"
+                        class="nav-link"
+                        >All Defects</a
+                      >
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        href=""
+                        data-target="#tab3"
+                        data-toggle="tab"
+                        class="nav-link"
+                        >Add New Defect</a
+                      >
+                    </li>
+                  </ul>
+                  <div
+                    id="tabsContent"
+                    class="tab-content wow fadeInUp p-0"
+                    data-wow-delay="0.5s"
+                  >
+                    <div
+                      id="tab1"
+                      class="tab-pane fade bg-white active py-4 show w-100"
+                    >
+                      <div class="row">
+                        <div class="col-6">
+                          <h4 class="text-dark">Spares</h4>
+                          <div class="w-75 m-auto">
+                            <canvas id="piechart"></canvas>
+                          </div>
+                        </div>
+                        <div class="col-6">
+                          <h4 class="text-dark">Defect Trend</h4>
+                          <div>
+                            <canvas id="barchart"></canvas>
+                          </div>
+                        </div>
+                        <div class="col-6">
+                          <h4 class="text-dark mt-5">Top Defects</h4>
+                          <div class="p-2 px-2 px-lg-5 defect-list">
+                          </div>
+                        </div>
+                        <div class="col-6">
+                          <h4 class="text-dark mt-5">Average Recovery Time</h4>
+                          <div class="p-2 px-5">
+                            <div class="card bg-light">
+                              <div class="card-body">
+                                <div class="px-lg-5 avgtime">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="tab2" class="tab-pane fade w-100">
+                      <div class="row">
+                        <div class="col-12">
+                          <div
+                            class="card-body p-2 bg-white text-dark text-start"
+                            style="font-size: 12px"
+                          >
+                            <div class="bg-light">
+                              <div class="row pb-3 mb-2 border-bottom">
+                                <div class="col-3">
+                                  <label for="searchtype" class="form-label"
+                                    >Search Type</label
+                                  >
+                                  <select
+                                    class="form-control form-select-sm"
+                                    id="searchtype"
+                                    name="searchtype"
+                                  >
+                                    <option value="">--- Select ---</option>
+                                    <option value="d">Date Occured</option>
+                                    <option value="t">Token in Hand On</option>
+                                    <option value="c">Completed On</option>
+                                  </select>
+                                </div>
+                                <div class="col-3 input-group-sm">
+                                  <label for="searchtype" class="form-label"
+                                    >From Date</label
+                                  >
+                                  <input
+                                    type="date"
+                                    id="fromdate"
+                                    name="fromdate"
+                                    class="form-control input-sm"
+                                  />
+                                </div>
+                                <div class="col-3 input-group-sm">
+                                  <label for="searchtype" class="form-label"
+                                    >To Date</label
+                                  >
+                                  <input
+                                    type="date"
+                                    id="todate"
+                                    name="todate"
+                                    class="form-control"
+                                  />
+                                </div>
+                                <div class="col-3 input-group-sm">
+                                  <label class="form-label d-block"
+                                    >&nbsp;</label
+                                  >
+                                  <button
+                                    class="btn btn-sm btn-dark"
+                                    id="clearfilter"
+                                  >
+                                    Clear
+                                  </button>
+                                </div>
+                              </div>
+                            </div>
+                            <table
+                              id="defbook"
+                              class="table table-bordered table-striped"
+                            >
+                              <thead class="border">
+                                <tr>
+                                  <th>Date occured</th>
+                                  <th>Spare ID</th>
+                                  <th>Spare Name</th>
+                                  <th>Defect</th>
+                                  <th>Cause</th>
+                                  <th>Action taken</th>
+                                  <th>Undertaken by</th>
+                                  <th>Dart No</th>
+                                  <th>Spares used</th>
+                                  <th>Token in Hand on</th>
+                                  <th>Completed On</th>
+                                  <th>Remarks</th>
+                                  <th>Defect File</th>
+                                  <th>Keywords</th>
+                                  <th>Actions</th>
+                                </tr>
+                              </thead>
+                            </table>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="tab3" class="tab-pane fade w-100">
+                      <div class="row">
+                        <div class="col-12">
+                          <form id="quickForm" method="post" autocomplete="off">
+                            <div class="card-body p-3 bg-white text-dark">
+                              <div class="row">
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold"
+                                    >Date Occured:</label
+                                  >
+                                  <div
+                                    class="input-group date"
+                                    data-target-input="nearest"
+                                  >
+                                    <input
+                                      type="text"
+                                      name="dateoccured"
+                                      id="dateoccured"
+                                      class="form-control datetimepicker-input"
+                                      data-target="#dateoccured"
+                                      data-toggle="datetimepicker"
+                                    />
+                                    <div
+                                      class="input-group-append"
+                                      data-target="#dateoccured"
+                                      data-toggle="datetimepicker"
+                                    >
+                                      <div
+                                        class="input-group-text"
+                                        style="height: 37px"
+                                      >
+                                        <i class="fa fa-calendar"></i>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold" for="spareid"
+                                    >Spares ID</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="spareid"
+                                    class="form-control"
+                                    id="spareid"
+                                    placeholder="Spare ID"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold" for="sparename"
+                                    >Spare Name</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sparename"
+                                    class="form-control"
+                                    id="sparename"
+                                    placeholder="Spare Name"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label
+                                    class="fw-semibold"
+                                    for="exampleInputSpares"
+                                    >Spares used</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="sparesused"
+                                    class="form-control"
+                                    id="exampleInputSpares"
+                                    placeholder="Spares used"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label
+                                    class="fw-semibold"
+                                    for="exampleInputDefect"
+                                    >Defect</label
+                                  >
+                                  <textarea
+                                    name="defect"
+                                    class="form-control"
+                                    id="exampleInputDefect"
+                                    placeholder="Enter defect"
+                                  ></textarea>
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label
+                                    class="fw-semibold"
+                                    for="exampleInputCause"
+                                    >Cause</label
+                                  >
+                                  <textarea
+                                    name="cause"
+                                    class="form-control"
+                                    id="exampleInputCause"
+                                    placeholder="Enter cause"
+                                  ></textarea>
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label
+                                    class="fw-semibold"
+                                    for="exampleInputAction"
+                                    >Action taken</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="action"
+                                    class="form-control"
+                                    id="exampleInputAction"
+                                    placeholder="Enter Action Taken"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label
+                                    class="fw-semibold"
+                                    for="exampleInputUndertaken"
+                                    >Undertaken by</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="undertaken"
+                                    class="form-control"
+                                    id="exampleInputUndertaken"
+                                    placeholder="Undertaken by"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label
+                                    class="fw-semibold"
+                                    for="exampleInputDartno"
+                                    >Dart No</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="dartno"
+                                    class="form-control"
+                                    id="exampleInputDartno"
+                                    placeholder="Dart No"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold"
+                                    >Token in Hand on:</label
+                                  >
+                                  <div
+                                    class="input-group date"
+                                    id="tokeninhanddate"
+                                    data-target-input="nearest"
+                                  >
+                                    <input
+                                      type="text"
+                                      name="tokeninhanddate"
+                                      class="form-control datetimepicker-input"
+                                      data-target="#tokeninhanddate"
+                                      data-toggle="datetimepicker"
+                                    />
+                                    <div
+                                      class="input-group-append"
+                                      data-target="#tokeninhanddate"
+                                      data-toggle="datetimepicker"
+                                    >
+                                      <div
+                                        class="input-group-text"
+                                        style="height: 37px"
+                                      >
+                                        <i class="fa fa-calendar"></i>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold"
+                                    >Completed on:</label
+                                  >
+                                  <div
+                                    class="input-group date"
+                                    id="completedon"
+                                    data-target-input="nearest"
+                                  >
+                                    <input
+                                      type="text"
+                                      name="completedon"
+                                      class="form-control datetimepicker-input"
+                                      data-target="#completedon"
+                                      data-toggle="datetimepicker"
+                                    />
+                                    <div
+                                      class="input-group-append"
+                                      data-target="#completedon"
+                                      data-toggle="datetimepicker"
+                                    >
+                                      <div
+                                        class="input-group-text"
+                                        style="height: 37px"
+                                      >
+                                        <i class="fa fa-calendar"></i>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold" for="remarks"
+                                    >Remarks</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="remarks"
+                                    class="form-control"
+                                    id="remarks"
+                                    placeholder="Remarks"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold" for="defectfile"
+                                    >Defect File</label
+                                  >
+                                  <input
+                                    type="file"
+                                    name="defectfile"
+                                    class="form-control"
+                                    id="defectfile"
+                                  />
+                                </div>
+                                <div
+                                  class="col-12 col-lg-6 form-group text-dark text-start mb-2"
+                                >
+                                  <label class="fw-semibold" for="keywords"
+                                    >Keywords/Tag</label
+                                  >
+                                  <input
+                                    type="text"
+                                    name="keywords"
+                                    class="form-control"
+                                    id="keywords"
+                                    placeholder="Keywords"
+                                  />
+                                </div>
+                              </div>
+                            </div>
+                            <!-- /.card-body -->
+                            <div
+                              class="card-footer text-end bg-white px-3 pb-3"
+                            >
+                              <button
+                                type="submit"
+                                id="submitbtn"
+                                class="btn btn-primary rounded"
+                              >
+                                Submit
+                              </button>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Star Footer -->
+    <div style="position: relative; top: 100px">
+      <!-- Star Footer
+    ============================================= -->
+      <footer class="bg-gray text-light">
+        <div class="container">
+          <div class="f-items default-padding">
+            <div class="row">
+              <div class="equal-height col-lg-4 col-md-6 item">
+                <div class="f-item about"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <div class="row">
+              <div class="col-lg-6">
+                <p>
+                  &copy; Copyright 2024. Designed By
+                 Aatral, All
+                  Right Reserved.
+                </p>
+              </div>
+              <div class="col-lg-6 text-end link">
+                <ul class="p-0">
+                  <li>
+                    <a href="https://cogxta.com/">Home</a>
+                  </li>
+                  <li>
+                    <a href="https://cogxta.com/">Cookies</a>
+                  </li>
+                  <li>
+                    <a href="https://cogxta.com/">Help</a>
+                  </li>
+                  <li>
+                    <a href="https://cogxta.com/">FAQs</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Shape -->
+        <div
+          class="footer-shape"
+          style="background-image: url(static/assets/img/shape/1.svg)"
+        ></div>
+        <!-- End Shape -->
+      </footer>
+      <!-- End Footer-->
+      <div class="modal" id="defectDetails" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title text-dark">Defect Details</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body"></div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-secondary rounded"
+                data-bs-dismiss="modal"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script src="static/assets/js/popper.min.js"></script>
+      <script src="static/assets/js/bootstrap.min.js"></script>
+      <script src="static/assets/js/equal-height.min.js"></script>
+      <script src="static/assets/js/jquery.appear.js"></script>
+      <script src="static/assets/js/jquery.easing.min.js"></script>
+      <script src="static/assets/js/jquery.magnific-popup.min.js"></script>
+      <script src="static/assets/js/modernizr.custom.13711.js"></script>
+      <script src="static/assets/js/owl.carousel.min.js"></script>
+      <script src="static/assets/js/wow.min.js"></script>
+      <script src="static/assets/js/progress-bar.min.js"></script>
+      <script src="static/assets/js/isotope.pkgd.min.js"></script>
+      <script src="static/assets/js/imagesloaded.pkgd.min.js"></script>
+      <script src="static/assets/js/count-to.js"></script>
+      <script src="static/assets/js/YTPlayer.min.js"></script>
+      <script src="static/assets/js/circle-progress.js"></script>
+      <script src="static/assets/js/bootsnav.js"></script>
+      <script src="static/assets/js/main.js"></script>
+      <script src="static/assets/jquery-ui.js"></script>
+      <script src="static/assets/bootstrap.bundle.min.js"></script>
+      <script src="static/assets/dataTables.min.js"></script>
+      <script src="static/assets/dataTables.fixedColumns.js"></script>
+      <script src="static/assets/fixedColumns.dataTables.js"></script>
+      <!-- <script src="static/assets/ellipsis.js"></script> -->
+      <script src="static/assets/moment.min.js"></script>
+      <script src="static/assets/dataTables.dateTime.min.js"></script>
+      <script src="static/assets/tempusdominus-bootstrap-4.min.js"></script>
+      <script src="static/assets/jquery.validate.min.js"></script>
+      <script src="static/assets/chart.js"></script>
+    </div>
+    <script>
+      var minDate = document.querySelector("#fromdate");
+      var maxDate = document.querySelector("#todate");
+      var stype = document.querySelector("#searchtype");
+
+      const table = $("#defbook").DataTable({
+        ajax: {
+          url: "/api/getdata",
+          type: "GET",
+          dataType: "json",
+          dataSrc: "",
+        },
+        // "fixedColumns": {
+        //     start: 4,
+        // },
+        paging: false,
+        scrollCollapse: true,
+        scrollX: true,
+        scrollY: 300,
+        responsive: true,
+        lengthChange: false,
+        autoWidth: false,
+        // columnDefs: [
+        //   {
+        //     width: "30%",
+        //     targets: 2,
+        //     render: DataTable.render.ellipsis(100, true),
+        //   },
+        // ],
+        columns: [
+          { data: "dateoccured" },
+          { data: "spareid", class: "text-center" },
+          { data: "sparename" },
+          { data: "defect", visible: false },
+          { data: "cause", visible: false },
+          { data: "action", visible: false },
+          { data: "undertaken" },
+          { data: "dartno", class: "text-center" },
+          { data: "sparesused", visible: false },
+          { data: "tokeninhanddate" },
+          { data: "completedon" },
+          { data: "remarks", visible: false },
+          {
+            data: "defectfile",
+            render: function (data, type, row, meta) {
+              if (data) {
+                data =
+                  '<a class="text-primary" href="./static/defects/' +
+                  data +
+                  '" download>Download</a>';
+              } else {
+                data = "";
+              }
+              return data;
+            },
+          },
+          { data: "keywords", visible: false },
+          {
+            data: "",
+            render: function (data, type, row, meta) {
+              data =
+                '<a class="text-primary" href="javascript:;" onclick="viewMore(' +
+                JSON.stringify(row).replace(/\"/g, "'") +
+                ')">View More</a>';
+              return data;
+            },
+          },
+        ],
+      });
+      table.search.fixed("range", function (searchStr, data, index) {
+        if (stype.value != "") {
+          let min = minDate.value
+            ? new Date(moment(minDate.value).format("MM/DD/YYYY"))
+            : null;
+          let max = maxDate.value
+            ? new Date(moment(maxDate.value).format("MM/DD/YYYY"))
+            : null;
+          // let date = new Date(moment(data.dateoccured).format('MM/DD/YYYY'));
+          let date = "";
+          if (stype.value == "d") {
+            date = data.dateoccured.split("/");
+            date = new Date(
+              moment(date[1] + "/" + date[0] + "/" + date[2]).format(
+                "MM/DD/YYYY"
+              )
+            );
+          } else if (stype.value == "t") {
+            date = data.tokeninhanddate.split("/");
+            date = new Date(
+              moment(date[1] + "/" + date[0] + "/" + date[2]).format(
+                "MM/DD/YYYY"
+              )
+            );
+          } else if (stype.value == "c") {
+            date = data.completedon.split("/");
+            date = new Date(
+              moment(date[1] + "/" + date[0] + "/" + date[2]).format(
+                "MM/DD/YYYY"
+              )
+            );
+          }
+          if (
+            (min === null && max === null) ||
+            (min === null && date <= max) ||
+            (min <= date && max === null) ||
+            (min <= date && date <= max)
+          ) {
+            return true;
+          }
+          return false;
+        } else {
+          return true;
+        }
+      });
+      minDate.addEventListener("input", function () {
+        table.draw();
+      });
+      maxDate.addEventListener("input", function () {
+        table.draw();
+      });
+      stype.addEventListener("change", function () {
+        table.draw();
+      });
+      // document.querySelectorAll('#fromDate, #toDate').forEach((el) => {
+      //     el.addEventListener('change input', () => table.draw());
+      // });
+
+      $("#clearfilter").click(function () {
+        $("#fromdate, #todate, #searchtype").val("");
+        table.draw();
+      });
+
+      $('a[data-toggle="tab"]').on("shown.bs.tab", function (event) {
+        var tabID = $(event.target).attr("data-target");
+        // console.log(tabID)
+        if (tabID === "#tab2") {
+          // table.columns.adjust();
+          table.ajax.reload();
+        }
+        if (tabID === "#tab1") {
+          // table.columns.adjust();
+          chartImg();
+        }
+      });
+
+      function viewMore(dataObj) {
+        // console.log(dataObj)
+        var tbl = '<table class="table">';
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Date Occured</th> <td>' +
+          dataObj.dateoccured +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Spare ID</th> <td>' +
+          dataObj.spareid +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Spare Name</th> <td>' +
+          dataObj.sparename +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Defect</th> <td>' +
+          dataObj.defect +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Cause</th> <td>' +
+          dataObj.cause +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Action Taken</th> <td>' +
+          dataObj.action +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Undertaken By</th> <td>' +
+          dataObj.undertaken +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Dart No</th> <td>' +
+          dataObj.dartno +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Spares Used</th> <td>' +
+          dataObj.sparesused +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Token in Hand On</th> <td>' +
+          dataObj.tokeninhanddate +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Completed On</th> <td>' +
+          dataObj.completedon +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Remarks</th> <td>' +
+          dataObj.remarks +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Keywords</th> <td>' +
+          dataObj.keywords +
+          "</td> </tr>";
+        tbl =
+          tbl +
+          '<tr> <th class="table-light">Defect File</th> <td><a class="text-primary" href="./static/defects/' +
+          dataObj.defectfile +
+          '" download>Download</a></td> </tr>';
+        tbl = tbl + "</table>";
+        $("#defectDetails .modal-body").html(tbl);
+        var myModal = new bootstrap.Modal(
+          document.getElementById("defectDetails")
+        );
+        myModal.show();
+      }
+
+      function getRandomColor(n) {
+            var letters = '0123456789ABCDEF'.split('');
+            var color = '#';
+            var colors = [];
+            for(var j = 0; j < n; j++){
+                for (var i = 0; i < 6; i++ ) {
+                    color += letters[Math.floor(Math.random() * 16)];
+                }
+                colors.push(color);
+                color = '#';
+            }
+            return colors;
+        }
+
+      
+      // Pie chart
+
+      var xValues = [];
+      var yValues = [];
+
+      var chart1 = new Chart("piechart", {
+        type: "pie",
+        data: {
+          labels: xValues,
+          datasets: [
+            {
+              backgroundColor: getRandomColor(xValues.length),
+              data: yValues,
+            },
+          ],
+        },
+        options: {
+          title: {
+            display: true,
+            responsive: true,
+            text: "Spares Used",
+          },
+        },
+      });
+
+      // Bar chart
+
+      const ctx = document.getElementById("barchart");
+      var labelX = []
+      var dataY = []
+
+      var chart2 = new Chart(ctx, {
+        type: "bar",
+        data: {
+          labels: labelX,
+          datasets: [
+            {
+              label: "# of Defects",
+              data: dataY,
+              backgroundColor: getRandomColor(labelX.length),
+              borderWidth: 1,
+            },
+          ],
+        },
+        options: {
+          scales: {
+            y: {
+              beginAtZero: true,
+            },
+          },
+        },
+      });
+
+      function defectList(defects){
+        var htm = '';
+        for(i=0;i<defects.x.length;i++){
+          htm = htm + '<div class="mb-3"><label class="text-dark text-start w-100">'+defects.x[i]+'('+defects.y[i]+')</label><div class="progress">'
+          htm = htm + '<div class="progress-bar progress-bar-striped" role="progressbar" style="width: '+defects.y[i]+'%;" aria-valuenow="'+defects.y[i]+'" aria-valuemin="0" aria-valuemax="100"></div>'
+          htm = htm + '</div></div>'
+        }
+        $('.defect-list').html(htm)
+      }
+
+      function chartImg() {
+
+        $.ajax({
+          url: "/api/chartdata",
+          method: "GET",
+          dataType: "json",
+          success: function (d) {
+            chart1.data = {
+            labels: d.piechart.x,
+            datasets: [
+                {
+                  backgroundColor: [
+                    '#660066',
+                    '#FF0000',
+                    '#FF8000',
+                    '#FFFF00',
+                    '#80FF00',
+                    '#00FFFF',
+                    '#0080FF',
+                    '#FF007F',
+                    '#FF00FF',
+                    '#A0A0A0',
+                    '#CCE5FF',
+                    '#FFCCCC',
+                  ],
+                data: d.piechart.y,
+                },
+            ],
+            }
+            chart1.update();
+            chart2.data = {
+                labels: d.barchart.x,
+                datasets: [
+                    {
+                      backgroundColor: [
+                      '#660066',
+                      '#FF0000',
+                      '#FF8000',
+                      '#FFFF00',
+                      '#80FF00',
+                      '#00FFFF',
+                      '#0080FF',
+                      '#FF007F',
+                      '#FF00FF',
+                      '#A0A0A0',
+                      '#CCE5FF',
+                      '#FFCCCC',
+                    ],
+                    label: "# of Defects",
+                    data: d.barchart.y,
+                    borderWidth: 1,
+                    },
+                ],
+            }
+            chart2.update();
+            defectList(d.defects)
+            $('.avgtime').html('<h1 class="text-center text-dark"><span style="font-size: 50px" class="text-success">'+d.avg_recovery_time+'</span> days</h1>')
+          },
+        });
+      }
+
+      $(function () {
+        $.validator.setDefaults({
+          submitHandler: function () {
+            // var formData = $('#quickForm').serializeArray();
+            // var jsonData = {};
+
+            // $(formData).each(function(index, obj){
+            //     jsonData[obj.name] = obj.value;
+            // });
+
+            // $.ajax({
+            //     type: 'POST',
+            //     url: '/api/postdefect',
+            //     data: JSON.stringify(jsonData),
+            //     dataType : 'JSON',
+            //     contentType: "application/json",
+            //     success: function (data) {
+            //         $('#quickForm')[0].reset();
+            //         alert('Data saved successfully')
+            //     },
+            //     error:function(xhr, textStatus, thrownError, data)
+            //     {
+            //         console.log("Error: " + thrownError);
+            //         console.log("Error: " + textStatus);
+            //     }
+            // });
+            var form_data = new FormData($("#quickForm")[0]);
+            $.ajax({
+              type: "POST",
+              url: "/api/postdefect",
+              data: form_data,
+              processData: false,
+              contentType: false,
+              beforeSend: function () {
+                $("#submitbtn").prop("disabled", true);
+              },
+              success: function (data) {
+                $("#submitbtn").prop("disabled", true);
+                $("#quickForm")[0].reset();
+                alert("Data saved successfully");
+                // handle response here...
+              },
+              error: function (xhr, textStatus, thrownError, data) {
+                console.log("Error: " + thrownError);
+                console.log("Error: " + textStatus);
+              },
+            });
+          },
+        });
+        $("#quickForm").validate({
+          rules: {
+            dateoccured: {
+              required: true,
+            },
+            defect: {
+              required: true,
+            },
+            cause: {
+              required: true,
+            },
+            action: {
+              required: true,
+            },
+            undertaken: {
+              required: true,
+            },
+            dartno: {
+              required: true,
+            },
+            spareid: {
+              required: true,
+            },
+            sparename: {
+              required: true,
+            },
+            sparesused: {
+              required: true,
+            },
+            tokeninhanddate: {
+              required: true,
+            },
+            completedon: {
+              required: true,
+            },
+            keywords: {
+              required: function (element) {
+                return $("#defectfile").val() != "";
+              },
+            },
+          },
+          messages: {
+            //   email: {
+            //     required: "Please enter a email address",
+            //     email: "Please enter a valid email address"
+            //   },
+            //   password: {
+            //     required: "Please provide a password",
+            //     minlength: "Your password must be at least 5 characters long"
+            //   },
+            //   terms: "Please accept our terms"
+          },
+          errorElement: "span",
+          errorPlacement: function (error, element) {
+            error.addClass("invalid-feedback");
+            element.closest(".form-group").append(error);
+          },
+          highlight: function (element, errorClass, validClass) {
+            $(element).addClass("is-invalid");
+          },
+          unhighlight: function (element, errorClass, validClass) {
+            $(element).removeClass("is-invalid");
+          },
+        });
+        $("#dateoccured, #tokeninhanddate, #completedon").datetimepicker({
+          format: "D/M/Y",
+        });
+      });
+
+      chartImg();
+
+      
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["SDN Redundant", "SDN Redundant", "power fail", "power fail", "power fail", "power fail", "SDN redundant", "SDN redundant", "sdn Redundant", "sdn Redundant", "Sdn redundant", "Sdn redundant", "SDN redundant ", "SDN redundant "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

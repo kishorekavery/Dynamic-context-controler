@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what are the occational routines", "what are the occational routines", "what is OCCASIONAL ROUTINES"], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

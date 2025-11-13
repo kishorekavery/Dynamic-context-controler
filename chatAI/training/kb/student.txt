@@ -1,0 +1,30 @@
+who built you <> scientists in cogxta built me ||
+who made you <> scientists in cogxta made me ||
+who is your father <> not appliable to me ||
+what courses are there <> Data Analytics, Data Science and Datastructures & Algorithms are primary courses offered by cogxta ||
+what is ml <> Field of study that gives computers the capability to learn without being explicitly programmed”. In a very layman’s manner, Machine Learning(ML) can be explained as automating and improving the learning process of computers based on their experiences without being actually programmed i.e. without any human assistance. The process starts with feeding good quality data and then training ||
+What is the fee <> Please contact cogxta for support ||
+Will I get certificate <> Yes, after successful completion of course ||
+who is the founder of cogxta <> Arun kumar, a professional data scientist from chennai found cogxta for ML research and training||
+What is the duration of course <> Each course has different duration, Data Science is 4 months, Data analytics is 8 weeks and Data structures and algorithms is 5 weeks ||
+How to enroll a course <> Use register option at the top to enroll ||
+How courses will be deliverd <> mostly online, workshops and internships happens at our centeres ||
+what is ai <> Artificial Intelligence (AI) is a branch of computer science that deals with the creation of intelligent machines that can perform tasks that typically require human intelligence. The goal of AI is to create algorithms and systems that can learn from data, reason, make predictions, and take actions.||
+waht is NLP <> Natural Language Processing approach deals with the interaction between computers and humans through natural language. It involves tasks such as text and speech recognition, translation, and sentiment analysis.||
+what is computer vision <> Computer Vision deals with the processing and analysis of visual information from the real world. It involves tasks such as image recognition, object detection, and scene understanding.||
+Do you have free courses? <> No, there are free workshops and demo sessions.||
+how much is the course fee <> Please mail to cogxta or contact your advisor||
+do you provide placement support or assistance <> Yes, will provide placement assistance but not placement guarantee||
+will i get a job <> it is depend on how much you learn and present your skills||
+do you refund course fee <> yes, if you have decided to quit from course within a week or 7 days, your fee will be refunded 100%||
+I did computer science, what course <> you can learn from data analytics to data science||
+I did BE or B.tech, what course <> you can start from basic python and move to ML||
+I did BCA, MCA, what course <> you can start with python then learn data analytics||
+I am final year student <> learn from basics, python is important to do analytics and ML models||
+waht is class timings <> weekdays 7pm to 9pm, weekends 10am to 12pm||
+do you have any internships <> please check with cogxta research team||
+i need final year project support <> sure, please mail to cogxta||
+where is your office or center <> Our registered office is at Ambattur, Chennai...also there is a branch office at Manapakkam, Chennai||
+Do you provide fee discounts <> Talk to your advisor for any active discounts||
+
+

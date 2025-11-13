@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["check cooling cabinet "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

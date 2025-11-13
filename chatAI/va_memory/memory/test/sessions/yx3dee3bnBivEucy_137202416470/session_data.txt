@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what are the three primary functions of a radar system ", "yes ", "what are the common causes of radar system failures in adverse weather conditions "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

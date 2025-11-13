@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["how to reduce added suage ", "how to reduce added suagar ", "how to reduce added sugar ", "calculate bmi "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["how to reduce added suage ", "how to reduce added suagar ", "how to reduce added sugar ", "calculate bmi "]}

@@ -1,0 +1,1 @@
+{1: {'user': 'what are the antenna weekly routines ', 'bot': ['2nd API CALL']}}

@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what is fault finding ", "what is general fault finidng philosophy ", "fault localisation ", "fault detection ", "fault detection ", "fault detection "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

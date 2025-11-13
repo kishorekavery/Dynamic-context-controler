@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["for testing and monitoring a ttw  ( tele type writer )  can be connected to the lw 08 r "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

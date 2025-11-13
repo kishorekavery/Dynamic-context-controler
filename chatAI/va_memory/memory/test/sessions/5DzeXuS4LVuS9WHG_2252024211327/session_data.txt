@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what is welness ", "health tips ", "diabetes welness tips ", "feeling unbearably tense "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

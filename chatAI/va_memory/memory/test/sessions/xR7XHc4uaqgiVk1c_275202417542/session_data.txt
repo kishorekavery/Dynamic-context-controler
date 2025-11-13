@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["visual inspection of bearing drive oil of antenna ", "correlator failure ", "correlator failure ", "correlator failure ", "power supply is introduced in vextms "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

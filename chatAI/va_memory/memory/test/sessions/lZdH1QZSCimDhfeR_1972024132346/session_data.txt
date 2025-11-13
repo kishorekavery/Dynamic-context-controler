@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["why antenna is nto rotating ", "saltwater exposure detected ", "motor not responding ", "yes ", "motor not responding ", "motor not responding ", "electromagnetic interference present . ", "corrosion on connections "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

@@ -1,0 +1,1 @@
+{1: {'user': 'no not a company ', 'bot': ["I don't find any relevant information in my knowledge base"]}}

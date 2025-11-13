@@ -1,0 +1,3 @@
+2022-07-18 20:35:13.920682;1;dost;0;['aircraft structural repair'];n;0:00:39.879409
+2022-07-18 21:08:52.036986;1;dost;0;['aircraft repair manual'];n;0:00:30.944490
+2022-07-18 21:34:30.044164;1;dost;0;['aircraft maintainence and repair'];n;0:01:02.317613

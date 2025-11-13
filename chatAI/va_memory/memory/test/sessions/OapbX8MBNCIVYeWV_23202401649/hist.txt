@@ -1,0 +1,1 @@
+{1: {'user': 'top good ai companies in india ', 'bot': ['Some top AI companies in India include TCS, Infosys, Wipro, HCL Technologies, and Tech Mahindra. These companies have made significant contributions to the field of AI through research, development, and implementation of innovative technologies.']}}

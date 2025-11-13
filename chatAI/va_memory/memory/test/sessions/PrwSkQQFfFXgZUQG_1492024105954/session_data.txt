@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what is OCCASIONAL ROUTINES in RAWL radar", "what is OCCASIONAL ROUTINES in RAWL radar", "what is THREE MONTHLY ROUTINES", "Antenna three monthly routines"], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

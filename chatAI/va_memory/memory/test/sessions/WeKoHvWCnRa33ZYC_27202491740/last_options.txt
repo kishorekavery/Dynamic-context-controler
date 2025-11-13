@@ -1,0 +1,1 @@
+['Diabetes', 'High Blood Pressure', 'Coronary Heart Disease', 'Heart Failure', 'COPD', 'Asthma', 'Renal Disease', 'Cancer', 'Any other significant condition', 'None']

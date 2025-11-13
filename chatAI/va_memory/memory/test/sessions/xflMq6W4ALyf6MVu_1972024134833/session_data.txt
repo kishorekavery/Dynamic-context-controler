@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["corrosion on connections . ", "signal strength fluctuating ", "radar display blank ", "purpose of the radar monitor ", "some pool control command "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

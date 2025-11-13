@@ -1,0 +1,1 @@
+{1: {'user': 'radar not working ', 'bot': ["I don't find any relevant information in my knowledge base"]}}

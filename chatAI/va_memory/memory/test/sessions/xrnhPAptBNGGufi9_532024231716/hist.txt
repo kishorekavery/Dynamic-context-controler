@@ -1,0 +1,1 @@
+{1: {'user': 'car engien parts ', 'bot': ['Some common car engine parts include the cylinder block, cylinder head, pistons, crankshaft, camshaft, valves, spark plugs, and fuel injectors. These components work together to facilitate the combustion process and power the vehicle.']}}

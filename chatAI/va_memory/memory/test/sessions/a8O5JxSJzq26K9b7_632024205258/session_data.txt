@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["world map ", "car engine part "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["world map ", "car engine part "]}

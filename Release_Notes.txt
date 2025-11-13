@@ -1,0 +1,21 @@
+Pending:
+1.Personalize rag training
+2.Integration of defect book data(data.json)
+3.LLM integration through api
+4.Verbalizing and fine-tuning
+5.Option to add voice notes in chat window
+
+25/5/2024:
+RAG training integrated to DC2 upload UI
+API folder added for llm api
+
+24/5/2024:
+Defect book UI integration completed
+image and keyword upload included in defect book
+
+23/5/2024:
+RAG system issues fixed and integrated
+
+21/5/2024:
+STT Integration completed
+

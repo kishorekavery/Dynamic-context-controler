@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["power supply is introduced in vextms ", "power supply is introduced in vextms "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

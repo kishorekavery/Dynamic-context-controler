@@ -1,0 +1,1 @@
+{1: {'user': 'how are you ', 'bot': ["I'm an AI digital assistant, so I don't have personal feelings or emotions, but I'm here to help you with any questions or tasks you have. How can I assist you today?"]}}

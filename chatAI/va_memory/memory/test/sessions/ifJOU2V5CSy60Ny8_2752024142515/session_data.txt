@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["procedure for load fault ", "procedure for load fault ", "procedure for load fault "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

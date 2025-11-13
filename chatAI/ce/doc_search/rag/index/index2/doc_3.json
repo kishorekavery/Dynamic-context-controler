@@ -1,0 +1,1387 @@
+{
+    "1": [
+        " RESTRICTED HOME PAGE  INBR No.",
+        "4344C (3) Ordering No.",
+        "9102 038 110 68  RADAR MONITOR 9000 RM9000  (L-BAND SURVEILLANCE RADAR - RAWL 02 Mk III) FOR G-CLASS  INSTRUCTION MANUAL  MARCH 2010  Manufactured By  BHARAT ELECTRONICS Ltd. Jalahalli, Bangalore - 560 013, India  RESTRICTED"
+    ],
+    "2": [
+        " L-BAND SURVEILLANCE RADAR - RAWL 02 Mk Ill for G-CLASS  FIRST EDITION : MARCH 2010"
+    ],
+    "3": [
+        " RECORD OF CHANGES  = a] s ~ $ & $ s ~  Authority  Name & Rank  in Block Letters  Notice Number"
+    ],
+    "5": [
+        " ASSOCIATED HANDBOOKS  Technical Literature for LW08 Radar System (RAWL 02 MK 3) for G-Class   1121 100 480 27 comprises of the following:  SI  No.",
+        "Description  Handbooks for LW08 Radar System  Configuration Baseline Document  Information for Installation  Handbook 9501 817 937 consisting of:  -Part 1 System Description -Part 2A Functional Description -Part 2B Mechanical Description -Part 3 Operating Instructions  Handbook 9501 817 938 consisting of:  -Part 4 Maintenance Instructions -Part 5 Adjustment Procedures -Part 8 Catalogue of General Information  Handbook Service Diagrams  Part 6A  Part 6B   Fault Finding Procedures 9501 817 939 consisting of:  -Part 6B(1) Fault Finding Procedures at system level  Fault Finding Procedures at Functional level  -Part 6B(3) Test Package Manual  -Part 6B(2)  Combined Handbook for LW08 and VEC Parts catalogue for LW08+VEC consisting of: -Part 7  Handbook for BTC with drawings  Handbook for VEXTMS with drawings  RAWL 02 Mk III for G-Class  Part No.",
+        "IHSA No.",
+        "9102 038 020 47  9501 817 898 XX 276IN Modified  9501 817 937 XX 276IN  Modified  9501 817 900 XX 9501 817 901 XX 9501 817 902 XX 9501 817 903 XX  9501 817 938 XX 276IN  Modified  9501 817 904 Xx 9501 817 905 XX 9501 817 191 XX  9501 817 906 XX 276IN Modified  9501 817 939 XX 276IN  Modified  9501 817 907 XX  9501 817 908 XX  9501 817 909 Xx  9501 817 910 XX 276IN Modified  276IN Modified  276IN Modified  Ordering No.",
+        "/INBR No.",
+        "9102 038 020 47/ 4342 (1) Ver 1.2  9102 038 030 17/ 4342C (2)  9102 038 040 84/ 4342C (3)  9102 038 050 54/ 4342C (4)  9102 038 060 24/ 4342C (5)  9102 038 070 91/ 4342C (6)  9102 038 080 61/ 4342C (7)  9102 038 090 31/ 4344C (1)  9102 038 100 01/ 4344C (2)"
+    ],
+    "7": [
+        " SI  No.",
+        "10.",
+        "11.",
+        "12.",
+        "13.",
+        "14.",
+        "15.",
+        "16.",
+        "Description  Radar Monitor Manual Ranatec (Type 9000)  Operating Instruction Manual for Purity Meter  Handbook for Waveguide drier (WGD150) and External Air Supply Unit (with External Reduction/Filter Unit)  DRAWINGS : Book 1 of 5 (9156 051 060xx to 9556 700 247xx)  Book 2 of 5 (9556 700 248xx to 9556 704 602xx) Book 3 of 5 (9556 704 608xx to 9556 734 162xx) Book 4 of 5 (9556 736 159xx to 9556 015 816xx) Book 5 of 5 (9556 015 817xx to 9556 832 055xx)  (Document Type Code: BD, NW, SL, NS, CCU, PL, SD, GA, WL, WD, PTP, CL, AS, CL, AS)  Ship Specific Installation Document  System Handbook for Radar Interface Unit (RIU) - G - Class  Interactive Electronic Technical Manual (IETM)   DVD/CD  RAWL 02 Mk III for G-Class  Part No.",
+        "IHSA No.",
+        "9501 903 744 Xx  Ordering No.",
+        "/INBR No.",
+        "9102 038 110 68/ 4344C (3)  9102 038 120 38/ 4344C (4)  9102 038 130 08/ 4344C (5)  9102 038 170 82/ 4342C (8) Bk  9102 038 180 52/ 4342C (8) Bk2 9102 038 190 22/ 4342C (8) Bk3 9102 038 200 89/ 4342C (8) Bk4 9102 038 210 59/ 4342C (8) Bk5  9102 038 140 75/ 4342C (9)  9102 038 150 45/ 4342C (10)  9102 038 160 15"
+    ],
+    "9": [
+        " PREFACE  DESCRIPTION OF VARIANTS  INTRODUCTION  1.",
+        "The RAWL 02 Mk III system have been supplied to Indian Navy   eleven in numbers.",
+        "The systems are supplied for INS Mysore, INS Betwa, INS Beas, ND (MB), INS Viraat, PISA and G-Class (refer Table 1).",
+        "RAWL 02 MK III is supplied in four configurations as listed below:  TABLE 1 RAWL 02 Mk III System Part Nos supplied for Ships/Establishment  Configuration _is\" BEL Part Number  INS Mysore , ND (MB) | 1120 600 221 20  INS Betwa, INS Beas,  2.",
+        "2, 3,5 Ne yee 1120 035 539 58 3 3.",
+        "6, 7,8 P15A 4120 603 090 46 3 4.",
+        "9,10,11 | G-Class (Ganga, 1121 100 480 27 3  Gomati, Godavari)  Differences between the radar system RAWL 02 Mk III (LW 08) supplied for different Ships/Establishments  2.",
+        "Differences between 4 variants of RAWL 02 Mk III have been supplied as below: (a) RAWL 02 Mk III supplied for ships 1, 4 and 2, 3, 5 (refer Para 7).",
+        "(b) RAWL 02 Mk III supplied for Ships 1-5 and P15A (refer Para 11).",
+        "(c) RAWL 02 Mk III supplied for P1SA and G-Class (refer Para 47).",
+        "RAWL 02 Mk III - G-Class / Preface -Al-"
+    ],
+    "10": [
+        " 3.",
+        "The RAWL 02 Mk III configuration consists of (refer Table 2):  TABLE 2  RAWL 02 MK III Configuration  Systems 2, 3, 5  Systems 9, 10, 11  Systems 1, 4 (INS Mysore, (INS Betwa, Systems 6,7,8 | (G-Class (Ganga, Manufacturers ND (MB)) INS Beas, (P15A) Gomati, INS Viraat) Godavari))  4, | Stabilized | 4420 600 202 77 | 1120 035 526 97 | 1120 600 202 77 - Mis Thales Antenna  Ja, | Unstabilized - - - 1121 100 479 30 Mis Thales Antenna Mast 1120 035 535 70  2 | dent 1120 600 222 17 or 1120 600 222 17 - M/s Thales adapter 1120 600 213 44 Man aloft  3.",
+        "| switch 1120 035 528 91 | 1120035 52891 | 112003552891 | 112180131788 M/s Thales (MAS) Hydraulic  4.",
+        "| Power unit | 1120035 529 88 | 1120035 529 88 | 1120 035 529 88 - Mis Thales (HPU)  5.",
+        "Gansmitter 1120 031 716 81 | 1120031716 81 | 1120600 203 74 121 000 348 14 B.E.",
+        "6.",
+        "| WGAssy.",
+        "| 112003171875 | 112003171875 | 112060332617 | 1121 102 096 29 B.E.",
+        "7.",
+        "Repelver 1120 600 225 08 | 112003171778 | 1120600 204 71 121 000 345 23 BE Cooling  8.",
+        "| Cabinet 1120 031 715 84 | 112003171584 | 112003171584 | 1120031715 84 B.E  g, | Video 4120 031 714 87 | 1120031 714 87 - - BE Extractor  10.",
+        "| VEX-TMS - - 1120 600 206 65 | 1121 000 346 20 B.E  44, | Backup - - 1120 600 208 59 | 1120600 208 59 M/s Thales  transmitter  (a)  (b)  -A2-  RAWL 02 Mk III configuration for systems Stabilized antenna, mast adapter, man aloft switch, hydraulic power unit, transmitter cabinet, receiver cabinet, waveguide assembly, cooling cabinet and  video extractor.",
+        "-5 (refer Fig.",
+        "1) consists of  Para 7 describes the differences between system 1, 4 (INS  Mysore, ND (MB)) and system 2, 3, 5 (INS Betwa, INS Beas, INS Viraat).",
+        "The system configurations for P15A (refer Fig.",
+        "2) consists of Stabilized antenna, mast adapter, man aloft switch, hydraulic power unit, transmitter cabinet, receiver cabinet, waveguide assembly, cooling cabinet, VEXTMS and backup  RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "11": [
+        " transmitter.",
+        "Para 11 describes the differences between systems supplied for ships 1-5 and PISA.",
+        "(c) The system configurations for G class (refer Fig.",
+        "8) consists of unstabilized antenna, mast adapter, man aloft switch, transmitter cabinet, receiver cabinet, waveguide assembly, cooling cabinet, AHRS, VEXTMS and backup transmitter.",
+        "Para 47 describes the differences between systems supplied for G-class and PISA.",
+        "5.",
+        "RAWL 02 Mk III with certain changes operates on either 50 Hz or 60 Hz.",
+        "Systems 1, 4 operate on 50 Hz supply.",
+        "Systems 2, 3, 5 operate on 60 Hz.",
+        "Para 7 explains the differences between systems 1, 4 and systems 2, 3, 5.",
+        "6.",
+        "The system configurations for systems 1-5 and P15A are given in Fig.",
+        "| and Fig.",
+        "2.",
+        "Antenna System  = Man-aloft-switch  oa  | Hydraulic  Power  \" (HPU)  1 Ship s  Cooling Cabinet Transmitter  5 Cabinet  A;  Ship s data (analog)  1 Ship s cooling water Command & Control Ship's Data  Tracks / track Control  Video Extractor (VEX)      FIG.",
+        "1 RAWL 02 Mk III Configuration Supplied for Systems 1-5  RAWL 02 Mk III - G-Class / Preface -A3-"
+    ],
+    "12": [
+        " Antenna System  [ ] Man-aloft-switch  Backup Transmitter Cabinet (BTC)   - |B | Hydraulic Power * Unit (HPU)   4 4  ' \"Cooling  ; , Cooling water Cooling Cabinet Receiver Cabinet - oo EN Transmitter  i: Cabinet ]    : i    ESM &MISU  Ship s data (analog)  Combat Management system Ship's Data  i} t ' Interface Unit |  Remote Control Tracks / track Control VEX-TMS < > J SAM WCS data Ti Chilled Water Plant ==  IFF GYRO LOG  FIG.",
+        "2 RAWL 02 Mk III Configuration Supplied for P15A  DIFFERENCES BETWEEN SYSTEMS SUPPLIED FOR SYSTEM 1, 4 AND SYSTEM 2, 3, 5  7.",
+        "(a) RAWLO2 Mk -III supplied with certain changes operates on either 50 Hz or 60 Hz supply.",
+        "System 1, 4 (INS Mysore, ND(MB) operates on 50 Hz and System 2, 3, 5 (INS Betwa, INS Beas, INS Viraat) operates on 60 Hz (refer Table 3).",
+        "The succeeding paragraphs 7(b) to 10 describe the changes required between Systems 1, 4 and 2, 3, 5.",
+        "(b) The below deck equipment consisting of Transmitter Cabinet, Receiver Cabinet, Video Extractor and Cooling Cabinet work on 440 V, 3 Phase supply whose frequency can be 50 Hz or 60 Hz.",
+        "(c) The above deck equipment namely the Stabilised antenna and Hydraulic Power Unit are modified for working with 380 V, 3 Phase, 50 Hz supply or 440 V, 3 Phase, 60 Hz supply.",
+        "-A4- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "13": [
+        " (d) The changes to HPU are only for power supply voltage and not for frequency; hence there is no Part No.",
+        "change.",
+        "The requisite changes in the input power supply connections in the HPU are indicated in the OEM supplied handbook of HPU (Ordering No.",
+        ": 9102 008 690 58).",
+        "(e) The changes to the Stabilised antenna are carried out in factory for keeping the same antenna rotation rate of 7.5/15 rpm for 50 Hz or 60 Hz.",
+        "Changes are the different drive motor and the gearbox in B-drive.",
+        "Hence the part numbers of these devices are different.",
+        "(f) The change in power supply frequency has also necessitated an embedded program change in Receiver cabinet, in two MPU boards.",
+        "Hence part numbers of MPU boards and associated part numbers have been changed.",
+        "(g) The change of part numbers however does not necessitate any change in technical description, maintenance or repair of the concerned parts as the items are form and functional replaceable.",
+        "The technical manual references have to be read in conjunction with the following cross-reference Table 3.",
+        "(h) L-Synth Part No.",
+        "9556 734 162XX - The L-Synth part number 9556 734 080XX has been changed by OEM to 9556 734 162XX, however the reference mentioned in handbooks is 9556 734 080XX.",
+        "Hence for all references in the technical manuals for L-Synth Part No.",
+        "9556 734 080XX read changed part no.",
+        "9556 734 162XX.",
+        "The part number 9556 734 060XX is changed to 3522 500 57617.",
+        "The L-Synth may be any one of the part numbers.",
+        "TABLE 3  Variants and its References  FOR 50 Hz FOR 60 Hz Description | HSA/THALES INS BETWA and INS BEAS) & P REE ((INS MYSORE) & ND(MB)) ( Wea ) Read Read HSA/THALES | PARTNo.",
+        "| HSA/THALES | PART No.",
+        "REF as REF as  0 | RAWLO2Mk-III 9156 050 808XX 9156 050 809XX  1 Stabilised 9156 202 492xx | 9156 202 492xx | 112060020277 | 9156 202 336XX | 1120035 526 97 2 | BDrive 9156 519 819XX | 9156 519 819XX - 9156 519 O65XX -  3 | Motor 3522 500 53881 | 352250053881 | 474111610126 | 352250044472 | 4741 116 10223 3 | Gear Assy 3522 500 53882 | 3522 500 53882 - 3522 500 47547 -  1 Receiver 9156 214 305XX | 9156 214 305Xx | 1120600 22508 | 9156 214 225xx | 112003171778 2 | Cabinet 9156 450 094xx | 9156 450 094xx - 9156 450 O76XX -  4 | MPU (A/30) 9156 714 318XX | 9556 714 425xx | 1120038 89190 | 9156714318xXX | 1120031 74106 2 | Card Unit 9156 502 690xx - 9156 502 682xx | 9156 502 690xx -  3.",
+        "| ACU 9156 519 820xx - 9156 519 780xx | 9156 519 820xx -  4 | MPU (A/29) 9556 714 213xx | 9556714 213xx | 112003191178 | 9556714 418xx | 1120038 558 22  RAWL 02 Mk III - G-Class / Preface -A5-"
+    ],
+    "14": [
+        " Mast Adapter  8.",
+        "The mast adapter is part of the installation material (which is only a mechanical structure) is ship-specific and its part number is specific to the ship fit.",
+        "Bel Part No.",
+        "9.",
+        "For equivalent BEL Part nos.",
+        "of assemblies refer equivalent list available in Handbook Part 7 - Parts Catalogue (9501 817 910 XX) (Ordering No.",
+        "9102 008 660 51).",
+        "Hydraulic Power Unit  10.",
+        "The Hydraulic power unit (HPU) is designed for operation at 440 V, 50 Hz, and 3 ph.",
+        "When the hydraulic power unit is operated on 380 V, 50 Hz, 3 ph the power supply connections should be changed as shown.",
+        "Refer Hydraulic Power Unit manual supplied by OEM - M/s Parker b.v, Holland.",
+        "ea.",
+        "|3  $1 A A A PRIM.",
+        "pe ae be 1-3-5: 380 VRC 2-4-6: 440 VRC 2 4 6 8 SEC.",
+        "9-10-11 9 10 11 FIG.",
+        "3  Power Supply Connections for Hydraulic Power Unit  DIFFERENCES BETWEEN SYSTEMS SUPPLIED FOR SHIPS 1-5 AND P15A  11.",
+        "(a) RAWL 02 Mk III system supplied to P15A class of ships differs from systems supplied to ships 1-5 due to addition of backup transmitter (Refer Fig.",
+        "2).",
+        "The introduction of backup transmitter reduces the life cycle costs of the TWT and increasing the radar system availability.",
+        "The radar with certain changes is modified for operation with backup transmitter.",
+        "The succeeding paragraphs 11 (b) to 46 describes the differences from system 1-5 to PISA.",
+        "(b) An RF Coupler splits the RF input signal and supplies to TWT and BTC.",
+        "This requires modification in the transmitter cabinet.",
+        "LNTAs in the transmitter cabinet are placed in the BTC.",
+        "STC signals are fed to the BTC from the receiver.",
+        "The RF circuit in the transmitter is modified (refer Fig.",
+        "4).",
+        "-A6- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "15": [
+        " (c) Control of the BTC is done either from local control panel of the transmitter or by remote.",
+        "This requires addition of control switches and PCB CTRLLW on the LCP-PR-UN of transmitter.",
+        "The status and tellbacks from BTC are sent to transmitter cabinet and receiver cabinet.",
+        "LCP-PR-UN is modified (refer Fig.",
+        "5).",
+        "12.",
+        "The waveguide assembly is completely modified to connect transmitted signal either from TWT or BTC (refer Fig.",
+        "7).",
+        "13.",
+        "The Video extractor is replaced by state of the art VEXTMS.",
+        "14.",
+        "Hence changes in part numbers between systems supplied for 1-5 and PISA (refer Tables 4 to 10 below.",
+        "List of PCBs and Items that are modified between P15A and other systems  15.",
+        "EPROM programmes are modified in the following PCBs (refer Table 4):  TABLE 4  List of PCBs and Items that are modified in receiver between P15A and other systems i FOR 50 Hz FOR 60 Hz (INS MYSORE (P15), ND(MB)) | (INS BETWA, INS BEAS, INS VIRAAT) - P16A FOR PISA  MPU (A/30) 9556 714 425xx | 1120 038 891 90 9156 714 318xx 1120 031 741 06 9556 015 830xx | 1121 000 867 09  AGCSTC (AA/04) | 9556 723 063xx | 1120 031 930 21 9556 723 063xx 1120 031 930 21 9556 015 814xx | 1121 000 858 36  AGCSTC  (AA/O5) 9556 723 063xx | 1120 031 930 21 9556 723 O63xx 1120031 930 21 9556 015 829xx | 1121 000 859 33  MPU (A/29) 9556 714 213xx | 1120 031 911 78 9556 714 418xx 1120 038 558 22 9556 714 213xx | 1120031 911 78  16.",
+        "Termination resistor R5 is removed in PCB Video amps to increase the gain of the video signal (refer Table 5).",
+        "TABLE 5 Change in Video Amps PCB  FOR 50 Hz FOR 60 Hz FOR 50 Hz  Description (INS BETWA, INS BEAS, (INS MYSORE (P15), ND(MB)) INS VIRAAT) - P16A (P15A)  Video Amps | 9556 701 717xx | 112003184873 | 9556 701 717xx | 112003184873 | 9556 015 818xx | 1121 000 864 18  RAWL 02 Mk III - G-Class / Preface -A7-"
+    ],
+    "16": [
+        " TABLE 6  List of Assemblies completely replaced between P15A and other systems  Descrip FOR 50 Hz FOR 60 Hz FOR 50 Hz  -tion | (INS MYSORE (P15), ND(MB))  (INS BETWA, INS BEAS, INS VIRAAT) - P16A (P15A)  Vertis 9156 204 299xx | 1120 031 714 87 | 9156 204 299xx | 1120 031 714 87 | 9156 201 435xx | 1120 600 206 65  TABLE 7  List of Items introduced newly in P15A  Description FOR 50 Hz FOR 60 Hz FOR 50 Hz (INS MYSORE (P15), | (INS BETWA, INS BEAS, (P15A) INS VIRAAT) - P16A  (Purchased Part from M/s Thales)  TABLE 8 List of Items added for P15A in LCP-PR-UN of Transmitter Cabinet  CTRLLW 9556 831 O95XX | 1121 000 870 97 1 Backplane 9198 720 481XX | 1121 000 871 94 1 Switch 3522 500 05654 | 4716 105 601 86 3 Lamp 3522 500 17054 | 4569 103 801 30 3 LED 3522 500 50605 | 4460 110 201 38 1 Plug 3522 500 48868 | 4655 187 204 02 1 Conn. Block 3522 500 31693 | 4636 155 604 20 1 Plug 3522 500 48867 | 4655 187 203 05 1 Relay 3522 500 25396 | 4680 106 201 38 1 Diode 3522 500 09909 | 4232 004 001 31 3 Resistor 3522 500 53659 | 4009 105 702 14 1  -A8- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "17": [
+        " TABLE 9  List of Cabinets that have undergone wiring change between P15A and other systems  For 60 Hz LO} Li | L2] L3 | L4 | LS | Description  _ es   Read HSA REF PART No.",
+        "Read HSA REF PART N PART No.",
+        "Trans.",
+        "Cab Cabinet 9156 412 241xx | 112003171972 | 9156412 241xx | 112003171972 | 9556 015 817xx | 1121000 855 45  LCP-PR-UN | 9156 519 231xx | 112003173233 | 9156519 231xx | 112003173233 | 9556 015 816xx | 1121000 854 48  Receiver Cabinet  Cabinet 9156 450 094xx | 112003172166 | 9156 450076xx | 1120031 72166 | 9556 015 812xx | 1121 000 865 15  TIM.",
+        "Rack 9156 502 396xx | 112003172263 | 9156502 396xx | 1120031 72263 | 9556 015 811xx | 1121 000 861 27  9156 502 679xx | 112003172845 | 9156502 679xx | 1120031728 45 | 9556 015 810xx | 1121000 860 30  Vid.",
+        "Proc 9156 502 680xx 1120 031 729 62 9156 502 680xx | 1120031 72962 | 9556 015 826xx | 1121 000 862 24  TABLE 10  Level Wise difference between P15A and other system  4 alles Disecihesn For INS Mysore & ND(MB) ForINSBetwa,Beas&Viraat | PIA [Resa nonneros [Pann | Rmveanerm [PARTI |  RAWLO2Mk-Ill 9156 050 808xx 9156 050 809xx 9156 051 060xx 1120 603 090 46 Stabilised antenna | 9156 202 492xx | 112060020277 | 9156 202336xx | 112003552697 9156 202 492xx 1120 600 202 77 B.Drve 9156 519 819xx | 112110111756 | 9156519 065xx - 9156 519 819xx 1121 101 117 56 Motor 3522 500 53881 | 4741 116101 26 | 3522500 44472 | 4741 116 102 23 3522 500 53881 4741 116 101 26 Gear Assy 3522 500 53882 : 3522 500 47547 - 3522 500 53882 :  Key 2522 703 01128 : 2522 703 01127 : 2522 703 01128  3 3 3 - = Trans.",
+        "Cab 9156 214 224xx | 1120031 71681 | 9156 214 224xx 1120 031 716 81 9556 015 815xx 1120 600 203 74  Cabinet 9156 412 241xx | 112003171972 | 9156 412 241xx 1120 031 719 72 9556 015 817xx 1121 000 855 45 LCP-PR-UN 9156519 231xx | 1120031 73233 | 9156519231x | 112003173233 | 9556015816 | 1121000854 48  Receiver Cabinet 9156 214 305xx | 1120600 22508 | 9156 214 225xx 1120 031 717 78 9556 015 808xx 1120 600 204 71 1120031 721 66 | 9156 450076 | 112003172166 | 9556015812  | 1121000865 15 FCT-UN 9156 502 674xx | 112003172554 | 9156502 674xx 1120 031 725 54 : 1121 000 856 42 TIM, RACK 9156 502 396xx | 112003172263 | 9156502306 | 112003172263 | 9556015 811xx | 1121000861 27 MPU (A/30) 9556 714 425xx | 1120038 891.90 | 9156714318 | 112003174106 | 9556015830x | 112100086709 9501 723 72501 | 437511235282 | 950172350303 | 4375 107 347 62 9501 723 83801 4375 117 308 55  9501 723 72601 | 437511235379 | 950172350403 | 4375 107 34859 9501 723 83901 4375 117 309 52 REC.RACK 9156 502 678xx | 112003172748 | 9156502678xx | 1120031 727 48 9556 015 809xx 1121 000 857 39  RAWL 02 Mk III - G-Class / Preface -A9-"
+    ],
+    "18": [
+        " TABLE 10 (Contd..) Level Wise difference between P15A and other system  ReadHSAREF as | __PARTNo.",
+        "_| Read HSA REF as PART No.",
+        "Read HSA REF as PART No.",
+        "ey Peps [4]e] ere | For INS Mysore & NDINB) For NS Botwa, Beasa viet  [PSASC~*~*d 3  RACK  9156 502 679xx  1120 031 728 45  9156 502 679xx  1120 031 728 45  9556 015 810xx  1121 000 860 30  AGCSTC (AA/04)  9556 723 O63xx  1120 031 930 21  9556 723 063xx  1120 031 930 21  9556 015 814xx  1121 000 858 36  AGCSTC  9501 722 16702  4375 107 334 04  9501 722 16702  4375 107 334 04  9501 723 84000  4375 117 306 61  AGCSTC (AA/O5)  9556 723 063xx  1120 031 930 21  9556 723 063xx  1120 031 930 21  9556 015 829xx  1121 000 859 33  AGCSTC  9501 722 16702  4375 107 334 04  9501 722 16702  4375 107 334 04  9501 723 84100  4375 117 307 58  VID.PROC  9156 502 680xx  1120 031 729 42  9156 502 680xx  1120 031 729 42  9556 015 826xx  1121 000 862 24  VIDEO.RACK  9156 502 681xx  1120 031 730 39  9156 502 681xx  1120 031 730 39  9556 015 827xx  1121 000 863 21  BACK PLANE  9556 720 070XX  1120 031 924 39  9556 720 070XX  1120 031 924 39  9198 720 480XX  1121 100 406 55  VIDEO AMPS:  9556 701 717xx  1120 031 848 73  9556 701 717xx  1120 031 848 73  9556 015 818xx  1121 000 864 18  ACU  9156 519 820xx  1120 031 738 15  9156 519 780xx  1120 031 738 15  9156 519 820xx  1120 031 738 15  Card Unit  9156 502 690xx  1120 031 731 36  9156 502 682xx  1120 031 731 36  9156 502 690xx  1120 031 731 36  MPU (A/29)  9556 714 213xx  1120 031 911 78  9556 714 418xx  1120 038 558 22  9556 714 213xx  1120 031 911 78  2471N 2471N  9501 723 49701 9501 723 49801  4375 107 264 20 4375 107 265 17  9501 723 58801 9501 723 58901  4375 112349 91 4375 112 350 88  9501 723 49701 9501 723 49801  4375 107 264 20 4375 107 265 17  WG.ASSY  9156 222 161xx  1120 031 71875  9156 222 161xx  1120 031 718 75  9198 222 161xx  1120 603 326 17  VEXIVEXTMS  9156 204 299xx  Changes in Transmitter Cabinet  17.",
+        "1120 031 714 87  functional diagram given in Fig.",
+        "4 below :  ANTENNA  GICD5) RF_INP  coS  cp7  9156 204 299xx  Gow  bd]  J  MAB CABLE  SOURCE  NOISE  1120 031 714 87  <J  9156 201 435xx  TRANS<AB rf cps | cp coe | cb10  uo  x  f z= =  z   4 n 4  u!",
+        "ge gp fg g  = bh oO bh of  FIG.",
+        "4  -A10-  Functional Diagram RF Circuit  1120 600 206 65  RF IN is split by a co-coupler U3 (3522 500 23729) and sent to TWT and BTC.",
+        "Refer  COOL-CAB cpS  RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "19": [
+        " 18.",
+        "The switches TWT Pre-heat, TWT, BTC are added on the local control panel for selecting TWT or BTC or start heating of the BTC.",
+        "The figure below indicates the additional switches.",
+        "19.",
+        "Control of the BTC and status of BTC is reported to LW08 by CTRLLW - 1121 000 870 97 (9556 831 095XX).",
+        "CTRLLW is mounted in the local control panel unit of transmitter cabinet along with a backplane - 1121 000 871 94 (9198 720 481XX).",
+        "CTRLLW receives all control signals from LCP or remote and gives the go ahead for transmission either to the BTC or TWT.",
+        "20.",
+        "Selection of the transmitting power source for the antenna - TWT or BTC is done by means of manual operation in the waveguide switch.",
+        "RF power can also be sent to the RF load (for test or maintenance purposes).",
+        "21.",
+        "LCP-PR-UN switches OFF/STNDBY/RDY/TRMT are used for BTC and TWT.",
+        "22.",
+        "Waveguide switch position has to be changed manually from ANT to load, BTC to TWT.",
+        "23.",
+        "Transmission has to be stopped before changing over the waveguide switch position.",
+        "24.",
+        "For test and maintenance purpose, TWT can be connected to RF load when BTC is connected to antenna and vice versa.",
+        "25.",
+        "Before switching on the waveguide switch from BTC to TWT operation, the TWT is pre-heated.",
+        "26.",
+        "Control of the BTC and status of BTC is reported to LW08 by CTRLLW (9556 831 095XX).",
+        "CTRLLW is mounted in the local control panel unit of transmitter cabinet along with a backplane (9198 720 481XX).",
+        "* > 2 e @  WARNING  [SWITCH TRANSMITTER ALWAYS  twtr HY STAB WaT PLOW AIR FLOW    i  440V BEFORE STARTING ANY WORK a    * ws | os core | cine e   | nem | wom | ONE ww | cow  i ate, roumisetion  as or | 82  |(sr)| om | [-] (  TeasMitte    J FRED  OF O#O)] @   O: 203 8 ca  oe 3 i  = $ S    3  ce   aL L_  reeauency roe    so eeu aay tonal  Ais | Sis | Sune | Sie as woo.",
+        "|S |  OHO!",
+        "OHO Oi  ?",
+        "OF   @}  &  bi 3 fy  JAM BRS  iomemey tO!",
+        "@: OF OF OF Ok O70: 503  2F %  ce  TT FILAMENT  v  o 2 o = masz | case] | som | ar mae | wr | an wat | He | nvr | orc  .",
+        "uw | toe rae cf  new  6 5 6 con iv | weser LOCAL GOWIROL paNeL PROTECTION UAT  e e e 2 nal  FIG.",
+        "5 LCP-PR-UN Modified  RAWL 02 Mk III - G-Class / Preface -All-"
+    ],
+    "20": [
+        " CTRLLW  27.",
+        "The main functions on CTRLLW are: (a) Interfaces BTC with transmitter and receiver of RAWLO2 Mk III (b) Controls BTC (c) Receives status from BTC and reports to transmitter and receiver  28.",
+        "The Block Diagram of CTRLLW is given in Fig.",
+        "6 below :  LCP-PR-UN of TRANS.",
+        "CAB | STBY > TRANS.CAB REM LCP-PR-UN RES >| BS >| MAS-NC I RF ANT LOAD d RESOUT UNIT ON d HV HOLD READY TWT PRE-HEAT TWT id BTC > CTRLLW BTC_TRMT| BTC t= >| SECTOR [UNITS ON TWT BTC_ON | +> [HV HOLD TwT RESET b+ [READY TWT 5 MA [       >} REC.",
+        "CAB XMTRGOBTC , BTC_TLB BTC ON wesw it BTCFL lt RF SEL > GGP, STC AIR >| STC_SURF >| FIG.",
+        "6  Block Diagram of CTRLLW 29.",
+        "The following signals are sent from RAWL 02 Mk III to BTC.",
+        "(a) Transmit go signal for BTC and TWT are generated by XMTR-CTRL (9956 704 249XX) (A/25) PCB.",
+        "-A12- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "21": [
+        " (b) Selection of transmitting power source TWT / BTC is made either in local control panel or remote.",
+        "30.",
+        "Inputs from CTRLLW / Transmitter cabinet to BTC are listed in the Table 11 below :  TABLE 11 Inputs from CTRLLW / Transmitter Cabinet to BTC  BTC_TRMT | Transmit go for BTC, enables RF amplifiers in BTC and enables water cooling.",
+        "SECTOR Period of antenna revolution where the transmission is active.",
+        "BTC_ON Starts pumps for cooling and enables DR module and PA Module in BTC.",
+        "This is standby of BTC.",
+        "RESET Used for reset of failures.",
+        "BS Battleshort signal to override certain safety checks in case of emergency (battle).",
+        "MA Man aloft switch position to BTC indicating no presence of personnel in above deck to enable transmission.",
+        "LED TEST Used to activate LEDs of DR and PA Module.",
+        "31.",
+        "Output from BTC to CTRLLW / Transmitter cabinet is listed in the Table 12 below.",
+        "TABLE 12 Output from BTC to CTRLLW / Transmitter Cabinet  [set [ eton id  BTC_TLB | Whether BTC is in transmit mode or failure mode  32.",
+        "BTC status and waveguide switch status are given to MPU card through CPINT A/19 (9556 704 265XX) of receiver.",
+        "33.",
+        "Outputs from CTRLLW / Transmitter cabinet to Receiver are listed in the Table 13 below :  TABLE 13  Outputs from CTRLLW/ Transmitter Cabinet to Receiver  WGSW | WGSW status ANT or Load is fed to receiver  BTC failure status is fed to receiver  RAWL 02 Mk III - G-Class / Preface -A13-"
+    ],
+    "22": [
+        " 34.",
+        "CTRLLW receives the inputs listed in the Table 14 below: TABLE 14  Inputs received by CTRLLW  | Signal | Signal Description  RES, RES, from BEV.2 to CTRLLW RESOUT, RESOUT, from sync driver to CTRLLW  UNITS ON Units on from Bev.1 is fed as input to CTRLLW HV HOLD HVHOLD is given as input to CTRLLW READY Ready is fed as input to CTRLLW.",
+        "35.",
+        "CTRLLW generates the outputs listed in the Table 15 below :  TABLE 15 Outputs generated by CTRLLW  | Signal | Signal Description  UNITS ON TWT_ | UNITS ON TWT is fed to BEV.2 HV HOLD TWT HVHOLD TWT is sent to BEV.2  | READY TWT READYTWT is fed to BEV.2 |  36.",
+        "These signals are generated if no fault is present in transmitter and fed to protection card BEV.2.",
+        "Changes in Receiver Cabinet  37.",
+        "Timing signals are generated by Sync.",
+        "Gen. A/26 (9556 714 317XX) PCB and fed to BTC through DREC PCB.",
+        "(a) Sync RF SELECT (b) Sync GGP (ESM Blanking Pulse) 38.",
+        "STC air and surf are connected to BTC.",
+        "39.",
+        "Inputs from Receiver to BTC are listed in the Table 16 below:  TABLE 16  Inputs from Receiver to BTC  Enables RF amplification and triggers power measurement in PA.  RF SELECT Module.",
+        "GGP Triggers BIT measurement in PA and DR. module.",
+        "STC air and surf | For LNTAs in BTC.",
+        "-Al4- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "23": [
+        " 40.",
+        "CTRLLW receives the status signals from local control panel or remote.",
+        "The status is sent to BTC and receiver (refer Table 17).",
+        "TABLE 17 Status Signals  | Signal Signal Description  XV17P STBY TX stby.",
+        "Is given to CTRLLW  XV24P1REM Remote control is given to CTRLLW  BS Battleshort signal is given to CTRLLW and fed to BTC  MASWTX-NC Man aloft switch position is given to CTRLLW and fed to BTC  RF ANT RF ANT position is given to CTRLLW  XV15PLOAD RF Load position is given to CTRLLW  TWT Pre heat | LCP switch control is fed as input to CTRLLW  TWT LCP switch control is fed as input to CTRLLW  BTC LCP switch control is fed as input to CTRLLW  41.",
+        "BTC MODE is fed to AGCSTC through RELDA A/15 (9556 704 534XX).",
+        "42.",
+        "SYNC GGP from SYNC-GEN A/26 (9556 714 317XX) is fed as ESM blank to ESM.",
+        "43.",
+        "+15 V is fed to Video amps A/10 (9556 015 818XX) and Pulse dr. A/26 (9556 703 891XX).",
+        "Voltage regulator IC2 and capacitor Cl are removed from rack to feed +15 V directly.",
+        "44.",
+        "The service diagrams and handbooks for VEX-TMS, BTC and RAWL 02 Mk III clearly explain the functionality.",
+        "45.",
+        "For equivalent BEL part numbers for HSA/THALES references refer to Handbook Part 7 - Parts Catalogue (9501 817 910 XX).",
+        "RAWL 02 Mk III - G-Class / Preface -A15-"
+    ],
+    "24": [
+        " Change in Waveguide Assy  46.",
+        "Waveguide assy is modified to connect BTC to the waveguide switch thereby connecting either BTC or TWT to the antenna/ RF Load.",
+        "The figure below explains the scheme.",
+        "RECEIVER, BTC   WR650  ANTENNA law i    _> 1 __ coo 9028 a || a ere WG.TAPER d   g cst 8 629 Sen oO we GC25 oy GC24_ yy G23 Gc22 GC21.GC20  WG.TAPER  WG.TAPER  wLGC11  BACK-UP_ > POWER  FIG.",
+        "7  Change in waveguide Assy  DIFFERENCES BETWEEN SYSTEMS SUPPLIED FOR G-CLASS AND P15A  47.",
+        "RAWLO2 Mk III system supplied for G-class differs from systems supplied for PISA due to change of stabilized antenna to unstabilized antenna.",
+        "The radar with certain changes can be modified for operation for unstabilized system.",
+        "Configuration of RAWL 02 Mk III for unstabilized system is given in Fig.",
+        "8.",
+        "The succeeding paragraphs describe the differences from P15A to G-Class.",
+        "48.",
+        "The antenna is completely modified from stabilized to unstabilized system.",
+        "The stabilized platform is removed and modifications are implemented in antenna to prevent signal and possible detection/track loss.",
+        "49, The Hydraulic Power Unit is completely removed.",
+        "Due to the removal of HPU, control of B-drive antenna is incorporated in the PSD unit of transmitter cabinet.",
+        "Additional connectors CD2, CD3 introduced in PSD unit for the same.",
+        "A 3-ph transformer is introduced in the PSD unit to convert 440 V, 3 ph to 115 V, 3 ph to provide supply for oil heating in the B-drive.",
+        "50.",
+        "The control interface for hydraulic platform (roll, pitch controls and tellback signals) is removed in the receiver.",
+        "This requires PCBs removal and wiring modifications in ACU, card unit and receiver.",
+        "List of PCBs removed are given in Table 18.",
+        "-Al6- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "25": [
+        " 51.",
+        "AHRS is introduced to acquire ships roll and pitch data) AHRS is connected to VEXTMS.",
+        "Hence a power supply is introduced in VEXTMS.",
+        "Wiring modifications are also required to be made in VEXTMS.",
+        "52.",
+        "TR and Pre-TR limiter has been modified in the waveguide assy.",
+        "It has been replaced by a single unit solid-state TR limiter.",
+        "53.",
+        "Man Aloft Switch part no.",
+        "has been changed due to the change in part no.",
+        "by collaborator.",
+        "54.",
+        "Interconnecting cables from antenna to RAWL 02 Mk III have been modified due to removal of HPU and stabilized platform.",
+        "55.",
+        "The level wise difference between G-Class and other systems is given in Table 20.",
+        "56.",
+        "List of cabinets undergone wiring changes between RAWL 02 Mk III G-Class and other systems is given in Table 19.",
+        "37.",
+        "List of PCBs removed from RAWL 02 Mk III G-Class and other system is given in Table 18.",
+        "Antenna System  @]  Backup Transmitter } Cabinet (BTC) |  Man aloft switch  4 .",
+        "Cooling Cooling!",
+        "Transmitter  Cabinet water cabinet .",
+        ".",
+        "on E Receiver  Hi ESM &  > misu  > ay   > video  e 1 A Ship's | | --------------------- d----------- L (analogue) 1 1 L oo Combat Manaaement H Ship's i Remote VEX-TMS eects [track Attitude .",
+        "leading Interface Unit Ghitleg Water = reference  { Sensor c (AHRS) GYRO, LOG IFF, ESM, CFAR, LYNX U1  FIG.",
+        "8 RAWL 02 Mk III Configuration for G-Class  XAWL 02 Mk III - G-Class / Preface -A17-"
+    ],
+    "26": [
+        " TABLE 18  List of PCBs Removed in ACU  HSA/THALES BEL Part No.",
+        "Ckt Ref Reference  S/D Converter 9556 703 731xx 1120 031 856 49 A/11, A/12, A/14  HYDR-CONT 9556 704 260xx 1120 031 879 77 ANT SPA-LW2 9556 704 527xx 1120 031 893 35 A/21, A/22  -A18- RAWL 02 Mk III - G-Class / Preface"
+    ],
+    "27": [
+        "  Z P06 LOL LZLL | zee zos ress | ge Lez Leo oztL | xxzegzos este | ge Lez Leo ozLL | xxze9zos ost6 | 9e Lez Leo OeLL | meso zos este | wun PIED ZL 00L OL LZLL | 082 61s ress | sLsez Leo oztt | xxoez61s este | st ec Leo oztt | xo8z 61s 9s16 | si eez LeoozLt | x*08Z BLS 9stE  vz 798 000 LZLL | moze Lo gsse | pz Ze 000 LZEL | xxoze sto esse | zo@zz Leo ozLL | xx089z0s ost6 | z9Ezz LeOOeLL | O89 Z0S 9g16 | 201d  PIA O  098 000 LLL | 018 SL0 99s8 | 0 092 000 LZEL | xxoLes10 9sc6 | spec Leo ozLL | xx6z9 20s 9s16 | Sp ezz LeOOZLL | x*6z9 ZOS OSL6 yoed 2Z 198.000 LZLL | ~L1e S10 99s | 2z 198 000 LZEL | xxL18 S10 esse | eo zzz Leo ozLL | xx96e zos osi6 | eo zzz Leo OeLt | ese zos ose | EY WIL bl LOL Zot LZtL | xxoz0 os pase | st se8.000 LztL | z1Les10 age | 99 zz Leo OztL | xx9z0 sb asi | 99 1ZZ LeDOZLE | xxPEO OSr OSI6 youre  youlgeo  29y  92 L60 ZOL LZLL | XXQL9 ZOS WEES | 1S OTL LEQOTLE | XX9L97ZOG 9SLE | LS YTL LEO OTLL | XX929 TOS 9SLE | 1S 9TZ LEO OTLL | XX9L9 ZOS 9SLE yun ASd SP VSB 000 LZLL | XX9L8 SLO 9SS6 | SP PSE OOO LZLL | XXOL8 SLO 9SG6 | EE TEL LEO OTL | XXLEZ GIS OSLE | SETEL LEO OTLE | XXLEZT EBLS 9SLG | NN-Yd-dO1  Z 860 ZOL LZLL | XXLPZ TLR PEGS | SPSSEOOO LZLL | XXZL8SL0 9SS6 | TLGLL LEO OTLL | XXLbe TLR OGLE | CL GLZ LEOOTLL | XXLP2 TL OSLE youlged  youlqed  sued  ; uondussag | s1 | #7  suysks Layo pue ssu[) 5 Waecgaq WSuLYp SULIT UOS.1apuN aavy Jey} SJoUTqLD JO ISVT  3 <  |_| + | |_| Lz | | |_| |_| Lz | | |_| + | z  2 i) & 2 a _ a a & Q oO =| x = a 3S | 4  ofa  E  61 ATAVL  -A19/A20-"
+    ],
+    "29": [
+        " TABLE 20 List of RAWL02 Mk-III Subsystem and its Variants  Read HSA REF as PART No.",
+        "Read HSA REF as  0 RAWLO2 Mk-IIl 9156 050 808xx 9156 050 809xx - 9156 051 060xx 1120 603 090 46 8994 051 098xx 1121 100 480 27 1 Stabilized antenna 9156 202 492xx 1120 600 202 77 9156 202 336xx 1120 035 526 97 9156 202 492xx 1120 600 202 77 - - 1 Unstabilized antenna - - - - - - 8994 202 356xx 1121 100 479 30 2 B.Drive 9156 519 819xx 1121 101 117 56 9156 519 065xx - 9156 519 819xx 1121 101 117 56 9156 519 299xx 1121 102 730 67 Motor 3522 500 53881 4741 116 101 26 3522 500 44472 4741 116 102 23 3522 500 53881 4741 116 101 26 3522 500 44472 4741 116 102 23 Gear Assy 3522 500 53882 - 3522 500 47547 - 3522 500 53882 - 3522 500 47547 - Key 2522 703 01128 - 2522 703 01127 - 2522 703 01128 - 2552 703 01127 - 1 Trans.",
+        "Cab 9156 214 224xx 1120 031 716 81 9156 214 224xx 1120 031 716 81 9556 015 815xx 1120 600 203 74 8994 214 224xx 1121 000 348 14 2 Cabinet 9156 412 241xx 1120 031 719 72 9156 412 241xx 1120 031 719 72 9556 015 817xx 121 000 855 45 8994 412 241xx 1121 102 098 23 LCP-PR-UN 9156 519 231xx 1120 031 732 33 9156 519 231xx 1120 031 732 33 9556 015 816xx 121 000 854 48 9556 015 816xx 1121 000 854 48 PSD Unit 9156 502 676xx 1120 031 726 51 9156 502 676xx 1120 031 726 51 9156 502 676xx 120 031 726 51 8994 502 676xx 1121 102 097 26 1 Receiver Cabinet 9156 214 305xx 1120 600 225 08 9156 214 225xx 1120 031 717 78 9556 015 808xx 1120 600 204 71 8994 214 225xx 1121 000 345 23 Cabinet 9156 450 094xx 1120 031 721 66 9156 450 076xx 1120 031 721 66 9556 015 812xx 121 000 865 15 8994 450 076xx 1121 102 101 14 FCT-UN 9156 502 674xx 1120 031 725 54 9156 502 674xx 1120 031 725 54 - 121 000 856 42 - 1121 000 856 42 3 TIM.",
+        "RACK 9156 502 396xx 1120 031 722 63 9156 502 396xx 1120 031 722 63 9556 015 811xx 121 000 861 27 9556 015 811xx 1121 000 861 27 4 Sync.",
+        "Gen (A/26) 9156 714 317 xx 1120 031 740 09 9156 714 317xx 1120 031 740 09 9156 714 317xx 121 031 740 09 8993 714 430xx 1121 100 419 16 MODEAD 9501 723 49901 4375 107 343 74 9501 723 49901 4375 107 343 74 9501 723 49901 4375 107 343 74 9501 723 81201 4375 117 488 97 SYNCPT 9501 723 50001 4375 107 344 71 9501 723 50001 4375 107 344 71 9501 723 50001 4375 107 344 71 9501 723 81302 4375 117 489 94 4 MPU (A/30) 9556 714 425xx 1120 038 891 90 9156 714 318xx 1120 031 741 06 9556 015 830xx 1121 000 867 09 9556 015 830xx 1121 000 867 09 CTU 9501 723 72501 4375 112 352 82 9501 723 50303 4375 107 347 62 9501 723 83801 4375 117 308 55 9501 723 83801 4375 117 308 55 CTU 9501 723 72601 4375 112 353 79 9501 723 50403 4375 107 348 59 9501 723 83901 4375 117 309 52 9501 723 83901 4375 117 309 52 2 REC.RACK 9156 502 678xx 1120 031 727 48 9156 502 678xx 1120 031 727 48 9556 015 809xx 1121 000 857 39 9556 015 809xx 1121 000 857 39 3 RACK 9156 502 679xx 1120 031 728 45 9156 502 679xx 1120 031 728 45 9556 015 810xx 1121 000 860 30 9556 015 810xx 1121 000 860 30 4 AGCSTC (AA/04) 9556 723 063xx 1120 031 930 21 9556 723 063xx 1120 031 930 21 9556 015 814xx 1121 000 858 36 9556 015 814xx 1121 000 858 36 5 AGCSTC 9501 722 16702 4375 107 334 04 9501 722 16702 4375 107 334 04 9501 723 84000 4375 117 306 61 9501 723 84000 4375 117 306 61 4 AGCSTC (AA/05) 9556 723 063xx 1120 031 930 21 9556 723 063xx 1120 031 930 21 9556 015 829xx 1121 000 859 33 9556 015 829xx 1121 000 859 33 5 AGCSTC 9501 722 16702 4375 107 334 04 9501 722 16702 4375 107 334 04 9501 723 84100 4375 117 307 58 9501 723 84100 4375 117 307 58 2 VID.PROC 9156 502 680xx 1120 031 729 42 9156 502 680xx 1120 031 729 42 9556 015 826xx 1121 000 862 24 9556 015 826xx 1121 000 862 24 3 VIDEO.RACK 9156 502 681xx 1120 031 730 39 9156 502 681xx 1120 031 730 39 9556 015 827xx 1121 000 863 21 9556 015 827xx 1121 000 863 21 BACK PLANE 9556 720 070xx 1120 031 924 39 9556 720 070xx 1120 031 924 39 9198 720 480xx 121 100 406 55 9198 720 480xx 1121 100 406 55 VIDEO AMPS 9556 701 717xx 1120 031 848 73 9556 701 717xx 1120 031 848 73 9556 015 818xx 1121 000 864 18 9556 015 818xx 1121 000 864 18 2 ACU 9156 519 820xx 1120 031 738 15 9156 519 780xx 1120 031 738 15 9156 519 820xx 120 031 738 15 8994 519 780xx 1121 102 100 17 3 Card Unit 9156 502 690xx 1120 031 731 36 9156 502 682xx 1120 031 731 36 9156 502 690xx 120 031 731 36 8994 502 682xx 1121 101 904 23 4 MPU (A/29) 9556 714 213xx 1120 031 911 78 9556 714 418xx 1120 038 558 22 9556 714 213xx 120 031 911 78 - 1121 000 493 84 247IN 9501 723 49701 4375 107 264 20 9501 723 58801 4375 112 349 91 9501 723 49701 4375 107 264 20 9501 723 851 01 4375 117 317 28 247IN 9501 723 49801 4375 107 265 17 9501 723 58901 4375 112 350 88 9501 723 49801 4375 107 265 17 9501 723 850 01 4375 117 318 25 1 WG.ASSY 9156 222 161xx 1120 031 718 75 9156 222 161xx 1120 031 718 75 9198 222 161xx 120 603 326 17 9198 222 161xx 1120 603 326 17 2 WG PRE-TR 9556 747 609xx 1120 031 998 11 9556 747 609xx 1120 031 998 11 9556 747 609xx 1120 031 998 11 - - 2 WG TR SWITCH 9556 000 710xx 4542 111 201 96 9556 000 710xx 4542 111 201 96 9556 000 710xx 4542 111 201 96 - - 2 TR LIMITER - - - - - - - 4544 102 901 02 1 MAN ALOFT SWITCH 9556 001 376 xx 1120 035 528 91 9556 001 376 xx 1120 035 528 91 9556 001 376 xx 1120 035 528 91 9556 206 181xx 1121 801 317 88  RAWL 02 Mk III - G-Class / Preface  - A21/A22 -"
+    ],
+    "30": [
+        " 1  Description  VEX/VEXTMS LW INTERF PE7-2SE4S8/UAB  List of RAWL02 Mk-III Subsystem and its Variants  TABLE 20 (Contd..)  Read HSA REF as PART No.",
+        "Read HSA REF as PART No.",
+        "Read HSA REF as PART No.",
+        "Read HSA REF as PART No.",
+        "9156 204 299xx  1120 031 714 87  9156 204 299xx  1120 031 714 87  9156 201 435xx  1120 600 206 65  8994 201 435xx  1121 000 346 20  9156 504 329xx  1121 000 424 77  9156 504 329xx  1121 102 426 09  RAWL 02 Mk III - G-Class / Preface  9556 731 589xx  1120 603 087 55  9556 731 589xx  1121 102 427 06  - A23/A24 -"
+    ],
+    "31": [
+        " LIST OF ILLUSTRATIONS  Note: 1.",
+        "PREFACE - Details of Variants are provided in Page No.",
+        "Al to A24.",
+        "Note: 2.",
+        "Document Type Codes - Block Diagram (BD), Network Diagram (NW), Station List (SL), Installation Specifications (NS), Configuration Control for Main Unit (CCU), Parts List (PL), Schematic Diagram (SD), General Assembly (GA), Wire List (WL), Wiring Diagram (WD), Acceptance Test Procedure (ATP), Production Test Procedure (PTP), Cable Assembly Description (CL), Assembly Instruction (AS), Programming Instruction (PI)  Note: 3.",
+        "*Wherever first sheet is Key sheet, it is not included.",
+        "Description HSA REF.",
+        "Part No.",
+        "/ Document Code Fage Book 1 of 5 COOL-CAB.",
+        "9156210553 1120031 715 84 52  NW, PL, GA, WD, WL*, AS*, CL*  1120 031 723 60 SUPP RACK 9156 502 414 PL, SD, GA, DL, WD, WL*, AS*, CL* 82  1121 102 097 26 PSD-UNIT 8994 502 676xx PL, SD, GA, WD, WL, AS, CL 100  1121 101 904 23 CARD UNIT 8994 502 682xx PL, SD, GA, WD, WL, AS, CL 130  1120 031 733 30 HV UNIT 9156 519 774 PL, GA, PTP 147  1120 031 734 27 SUB MODULE 9156 519 775 NW, PL, SD, GA, WD, WL*, PTP 156  1120 031 735 24 STAB TUBE 9156 519 776 NW, PL, GA 178  1120 031 736 21 CONST C.S.",
+        "9156 519 777 NW.PL,SD,GA, WD,WL, PTP,AS, CL* 181  1120 031 737 18 SWITCH RACK 9156 519 779 PL, SD, GA, WD, WL\", AS, CL* 202  1121 102 100 17 ACU 8994 519 780 PL, SD, GA, WD, WL*, AS, CL 228  1121 100 419 16 SYNC-GEN 8993 714 430 PL, GA 257  1120 031 743 97 ST.+TEST P 9156 753 022 NW, PL, GA, WD, WL*, AS, CL* 259  1120 031 833 21 RM.DRIVE 9556 700 244 PL, SD, GA, PTP* 273  1120 031 834 18 RM DRIVE 9556 700 245 PL, SD, GA, PTP* 281  1120 031 835 15 CLIP+STAB 9556 700 246 PL, SD, GA, PTP* 288  1120 031 836 12 STR.STAB.",
+        "(SYTR STAB) 9556 700 247 PL, SD, GA, PTP* 295  @)"
+    ],
+    "32": [
+        " No.",
+        "Description HSA REF.",
+        "Part No.",
+        "/ Document Code Page Book 2 of 5 1 BEV.1 9556 700248 Bk Ga pipe 4 2 BEVEIL.2 9556 700 249 PSD GAP 96 7 3 BEVEIL3 9556 700 250 PLSD GA PTR 42 4 TRANSM+REC 9556 700251 Bian Ga pps 20 5  SYNCDRIVER 9556 700 252 PL Sb GA PY .",
+        "37 6 7003 DRIVE 9556 700 361 PL SD GA PTP* 34 7 LIN.",
+        "DR. CIR 9556 701 023 PL SD GA PrP .",
+        "a  8  PROT.CIRC 9556 701028 Bla Ga pps 46 9 CVECIRC 9556 701257 Bian Ga pps 53 10 ISU 9556 703 067 PLSD Ga erp 60 11.",
+        "RECEIVER 9556 703611 Bla Ga pTp* 74 12 UNILOMO 9556 703615 GA PTP*.",
+        "Pl 79 13 VODISCR 9556 703 730 PLSD GAP 82 90 14 SID CONV 9556703731 BL aD Ga PrP 95 15 BRN-EXT 9556 703 823 BL Sb GA PTP* 103 16 PULSEDR 9556 703 891 PLSD GAP 43 \"1 17 RELAY-CARD 9556 703 894 PLSD.",
+        "GA Pree 401 18 DREC 9556 704143 BO Ga rps 198 19 PRT-GEN 9556 704 248 BSD GA PIP .",
+        "133 20.",
+        "XMTR-CTRL 9556 704 249 PLSD Gn orp 143 21 MEM 9556 704 255 PLSD Gn tp 451 22 CNC-ZVF 9556 704256 1120031 877 83 68  PL, SD, GA, PTP*  (i)"
+    ],
+    "33": [
+        " No.",
+        "Description HSA REF.",
+        "Part No.",
+        "/ Document Code Page 23.",
+        "MPX 9556 704257 Bla Ga pape 467 24 HYDR-CONTR 9556 704 260 BL SD GA PrP 473 25 CPINT 9556 704 265 BSD GA PIP .",
+        "186 26 - TIM+ SIN 9556 704266 AQ Ga prpe pI 192 27 LIUINT 9556 704 267 BSD GA PrP 202 28  ANLED-CONT 9556 704 294 PSD GAP 66 pl 209 29 LIN.PROC 2 9556 704 295 PSD GAP 62 290 30.",
+        "VEX-INT 9556 704.467 Be Ga prpe 296 31.",
+        "HYDR-INTF 9556 704 472 BSD GA PrP 937 32 SPA-LW2 9556 704 527 PSD GAP 36 246 33.",
+        "OPTO INT 9556 704532 Bk Ga poe 955 34.",
+        "RELDA 9556 704 534 PSD GAP cae 261 35 RCL-2 9556 704 582 BS GA PIP, 2 273 36 RACK MONIT 9556 704 583 bb GAP aa 2 284 37 VID-HLP 9556 704602 Bly Ga pps 301 Book 3 of 5 1 CORRELATOR 9556 704 608 BL SD GA PIP, I 1 2.",
+        "FLOAT-LEV 9556 704 609 BS GA PIP, I 40 3.",
+        "FCU-CTRL 9556 704 655 PSD GAP 02 29 4 LVPROC 9556 714 070 BOA PL 87 29 5 LINPROC 9556 714 071 BOA PL 84 33 6 10-CANC 9556714 167 1120031 910.81 2  PL, GA, PI  (iii)"
+    ],
+    "34": [
+        " sl  Page  No.",
+        "Description HSA REF.",
+        "Part No.",
+        "/ Document Code No.",
+        "7 MPU (MDL) 9556 714 213 POA.",
+        "911 78 48 8 TIMING 9556 714 325 POA PL 75 50 9 SYNC-GEN 9556 715 036 PSD GA oe 55 10 LVPROC 9556715045 Bik Ga pape 61 11 LIN-PROC 1 9556715046 Bla Ga pape 69 12 10-CANC 9556 715 047 PSD GA. 790 76 13 TIMING 9556 715 080 PSD GA ie 33 14 MPU 9556 715 088 PLSD GA. aoe.",
+        "97 15 MPU 9556 715 094 PL SD GA PTP* 407 16 BACK PLANE 9556 720 151 POA.",
+        "928 27 116 17 AD-HLB 9556 721 070 PSD GAP 118 18 AGCSTC 9556 724046 Be Ga prpe 434 19 UPCONV.",
+        "9556 731 024 POA PTE pon 452 20 TESTGEN.",
+        "9556 731 029 POA TP 12 457 21 TIME RELAY 9556 731087 pia prpt 161 22 DOWNMIX IF 9556 731 314 POA PIP 06 166 23 NON PC AMP 9556731316 Bla Ga PTD, ATP 171 24 SPARK EXT.",
+        "9556 731 345 POA PrP 97 179 25 AN-L-DISPL 9556731370 Ba Ga ag 182 26 AN-L-DISPL 9556731374 pe Ga a, 186  noes 9596731377 BL SD.GAWD.WLPTPATP, As, cL?",
+        "190 28 VECTOR.MOD 9556 731 378 PSD GA PIP 208 29 ALC.CIRC.",
+        "9556731379 1120031 942 82 14  PL, SD, GA, PTP  (iv)"
+    ],
+    "35": [
+        " No.",
+        "Description HSA REF.",
+        "Part No.",
+        "/ Document Code Page 30 DUAL-FILT 9556 731 380 PSD GA PrP 220 31 CROSS CORR 9556 731 381 PSD OA PIP 226 32.",
+        "MIX-IF-P 9556731386 Ga pip 231 33 PC AMP 9556 731 388 PL SD GA PrP, ATP 235 34.",
+        "REF.GEN.",
+        "9556 731 395 PL SD GA PTD, ATP 242 35 IF DRIVER 9556 731 404 PL SD GA TP, ATP 258 36 FILTER 277 9556 731 423 POA PIP.",
+        "ftp 265 37.",
+        "FILTER 277P 9556 731 424 POA PTP neo 271 38 LIF-MIX 9556 731 426 POA PTD.",
+        "nop 277 39 SSB MOD 32 9556 731 427 POA PTE ap 285 40 SSB MOD 47 9556 731 428 POA PTE, yp 292 41 REF COHO 9556 731 429 PLSD GA PTD.",
+        "ATP 299 42 DOWN-MIXER 9556 731 450 BGA PIP.",
+        "43 307 43 L-AMPL 9556 734060 pia prpe 311 44 L-POW-AMPL 9556734106 Ga 7s prP 318 45 L-SYNTH.",
+        "9556 734162 GA 326 Book 4 of 5 1 ADAPTER 9556 736159 An pap 1 2 FILTER 9556 736 395 BGA PrP 16 4 3 FILTER 9556 736 398 BGA PTE.",
+        "13 7 < vavene rss ronan OSLO e SS TAVSUPR.",
+        "9556740029 BSD GA. WD,WL,PTP*,as,cL1 18 6  +15V SUPP.",
+        "9556740030 1120031 973 86 a4  PL, SD, GA, WD,WL, PTP*, AS*, CL*  (vy)"
+    ],
+    "36": [
+        " aa Description HSA REF.",
+        "Part No.",
+        "/ Document Code rage 7 SUPPLY UNIT 9556741155 pI ype 50 eewsaseee 9998 741 168 PL.",
+        "SD.",
+        "GA, WD.ML, PTP*, AS*, CL 55 9 LBNDAUXSUP 9556 741 176 PL eb GA erp AS 69 10  SAM.SCHAK.",
+        "9556 744 129 POA.",
+        "977 74 76 11.",
+        "HEAT SINK 9556 744 130 POA AS\" 71 79 12.",
+        "HEAT SINK 9556 744 131 POA AS 68 39 13.",
+        "HEAT SINK 9556 744 136 POA.",
+        "980 65 86 14 SAM.SCHAKP 9556 744 172 PL CA.",
+        "981 62 38 15 SAM.SCHAKP 9556 744 173 POA.",
+        "982 59 90 16 PRINT ASSY 9556 744 464 POA.",
+        "983 56 99 17 PRINT ASSY 9556 744 536 PLGA.",
+        "984 53 94 18 PRINT ASSY 9556 744 979 POA.",
+        "985 50 96 19 RESERVOIR 9556 745 020 POA.",
+        "986 47 99 20 PRINT ASSY 9556 745 034 POA.",
+        "987 44 401 21 PRINT ASSY 9556 745 908 POA.",
+        "995 20 103 22.",
+        "PRINT ASSY 9556 745 916 POA.",
+        "996 17 405 23.",
+        "L.P.FILTER 9556 747 594 Pe mb 997 14 107 24 +WG.PRE-TR 9556 747 609 PLGA PIP \"1 410 25 CABLE 9556747 848 pia!",
+        "90908 113 26 CABLE ASSY 9556 747 953 POA 000 05 115 27 LPFIL-17 9556 747 956 POA PIP!",
+        "02 417 28  WG.CPL.30 9556 749037 pia pype 120 29 PRINT ASSY 9556751134 1120032003 93 03  PL, GA  (vi)"
+    ],
+    "37": [
+        " No Description HSA REF.",
+        "Part No.",
+        "/ Document Code rage 1120 032 004 90  30 PRINT ASSY 9556751135 By Ga 495 1120 032 005 87  31 MANIFOLD 9556751240 5 Ga 497 1120 032 006 84  32 RELAY 95567513215 Ga 429 1120 032 007 81  33 PRINT ASSY 9556 751335 5 Ga 131 1120 032 008 78  34 PRINT.ASSY 9556751410 5 Ga 134 1120 032 009 75  35 AUX.",
+        "SUP 9556751447 5 Ga 136 1120 032 010 72  36 PRINT ASSY 9556751448 5 Ga 138 1120 032 022 36  37 PRINT ASSY 9556751611 51 Ga 440 1120 032 024 30  88 SUR RET 9556 751697 By sp, GA, WD, WL,PTP*,AS,cL #8  39 PRINT ASSY 9556751778 1120032 025 27 156 PL, GA  40 PRINT ASSY 9556751779 1120032 026 24 4157 PL, GA 1120 032 027 21  41 PRINT ASSY 9556751806 5 Ga 159 1120 032 028 18  42 PRINT ASSY 9556751807 5 Ga 161 1120 032 029 15  43 PRINT ASSY 9556751808 5 Ga 163 1120 032 030 12  44 PRINT ASSY 9556 751809 51\" Ga 165 1120 032 031 09  45 PRINT ASSY 95567518115 Ga 167  46 PRINT ASSY 9556751839 1120032 032 06 160 PL, GA 1120 032 033 03  47 PRINT ASSY 9556 751871 51 Ga 173  48 PRINT ASSY 9556751875 1120032 034 97 175 PL, GA  49 PRINT ASSY 9556751928 1120032 035 94 178 PL, GA 1120 032 036 91  50 PRINT ASSY 9556 751950 pi sp Ga 181 1120 032 040 79  51 LIMITER 9556 752174 5 Ga 186  52 PRINT ASSY 9556752220 1120032041 76 188  PL, SD, GA  (vii)"
+    ],
+    "38": [
+        " n Description HSA REF.",
+        "Part No.",
+        "/ Document Code Page 1120 032 042 73 53 PRINT ASSY 9556752243 7 196 1120 032 043 70 54 PRINT ASSY 9556752244 70 199 1120 032 044 67 55 PRINT ASSY 9556 752377 7 202 1120 032 045 64 56 DOWNMIXER 9556 752430 pie Ga 204 1120 032 046 61 57 PRINT ASSY 9556 752431 7 207 1120 032 047 58 58 PRINT ASSY 9556 752432 170.0 209 1120 032 083 47 59 FILTER 9556 781005 Ga 211 1120 032 084 44 60 MULTIPLIER 9556 781009 7a 213 61 1120 032 085 41 CONVERTER 9556781010 Ga 215 62 L-POW-AMPL 9556 781033 1120 032 086 38 317 PL, SD, GA 63 TRANS.",
+        "CAB 8994 214 224xx 1121 000 348 14 9390 PL, SD, GA, DL 64 RECEIVER CABINET 8994 214 225xx 1121 000 345 23 9395 PL, SD, GA, DL 65 WAVE GUIDE ASSY 9198 222 161 1120 603 326 17 248 PL, GA 1121 000 854 48 66 LCP-PR-UN 9556015816 iy GA WD.WL,.AS, CL 251 Book 5 of 5 1121 102 098 23 1 CABINET 8994 412 241m BG Wo WL_AS, CL 1 1121 000 856 42 2.",
+        "FCT-UN 9156 502 674% BiG GA WD, WL,AS, CL 50 1121 000 857 39 3 REC.",
+        "RACK 9556 015 809xx Ne WD, WL.",
+        "AS, CL 63 1121 000 858 36 4 AGCSTC (AA/04) 9556 015 814% Ga arp 102 5 AGCSTC (AA/05) 9556 015 829xx 1121 000 859 33 108 PL, GA 1121 000 860 30 6 RACK 9556 015 810% ee WL.",
+        "AS, CL 110 1121 000 861 27 7 TIMTRACK 9556 015 811% Bi GD GA WD WL 134 8 VIDEO PROCESSOR 9556 015 826xx 1121 000 862 24 160  PL, SD, GA, WD, WL, AS, CL  (viii)"
+    ],
+    "39": [
+        " No.",
+        "Description HSA REF.",
+        "Part No.",
+        "/ Document Code Page 9 VIDEO RACK 9556 015 826xx Nn Wo, WL.",
+        "AS, CL 471 10 VIDEO AMPS 9556 015 827% BiG GA 245 11 CABINET 8994 450 076% A vy WL AS, CL 248 12 MPU (A/30) 9556 015 830xx BGA 867 09 316 13 CTRLLW 9556 831095 pi * Ga 87097 318 14 CTRLLW 9556 832055 1121 100 083 54 300  PL, SD, GA  (ix/x)"
+    ],
+    "41": [
+        " RANATEC Manufacturer's declaration of conformity.",
+        "The manufacturer s declaration of conformity with the requirements in Electromagnetic Compatibility- (EMC)- directive 89/336/EEC with amend.",
+        "92/31/EEC and 93/68/EEC.",
+        "Ranatec Instrument AB Taljegardsvagen 11  431 53 Md lndal SWEDEN  TEL: +46 (0)31 706 16 60 FAX: +46 (0)31 706 16 61  The Radar Monitor 9000  This equipment is for use in scientific and industrial purpose only.",
+        "The equipment conforms completely with stated harmonised standards : EN 55022, IEC 801-2, IEC 801-3, IEC 801-4  The manufacturer declare under sole responsibility that the  product to which this declaration relates is in conformity with the essential requirements in the EMC-directive.",
+        "Date Signature Position  POS VAAL EM"
+    ],
+    "42": [
+        " | _Reference_ |_   Approved _ | Origindate | Issuedate | Issue | Page _| Urban S rqvist 97-05-07 _| 97-05-07  Documentation note for Instruction Manual  Note that all drawings and pictures and other data may be subject to change without notice.",
+        "In case of a need for repair or service, please contact your supplier for information on how to proceed.",
+        ": ."
+    ],
+    "43": [
+        " INSTRUCTION MANUAL 9000 TABLE OF CONTENTS  1 GENERAL DESCRIPTION  1.1 General information 1.2 Mechanical 1.3 Specification Radar Monitor 9000  2 OPERATION  2.1 Introduction 2.2 Controls and connectors 2.3 Operating instructions  3 THEORY OF OPERATION  3.1 Introduction  3.2 Computer board 3.2.1 Computer board block schematic 3.2.2 Computer board schematic 3.2.3 Microcontroller and memory 3.2.4 Serial interface  3.3 Noise Figure 3.3.1 Principle of measurement 3.3.2 Overall operation 3.3.3 NF board block schematic 3.3.4 NF board schematic 3.3.5 Tuned amplifier 3.3.6 Bandpass filter 3.3.7 Detector and video amplifier 3.3.8 Gating circuits 3.3.9 AGC - circuit and driver 3.3.10 Jumper settings  3.4 Power measurement 3.4.1 Overall description 3.4.2 Power board block schematic 3.4.3 Power board schematic 3.4.4 Differential amplifier 3.4.5 Jumper settings  3.5 Modulator 3.5.1 Modulator board block schematic 09041 3.5.2 Modulator board schematic 09041 3.5.3 Timingdiagram Modulator board 09041 in mode 1 3.5.4 Timingdiagram Modulator board 09041, mode 2 3.5.5 NS-drive pulse 3.5.6 Jumper setting  3.6 Display board 3.6.1 Display board block schematic 3.6.2 Display board schematic 3.6.3 Key press circuit"
+    ],
+    "44": [
+        " 3.7 Power supply 3.7.1 Power supply block schematic 3.7.2 Voltage board schematic 3.7.3 Transformer connections 3.8 Noise Source 3.9 RF-Head 3.10 Alarm Board 3.10.1 Alarm Board block schematic 3.10.2 Alarm Board schematic 4 SYSTEM INFORMATION 4.1 Introduction 4.2 System information 4.3 Cables and connectors 5 MAINTENANCE 5.1 Preventive maintenance 5.2 Fault finding and trouble location 5.3 RF-Head 6 INSTALLATION 6.1 Introduction 6.2 Mechanical assembly 6.3 Electrical setting-up 7 SCHEMATICS, DRAWINGS AND PART LISTS"
+    ],
+    "45": [
+        " PART 1  GENERAL DESCRIPTION"
+    ],
+    "46": [
+        " 11  12  PART 1  GENERAL DESCRIPTION  General information  This Radar Monitor is intended for on-line measurements and check-out of the receiver Noise Figure and the output power from the transmitter and the reflected power from the antenna in a transmission line of a radar.The Radar Monitor is a combination of a noise figure meter and a power meter.",
+        "Mechanical  The Radar Monitor is normally mounted in a cabinet.",
+        "When the monitor is removed from the cabinet, the multipin connectors and the BNC coaxial connectors at the rear of the chassis shall be disconnected.",
+        "The multipin connectors are retained by screws.",
+        "The connecting cables to the radar monitor are long enough to make it possible to operate the monitor outside the cabinet.",
+        "This may be necessary during some set-up adjustments.",
+        "The monitor has all operation controls on the front panel."
+    ],
+    "47": [
+        " FSD (Full scale deflection):  NOISE CHANNEL NUMBER OF NOISE CHANNELS: IMPEDANCE:  CENTER FREQUENCY: (10 to 200 MHz available)  BANDWIDTH: -Standard:  -Option 20: (Requested bandwidths)  INPUT POWER: NOISE FIGURE RANGE:  ENR VALUE:  ABSOLUTE ACCURACY (ENR-2 dB):  REPETITIVE ACCURACY (18 C ~ 28 C): NOISE SOURCE DRIVE PULSE: -Standard:   Option 22:  MEASUREMENT TIME:  ALARM OUTPUT, -Standard: -Option 17:  PROGRAMMABLE DELAY:  TRIGGER INPUT VOLTAGE: PULSE LENGTH: PRF:  COMMUNICATION INTERFACE/CONNECTOR, ~Standard: -Option 2: -Option 23:  ADDITIONAL INFORMATION TEMPERATURE RANGE OPERATING  [Ref] Approved | Origin date | Issuedate | Issue [Page | TSH-9000.DOC 13 SPECIFICATIONS RADAR MONITOR 9000 GENERAL MECH.",
+        "VER.",
+        "/DIM./WEIGHT: -Standard: Ratiopac Case D, 450x132,5x266 mm, 6 kg -Option 19: |__| Ratiopac Case B, 436x132,5x280 mm, 6 kg -Option 11: |__| Ratiopac Case C/C1/C2/C4, 496x209x400 mm, 13 kg -Option 18: |__| Ratiopac Case A, 450x132,5x320 mm, 6 kg CASE VERSION, -Standard: 19\" rack mounted version -Option 4: | | Stand alone case MAINS VOLTAGE: [| 100 v [_] 115 v [X] 230 v +10%, 48-400 Hz POWER CONSUMPTION: 50 VA, max POWER CHANNEL NUMBER OF POWER CHANNELS: 1 []2 []3 []4 ABSOLUTE ACCURACY incl.",
+        "RF-head: + (0.3 dB+2.% OF FSD) REPETITIVE ACCURACY (18 C   28 C): +0.2 dB  See RF-head data on the next page.",
+        "The monitor can be user Set to different FSD.",
+        "Bi C2 O3 8 50 ohm a  10 % of center frequenc: [3.020.5Mbz] -40 dBm/MHz to -75 dBm/MHz (At 30 MHz cf) 0 dB - 15 dB +0.5 dB for NF range 0 to 5 dB + 1.0 dB for NF range 5 to 10 dB + 2.0 dB for NF range 10 to 15 dB +0.2 dB for NF range 0 to 15 dB +28 V -12V  [|  33 ps [ No Yes 0,7.",
+        "-6000 ps -standard; 65-5000 pus -option 17  2-50 V 0,1 us -standard; 0,5 js -option 17 100 Hz-100 kHz  RS232C, D sub, 25 pin, female |_| GPIB (IEEE 488.1), Micro-ribbon, 24 pin [__| GPIB (IEEE 488.2), Micro-ribbon, 24 pin  -10 C - +65 C"
+    ],
+    "48": [
+        " TEMPERATURE RANGE STORAGE RELATIVE HUMIDITY  RF-HEAD DATA  GENERAL RF-HEAD TYPE WAVEGUIDE: MATERIAL: INPUT FLANGE: OUTPUT FLANGE: VSWR MAINGUIDE: FREQUENCY:  OUTPUT POWER COUPLER COUPLING: DIRECTIVITY: FLATNESS:  AVERAGE POWER FOR Full Scale Deflection:  REFLECTED POWER COUPLER COUPLING: DIRECTIVITY: FLATNESS:  AVERAGE POWER FOR Full Scale Deflection:  NOISE INJECTION COUPLER COUPLING: DIRECTIVITY: FLATNESS:  NOISE SOURCE NOISE SOURCE MODEL: NOISE SOURCE ENR:  ADDITIONAL INFORMATION  FINISH (INSIDE) COATING:  FINISH OUTSIDE:  PRESSURE (TEST):  LEAKAGE:  SPECTRUM ANALYZER CONNECTION: CONNECTOR FINISH:  COUPLING SPECTRUM ANALYZER:  RF-HEAD CABLE LENGTH  TEMPERATURE RANGE OPERATING:  TEMPERATURE RANGE STORAGE:  RELATIVE HUMIDITY:  -40 C - +85 C 95% at +40 C, max  (Identified by WG-number) Brass  (Identified by UG-number)  (Identified by UG-number)  63 dB  10 kW  30 dB + 0.5 dB 20 dB min 1 dB max  10 C - +65  C 40 C - +85  C 95% at 40 C"
+    ],
+    "49": [
+        " PART 2  OPERATION"
+    ],
+    "50": [
+        " 2.1  2.2  PART 2  OPERATION  Introduction  This part of the manual contains information on how to operate the radar monitor when  connected to a radar station for the measurements of noise figure and power.",
+        "Controls and connectors The radar monitor has all controls for normal operation on the front panel.",
+        "SWITCH  This switch connects line voltage to the radar monitor.",
+        "There will be a few seconds delay for running selftest.",
+        "NORMAL DISPLAY MODES  A short description of button functions and display modes will follow.",
+        "The button MODE selects modes.",
+        "The button ESC jumps to measurement mode regardless of the present mode.",
+        "The button CHANNEL is reserved for system configurations with more than three channels and scrolls the displayed channels.",
+        "RIGHT Arrow moves the cursor between parameters which can be user set.",
+        "LEFT Arrow moves the cursor between parameters which can be user set.",
+        "UP Arrow increases the selected parameter.",
+        "DOWN Arrow decreases the selected parameter.",
+        "The parameter which can be set is flashing."
+    ],
+    "51": [
+        " 2.2 Cont.",
+        "Initialising  RADAR MONITOR 9000  **RUNNING SELFTEST** Ver X.XX  Fig 2-1  Initialising (Fig 2-1) is showed only then the monitor is switched on.",
+        "In this mode the current software version number is displayed.",
+        "Measurement  Cc Po rc 1 5.0dB 350W 7.2W  Alarm: Pri  Fig 2-2  Measurement mode (Fig 2-2) is the mode in which the measured values are displayed.",
+        "CH= CHannel, NF= Noise Figure, Po= Power Out and Pr= Power reflected.",
+        "If an alarm has been activated it will be displayed at the bottom of the display as in fig 2-2.",
+        "Alarm setti  abn Set alarm mode: CH NF Po Pr 1 9.0dB 350W 5.1W  Fig 2-3  Alarm setting mode (Fig 2-3) displays alarm level settings.",
+        "Po level must be lower than the alarm level to activate the alarm.",
+        "NF and Pr activate the alarm when the measured value exceeds the alarm level.",
+        "Average setting  Averaging factor: NF: 250 samples  Power: 30 samples  Fig 2-4  Average setting mode (Fig 2-4) displays the number of samples which is stored and used to calculate the displayed value in measurement mode (Fig 2-2).",
+        "It is possible to select an average factor between 10 and 5000 samples in 10 samples step for Noise figure measuremant, and an average factor between 1 and 30 samples in 1 sample step for Power measurement."
+    ],
+    "52": [
+        " 2.2  Cont.",
+        "RS232 status:  Baudrate 9600  Fig 2-5  Communication setting mode (Fig 2-5) displays either RS232 or GPIB depending on the instrument configuration.",
+        "For RS232 it is possible to set baudrate 1200,2400,4800 or 9600.",
+        "For GPIB it is possible to set the GPIB adress.",
+        "Auto zero selection  Switch off RF-Power Press CHANNEL for power auto zero  or ESC to Quit  Fig 2-6 Auto zero selection mode (Fig 2-6).",
+        "To set the level of the power sensors automatically, switch of f the RF -power of the device under test and then press the CHANNEL button.",
+        "To return to the measurement mode without setting the zero level press the ESC button.",
+        "Auto zero excecution  Auto zero ch.",
+        "Pol  Please wait .... Auto zero error !",
+        "Fig 2-7  Auto zero execution mode (Fig 2-7) is displayed if the CHANNEL button is pressed in Auto zero selection mode (Fig 2-6).",
+        "The instrument will set the zero level of each power sensor connected one by one.",
+        "If a sensor cannot be compensated to zero, the text \"Auto zero error !\"",
+        "will be displayed at the bottom of the display for a couple of seconds.",
+        "After completion of the automatic zero set procedure the instrument will automatically return to measurement mode.",
+        "SETUP DISPLAY MODES  From the measurement mode (Fig 2-2) it is possible to select the setup modes by pressing the MODE and ESC buttons simultaneously.",
+        "In the setup mode it is possible to store the Coupling of the RF -head and the power sensor calibration values for the power channels.",
+        "The noise injection coupler Coupling and the ENR of the noise source for the Noise Figure channels, and to set the delay.",
+        "10"
+    ],
+    "53": [
+        " 2.2 Count.",
+        "Power out channel setup  Power out ch 1 Coupling: 49.0dB  (Maxpower: 400Ww) Sensor corr.",
+        "0.2%  Fig 2-8  Power out channel setup mode (Fig 2-8).",
+        "In this mode it is possible to set the coupling.",
+        "The value which should be used can be found on the RF head (output coupler).",
+        "The full scale deflaction (Maxpower) is calculated from the chosen coupling value.",
+        "The Sensor corr.",
+        "is the value that the microcontroller use to compensate the measuredvalue due to individual caracteristics of each thermistor mount.",
+        "Sensor corr.",
+        "factor is found on the termistor mount on the RF-Head.",
+        "If there is no Sensor corr.",
+        "on the termistor mount Sensor corr should be set to 0.0%.",
+        "Power reflected channel setup  Power refl.",
+        "ch 2: Coupling: 46.0dB (Maxpower: 40W) Sensor corr.",
+        ": -1.1%  Fig 2-9  The Power reflected channel setup mode (Fig 2-9) is similar to the Power out channel setup mode (Fig 2-8) except that the coupling value and sensor corr is found on the teflected coupler on the RF Head.",
+        "Noise Figure channel setup | NF channel 1  Coupling: 30.0dB ENR n.s.",
+        ":35.0dB  Fig 2-10  Noise Figure channel setup mode (Fig 2-10).",
+        "In this mode it is possible to set the Coupling value and the ENR of the noise source.",
+        "The values can be found on the noise injection coupler and the Noise Source respectively.",
+        "11"
+    ],
+    "54": [
+        " Noise Source drive pulse delay  set delay Delay= 200.0us  Pulsemode: 1  1g The Noise Source drive pulse delay mode (Fig 2-11).",
+        "In this mode it is possible to set the delay between Trig in and the gate signal, see further in section 3.3.8 Gating circuit.",
+        "See specification section 1.3 for possible delaytime.",
+        "It is also possible to choice between two different pulsemodes see futher in section 3.5.3 for pulsemode 1 or section 3.5.4 for pulsemode 2.",
+        "Note!",
+        "The delay time does always restart when a new trig pulse occurs.",
+        "CONNECTORS ON THE REAR OF THE CHASSIS AC LINE INPUT ALARM STATUS 25-pol D-sub male connector  NOISE SOURCE DRIVE PULSE BNC connector  TRIGGER INPUT BNC connector  IF INPUT CH1-CH4 BNC connector  POWER INPUT CH1, CH2 9-pol D-sub male connector SERIAL INTERFACE 25-pol D-sub female connector PARALLEL INTERFACE optional  12"
+    ],
+    "55": [
+        " 2.3  Operating instructions  As the Radar Monitor is permanently installed the operator should only have to operate the controls, no cable connections being necessary as they have been made at the installation.",
+        "When operating the monitor, the following procedure should be performed:  OPERATION  Noise Figure Measurement  Switch on the POWER switch and allow the set a five minute warm-up.",
+        "(The time it takes for the internal temperature stabilizer to warm up).",
+        "After setting up it should only be necessary to switch on or off the monitor.",
+        "The POWER switch shall be left in position on.",
+        "Observe that the display reading is sluggish to very fast changes in noise figure, e.g.",
+        "when tuning receiver input filters.",
+        "POWER CALIBRATION  If there is a \"<0\" sign for Po or Pr in measurement mode (Fig 2-2), it is neacessary to execute an Auto zero operation.",
+        "Set the POWER switch to ON and switch off the radar transmitter output.",
+        "Select Auto zero selection mode using the MODE button (Fig 2-6) and execute the Auto zero function by pressing the CHANNEL button.",
+        "All settings are stored in the memory, including auto zero compensation values.",
+        "If the monitor should have to be switched off by any reason the above steps does not have to be performed again unless any hardware has been replaced.",
+        "It is recommanded that the auto zero settin is performed ever 3 to 6 months.",
+        "13"
+    ],
+    "56": [
+        " PART 3  THEORY OF OPERATION"
+    ],
+    "57": [
+        " 3.1  PART 3  THEORY OF OPERATION  Introduction This section contains a description of the different parts of the radar monitor, which  consists of noise figure and power meter channels.",
+        "The overall circuits are described and each important circuit is discussed individually.",
+        "14"
+    ],
+    "58": [
+        " Computer board 3.2.1 Computer board block schematic  3.2  T yesug yeet  2 112e   o1osoves ry sequay yuewnee,  OLAVHBHOS 4907G GHYOG wAINdHOo  CIEXF!",
+        "df / GY ANBHNUISNI OBLVNVE  OQILVWSHOS MO01E8 GQH VO0G gdALNdWOO  avau ave SITen Wve  0008-0007  18 WVd  007-0002  18 WVd  dddd-0009  ACE WOYdas  4300930 ssaydqqv  3148 HOIH Gna ssaucay  LVLLOHSS  waT10NLNOD  6n@ Vivo GNY 31AG MOT SNe seaucOV  WI3s  Quvo8 YOLVINGOW OL  GuYO8 3uNOI4 3SI0N OL  aguvog wOLvVINGOW o2 (senate SOUNOS SETON  ~Ou9TN  Z07 ~01  AndNI ODTWNY ON ONY WaMOd  15"
+    ],
+    "59": [
+        " 1c  2 Computer board schemati  2  3  .)",
+        "6d, ONO SA oNDG  s    ASIA ASIe A  dioHes  0008-000: e248 HVE  0007-0002 oeAg WE  O- NM MoOKODo~-NOYn  ( ( ) SNE WOULNOD  684% [os Zaz ASt+ Savy 35  s07  TaN 780GCOH 1Oev yy 90 7  ze 2x gin  cary zavv tavv  Ly BY  WA HUA  soon YOOR,  OU!",
+        "*OUIX  dddd-0008 OeAZE WOWdA  THRO eu ODA  @ESTOHTZ gen  ALY ALY ALY ALY 8@u 6zu sz Zzy  SESTOHT.",
+        "ven  ASt+ ASI= sna 037  T orf orf or yesh 2 89"
+    ],
+    "60": [
+        " 3.2.3.",
+        "Microcontroller and memory The computer unit is based on Motorola's microcontroller 68HC11A1.",
+        "The 68HC11A1 is an advanced 8-bit microcontroller with highly sophisticated on-chip peripheral capabilities.",
+        "The bus speed is two megahertz which is fast enough for this application.",
+        "Among a lot of features the following are some of the highlights.",
+        "* EEPROM for alarm value saving.",
+        "* On chip RAM for fast saving.",
+        "* Serial peripheral interface for RS232 communication.",
+        "* Eight channel, Analog to digital converter.",
+        "The memory on the computer board include 32 k EPROM located in memory area  8000-FFFF hex, and 2*8 k RAM located in memory area 2000-4000 hex and 4000-8000 hex.",
+        "17"
+    ],
+    "61": [
+        " 3.2.4 Serial interface  The monitor 9000 uses the most common interface standard RS232-C.",
+        "This interface makes it possible to connect monitor 9000 to a DTE device, ic.",
+        "a PC, via a null modem.",
+        "To connect monitor 9000 to a dialled up modem, please consult the manufacturer.",
+        "The pinout for the serial port is shown as follows  Pin no Signal name Signal direction 2 Transmit data Output  3 Receive data Input  4 Request to send Output  5 Clear to send Input  6 Data set ready Input  7 Signal ground Common 8 Data carrier detect Input  20 Data terminal ready Output 22 Ring indicator Input  The data format is none parity, eight bits, and one stop bit.",
+        "INTERFACE PROTOCOL  All commands, except the complex command string, have the following syntax: [command ]{SP ][channel][number ][CR ][LF }  where [SP ] means space, [channel] is the channel number, and [number ] is data for the command, i.e.",
+        "alarm level.",
+        "[SP ][channel][number ] is just valid for commands with this option.",
+        "When a command has been sent, ASCII 0 [CR][LF] is returned by the radar monitor if the command was accepted.",
+        "If the syntax was wrong or any value was out of  range an ASCII 1[CR][LF] is returned.",
+        "The following commands can be sent via the serial line RS232C:  ALNF c m Set alarm level noise figure channel c to m [dB/10]  ALPOcm Set alarm level output power channel c to m [W/epo]  ALPRcm Set alarm level reflected power channel c to m [W/epz]  AUTOZERO Autozero at power channels.",
+        "Observe: Radar output power must be switched off before this command is executed !",
+        "AVGNF m Set Noise Figure average to m [samples] 10<m<500  AVGP m Set Power channels average to m [samples] 1<m<30  DELAY m Set noise measure delay time to m [ns].",
+        "For modulatorboard 09040: 65000<m<5000000 For modulatorboard 09041: 700<m<6000000  LOGSTR m Switch log-string sending on (m=1 or m=2) or off (m=0).",
+        "Log string description, se below.",
+        "PMODE m Pulse mode for modulatorboard 09041. m=1 or m=2.",
+        "Se description in section 3.5.3  18"
+    ],
+    "62": [
+        " 3.2.4 cont.",
+        "NSm Noise Source allowed.",
+        "m=0 (Noise source not allowed) or m=1 (Noise source allowed)  The following commands retums a status value immediately after the command is sent.",
+        "These commands does not return ASCII 0[CR][LF] if the syntax was right.",
+        "The retumed value has the following syntax:  [value][CR][LF]  where [value] is a string of ASCII characters, i.e.",
+        "125 .",
+        "NFc Retum noise figure for channel c [dB/10] POc Return power out for channel c [W/epo] PRc Return power reflected for channel c [W/epg]  STATUS Retums status report of binary data with following syntax: [status word][CR][LF] where the status word is bit mapped with the following definition: bo 0=No communication error 1=communication error  bl 0=Autozero was successful 1=Autozero error  b2 0=Logstring off 1=Logstring on  b3 0=Pulse mode 1 1=Pulse mode 2  b4 0=Noise Source not allowed 1=Noise Source allowed  If a communication error has occurred, b0 remains set until a successful STATUS report is returned.",
+        "RSALARM __ Request Status Alarm.",
+        "Retums a status word with the following information: bO ~ - High NF level channel 1 b1 High NF level channel 2 b2 ~   Not used b3 Not used b4 Low output power channel 1 bS High reflected power channel 1 b6   Low output power channel 2 b7 _ _  High reflected power channel 2  RSALNF c Return Noise Figure alarm level channel c [dB/10] RSALPO c Return Power out alarm level channel c [dB/epo] RSALPR c Retum Power reflected alarm level channel c [dB/epg] RSAVGNF Retum average factor for noise figure channels [samples] RSAVGP Return average factor for power channels [samples] RSDELAY Retum noise measure delaytime [ns]  19"
+    ],
+    "63": [
+        " 3.2.4  cont.",
+        "RSFULL Request Status Full, Returns all status values, in the following order: Alarm, ALNF ch.",
+        "1, ALNF ch.",
+        "2, ALPO ch.",
+        "1, ALPO ch.2, ALPR ch.",
+        "1, ALPR ch.",
+        "2, AVGNF, AVGP, DELAY, STATUS Between each value monitor 9000 sends [CR][LF] Note: Just valid values are sent, i.e.",
+        "if there just is one channel in the monitor, no channel 2 values are sent.",
+        "If an unvalid command is sent, or a value was out of range, the monitor will display an error message for two seconds, and nothing else will be affected.",
+        "The units at the power channels depends on the maximum power (which depends on the directional couppler), i.e.",
+        "if the maximum power out is 400 W, no decimals are displayed at monitor 9000, and  pp=1, if the maximum power reflected is 40W, one decimal is displayed at monitor 9000, and epp=10.",
+        "If the command LOGSTR 1 or LOGSTR 2 is sent, the monitor 9000 sends data to the host computer about 2 times each second, depending on PRF and number of.channels.",
+        "_LOGSTR 1 is the default state at power on.",
+        "Note: The monitor only sends data when it  works in measurement mode.",
+        "The syntax of the data string is as follows:  SOH OOO SP RRR SP NNN SP AA SP CH CR LF  where  -SOH Start Of Heading [01 Hex]  -000 Output power in [W]  -SP SPace  -RRR Reflected power in [W] for LOGSTR 1, and [W/epg] for LOGSTR 2 -NNN Noise figure * 10 in dB  -AA Alarm information binary weighted  Noise figure alarm: bit 0 = 1  Output alarm: bit 1 = 1  Reflected alarm: bit 2 = 1  Bit 3-7 = not used (If one noise channel and two power channels ) -CH CHannel number -CR Carriage Return -LF Line Feed  20"
+    ],
+    "64": [
+        " 3.2.4 cont.",
+        "The following functions can also be controlled via a complex command string with the following syntax.",
+        "Note: The complex command string is not recommended for new applications.",
+        "SOH S SP ALNF SP ALPO SP ALPR SP CH SP DELAY SP CR LF  Where  SOH Start Of Heading (01 Hex)  N) Noise Source on / off 1=ON 0=OFF (ASCII) SP SPace  ALNF Alarm Level Noise Figure in dB*10 (ASCII) ALPO Alarm Level Power Output in W (ASCII) ALPR Alarm Level Power Reflected in W (ASCII) CH CHannel number (1-4 ASCII)  DELAY DELAY setting in usec (ASCII)  CR Carriage Return (0D HEX)  LF Line Feed (0A HEX)  After sending SOH the monitor 9000 returns 02 HEX .",
+        "If the monitor is not fully equipped you have to send ASCII 0 at the missing parameters above.",
+        "When the noise source is switched off, the noise figure measurement stops, and NF values and alarms remains in the last state.",
+        "When SOH is sent, no noise source drive pulse will occur until LF is received (if modulatorboard 09040 is used).",
+        "SERIAL TIMING  The timing diagram bellow describes how often a command string can be sent.",
+        "Command  sent to90o9 |< Command string > < Command string >  Action taken by 9000  <Excecute > | <n[{CR][LF] >  to a 2 3  tO Start of sending command string from host computer.",
+        "tl Monitor 9000 decodes and executes command string.",
+        "t2 Monitor 9000 returns value or command accept/syntax error t3 Next command is allowed to be sent from host computer.",
+        "21"
+    ],
+    "65": [
+        " 3.3  Noise Figure  Noise Figure is a measure of the reduction of a signal-to-noise ratio caused by the internal generation of noise in an active network (receiver or amplifier) under consideration.",
+        "If the network were an ideal, noiseless network, the signal-to-noise tatio would be unchanged by the network.",
+        "In this ideal case, the ratio ( F ) of the signal-to-noise ratio at the input to the signal-to-noise ratio at the output would be 1 and the noise figure, NF = (10 log F ), would be zero dB.",
+        "However all electronic  devices add noise to a signal as the signal passes through, reducing the signal-to-noise ratio at the output.",
+        "Mathematical expressions for the above are:  F-Si/Ni So /No NF = 10 log F = 10 log (Si / Ni) - 10 log (So/No) where: NF = noise figure (dB)  Sj / Nj = input signal-to-noise power ratio  So / No = output signal-to-noise power ratio  22"
+    ],
+    "66": [
+        " 3.3.1 Cont.",
+        "If an external source of noise power is placed at the input to the network, the equation for the output noise ( N2 ) becomes:  N2 = GKTB +(F-1) GKToB where T is the effective temperature at the input created by the new noise power source.",
+        "The temperature in the second term remains To, the ambient temperature of the device being measured.",
+        "Subtracting and adding GKToB at the first term of the last equation:  N2 = GKTB - GKToB + GKToB + ( F-1 ) GKToB  Np = GK (T-Tp ) B+ GKToB + (F-1) GKToB N> = GKToB (T/T - 1) + GKTpB + (F - 1) GKToB  As the final two terms of the last equation are Nj, the output noise whith the random input, the member (T/T - 1) of the first term can be considered an excess noise ratio, D. Taking the ratio of Ny to N2 and cancelling the term GKToB:  Nj/N2 =F/(D+F)  Solving for F :  FN2=Nj (D+F) F(N2-Ny)=N yD  F=N,D/(N2-N})  F=___D (N2/N1)-1  Noise figure , NF is 10 log F and:  NF = 10 log D (N2/Ny)-1 NF = 10 log D - 10 log (No /N 1-1)  NF = 10 log (T/Tg -1) - 10 log(N2/Nj -1)  23"
+    ],
+    "67": [
+        " 3.3.1 Cont.",
+        "In the operation of the noise figure meter the temperature Tg is assumed to be constant at 290 K. With a specified noise source, the input noise power for the development of Ng is known and the temperature T is therefore constant.",
+        "The only variable then in the last equation is the ratio Nz / N1.",
+        "To determine the noise figure of a radar system under test, with the noise figure meter, a calibrated noise source deliveres a pulse of known noise level into the radar system in order to generate an Nz pulse for measurement.",
+        "The noise source is then deactivated and a portion of the random ambient noise from the radar system is sampled ( Nj ).",
+        "The noise figure meter then measures the difference between these two pulses.",
+        "In order to use this difference for the determination of NF, it is necessary to make this difference between the heights of these pulses be a function of their ratio.",
+        "This is done by holding Nj at a constant level, regardless of internal noise, by using AGC.",
+        "The gain of the noise figure meter is set by AGC during the appearance of each Ny pulse at the detected output.",
+        "The amount of this AGC is determined by the magnitude of the Nj pulse into the noise figure meter.",
+        "This gain setting is then held constant for the appearance of the N2 pulse.",
+        "The difference in pulse heights is now a function of Nz / Nj and the noise figure meter is appropriately calibrated to display noise figure directly in dB.",
+        "This principle of measurement is illustrated in fig 3-1.",
+        "With no With low With high With very high internal noise internal noise internal noise _internal noise  OUTPUT OF RADAR SYSTEM  fost ne  OUTPUT OF THE NOISE FIGURE METER  INTERNAL NOISE oO AMPLIFIED AMBIENT IN THE RADAR SYSTEM RANDOM NOISE  AMPLIFIED NOISE FROM NOISE SOURCE  Fig 3-1.",
+        "24"
+    ],
+    "68": [
+        " 3.3.2 Overall operation  Operation of the Noise Figure Meter is described with reference to the block diagram and the simplified waveform and timing diagram, fig 3-2.",
+        "The noise figure meter operates during the \"dead time\" of the radar system.",
+        "\"Dead time\" is that portion of the radar period after all achievable echoes have been received and prior to the next transmitted burst.",
+        "The radar delivers a trigger to the interrupt input in the noise figure meter.",
+        "The gate software then develops three output signals (see fig 3-2 ).",
+        "During each sucessive radar period, the gate software develops a gate and alternately channels each gate to one of two gate paths.",
+        "For every other radar period, a gate pulse appears on the Nj gate path.",
+        "During the altemate radar periods, a gate appears on the N>2 gate path.",
+        "The third gate signal is used to activate the noise source modulator during the radar periods which correspond to the generation of N2 gate pulses.",
+        "The modulator activates the noise source during each N2 gate.",
+        "The noise source is quiescent during the Nq gate.",
+        "The output of the tuned amplifier, appearing during both the Nz and Nj gates, is detected and amplified and sent to two integrating circuits which are individually gated by either the Nz or Nj gate pulse delivered from the microcontroller.",
+        "During the Nj gate, the Ny integrator is activated and the Ny video ( with the noise source tumed off ) sets the gain of the tuned amplifier in order to maintain a constant- level Ny video.",
+        "During the N2 gate, the meter integrator is switched on.",
+        "Because the integrating action of the reference integrator holds a constant gain in the tuned amplifier and a constant reference signal to the microcontroller, determined by the preceeding Ny video, the No video, passed by the meter integrator to the microcontroller, is a measure of noise figure.",
+        "The resulting difference is then displayed as noise figure.",
+        "25"
+    ],
+    "69": [
+        " 3.3.3.",
+        "NF board block schematic  ct TeV FeO T_ AT  oe Ca/ at 7 ey ANawnuienr oaLywvu a QI LVWSHOS NOOO 1d GHVOG S4yNO!ITA SASION  woud  GuyoguaLNdhOo OL  gunol4 3610N  VOYLNOD o990V  viva awiuas  Y314d11dWv AILN3SdS4510  YS1SII1dWv aaqoida Y31AINdWv  LAdNI  O3QIA  O1903130 di  SNOQ TIANNVHO  26"
+    ],
+    "70": [
+        " 3.3.4 NF board schematic  auvoe 3unol4 3S10N  oP -~ P/ SN / QV INSHNUISNI OFLVNVE  +  nz-z 087  Asie = 787  Hos*tzoeoisy t ONIT  sof an  OC  ASL+ 990 3A ONOV SSA 954 GOA ASI* 4A ASI~ =A  zxze_yaqvaH"
+    ],
+    "71": [
+        " 3.3.4 NF board schematic cont.",
+        "1Z06018%  sequan quewn  OuvOe 3HNOId 3S1ON 323A ONOY SBA QP] SN/ BY LINSWNULENI S3LYNVE aET= 8 3} ASI= =A RSIT SB ASLe +A +6 t) ry wool AS*+ SDA oA 69 voor  oot woot  ool T ET ss!",
+        "3 ET te AS+ ASI+ ASt~  A 2 98 *QUSNAZ ea  a ASZ NL\" coixvid ray eatzoi_te 019 3zgn 5 z at zau [kk   oe t on st tad |  wm sal { |  azg ASi+ oy sad a vzar a  eorw ra_tee We ub zavy24_JT war ain 01 To  sa_let t 6 oa/  @ |_| ray es  ay tzu  Lae ow  ASL+  aooeoova 4  zn Asie  ox c=  OvtyNE  10  os den su 9  gevcHosH 20  0008 soy1ueH  even esneia  peuueyg  ooreN"
+    ],
+    "72": [
+        " 3.3.5 Tuned amplifier The tuned amplifier is based on five amplifiers (U50, U51, U53 and U56).",
+        "3.3.6 Bandpass filter The bandpass filter configuration depends on the specification.",
+        "30 MHz center frequency, and bandwidth 3 MHz + 0.5 MHz is a typical configuration.",
+        "The centre  frequency and the bandwidth are specified in part 1.3.",
+        "A typical 30 MHz filter caracteristic is shown below.",
+        "Transmission 2.0 dB / DIV Power Level : -18.1 dBm  10.00 MHz 30.00 MHz 50.00 MHz  3.3.7 Detector and video amplifier  The amplified signal is detected by the diode D2.",
+        "This diode operates as a square law detector, so that its output voltage is a linear function of the input power.",
+        "The detector diode is mounted in an oven which is held at a constant temperature (75   80 C ) at an ambient temperature of -10 C - 65 C .",
+        "The detected signals are amplified by the video amplifiers U4 and US.",
+        "29"
+    ],
+    "73": [
+        " 3.3.8  3.3.9  Gating circuits  The microcontroller creates the gate pulses to the analog switch U6, the detected VIDEO-signal is fed to the two integrators \"N\" and \"P\".",
+        "The \"N\"   and \"P\" - integrators are built in the same way.",
+        "The difference between them is that the \"N\"- integrator is active during the \"N\" pulse, and the \"P\" integrator is active during the \"P\"-pulse.",
+        "The delay counting is trigged by falling edge, when modulatorboard 09040 is used.",
+        "See timing diagram below.",
+        "Delay Delay Trig in N Gate  P Gate  Noise OL CO  Source Drive  Fig 3-2  Note!",
+        "The delay time does always restart when a new trig pulse occurs.",
+        "The integrators feed the inputs of a differential amplifier which output is measured by the A/D-converter in the microcontroller.",
+        "The output corresponds to a special noise figure value calculated by the microcontroller.",
+        "AGC - circuit and driver  The value of the \"P\" integrator is read by the microcontroller.",
+        "This value shall be about 3.5 V.If it is above 3.8V or below 3.2V the microcontroller increases or decreases the AGC voltage.",
+        "The AGC voltage value is fed to the serial-to parallel converter U1.",
+        "The outputs from U1 are connected to the digital-to analog converter U2.",
+        "The output of U2 is fed via an amplifier to gain control inputs of the attenuators U52 and USS.",
+        "30"
+    ],
+    "74": [
+        " 3.3.10 Jumper settings  3.4  3.4.1  The configuration of the noise figure board is selected by means of three jumpers.",
+        "They should be placed in the following manner:  Channel Jumpers | 2 | Jp2_| 3P6 | JPi0 |  | 4 | sp4 | sps | Jpi2  Power measurement  The power meter is used to measure power in the transmission line of a radar set.",
+        "The measurement is done automatically and continuously when the radar transmitter is in operation.",
+        "As the sensing elements are temperature compensated no repetitive zero setting is required.",
+        "Overall description  This section of the instruction manual describes how the power meter makes measurement of power.",
+        "An overall description is given first and then each separate circuit of importance is described.",
+        "The thermistor mount contains two thermistor elements.",
+        "They are mounted in a common thermal environment which makes changes in the ambient temperature to have very little effect on the power meter reading.",
+        "One Thermistor element absorbs the RF power applied to the mount, the other thermistor element provides compensation for ambient temperature changes at the thermistor mount.",
+        "31"
+    ],
+    "75": [
+        " 3.4.2 Power board block schematic  oeosovse 20quPn > OFLVH3HOS 49078 GUYOR WaNdd  af QV LNSWNYLENT OSLVNVE  agYvOgsysiNdWOo OL INdlnO SOIVNY yAaMOd  qYvogysailndwoo OL iNdinO SOIVNYV YaMOd  guvogkalNmdWwoo Ol indino SOIVNV YIMOd  gYvogHualnNdWwoo OL iNdinO SOIVNY yd3MOd  OQITLVWAHOS MIO 1E GCdVOd GvsaMOd  van  YAISAINdWV TIWILNSYSS5S510  QV3SH-4uY  YOANNVHO  Y31S11dWv QV3AH-sY  IWIILNSYSSSI0  ETANNVHO  YAITAITdWV IWILNSYS4510  QvV3H-4y  Z274SNNVHO  YS3IT4AITdWV TIWILNSYSS510  OVAH-4Y  LUANNVHO  32"
+    ],
+    "76": [
+        " 3.4.3 Power board schematic  Ly Zz  orosoosy 2equnn yueun  QuvOG WaMOd 0006 WOLINOW WvOvH  L  or7  SN/ GV INSHNWISNI O3LVNVE  Hos *1c060asy1  vol veo  evuve o1d  4193738 o7v  cruva ea  Az\"o x)  io37as g/v  ASI+  AGL ZZ ae'e eeu  Aoz ABB\"  ASI- za Ag \"Ze so age yas ew A0zZ \"e9*O ay ozu 7 vor moot 99  ven  INOS tad  33A Nov NTI SEA SDA GOA aay wenesl ASi# +A pene ASI- =A  ze 7 szu is)  ~KsT= ASI~ Kats ASI+ aK ODA ooz 6 wa0v3H ize  aWWOBX sn  zxze_ugzovaH  ODA ABTS : cu AWWOBX in ce)"
+    ],
+    "77": [
+        " 3.4.3 Power board schematic cont.",
+        "= BLA Le AL) r eosoosy aay, sequny yuewnce OUVOG UIKOd 0006 HOLINOW vGvE r oF7 SN / GY IN3HNULEN] O3LvNVE aN vot 629 fe) AOL Agte 8.2 eszwi a .",
+        "dau vol vor vot vor L vor vor | Ase  y 7790 a e790 zv9: 179 ~ T eae (> |  wenesre ecu q  A ASI+ aa aN   ODA = <  AGL P2Z  ol 169 acre 429 .",
+        "yan 62u  ee i ed a seu ed AOZ \"Bo O oey .",
+        "ager Svan  ol vuve eco  Zs  aN STR zta AD 1 r oz 002  ou teu eazhT vein S| oze H 193738 a ergs? }",
+        "Agteou , 3 a avn 90A ASI+ 1413 eeu aWWOBX zin 6 995A  ot ezo !",
+        "vol 4oL  ol .",
+        "43u rat) geo Se: by OA Denese acre ASI- ese oz a 6 tse SDA ras ABL 22% vot szo Seeg 420 az-e LS xa\" svu Aoz gB O 1L Y zzo oau 23 3OL asL*Y Svan vor | eruve _ AooL HE tid Azee Ie a0 a> 3 AOL ed 002 lve   4  7 von 193738 ory su ASIA 9 AOL Bru ASI- ASI  332A NOV SSA  93A aaa  ASL+ +A  ASI- =A  ASL- CSG,  ASL+ ODA  sar"
+    ],
+    "78": [
+        " Modulator  BS 3.5.1  3  Modulator board block schematic 09041  ivoeovee 2equen yvewnesg s|  OIAVHBHOS NOONE GuvOE NOlLvInGOW oie  CY   3/8V ANBHNULENI O31VNVE  WOSSR00NdOUDIN OL  ase  er ed O<r< ucor  NE Oru.",
+        "HOLVT uardItdny HOLIMS .",
+        "91007 indNt  SN ino O1uL  35"
+    ],
+    "79": [
+        " Modulator board schematic 09041  2  5  3  QUYOG NOILVINOOW 0008 WOLINOW UvOvE  eel  QV INSWNWISNI OBLvNVE  order  Ltnv430  vrar  tano_  gNoa \\aivo o31vo i919 Ono z2alv9 0019  z1no og zy79 ta ov za iv ca  so 70 ou so un 9a 4a  zNoo  VOVASE  ASt- 9-Sz92-CvH  Nz z  sy ST EWN  ASL-  AOL ancy  $ ant  Ney o1w  Aca Jn000t  MS*O AGE sa  GND\"  No  SBA  m4  Agt=  300148  ONov  DT wate  ry  $+ GOA 995A ASi+  BOVASE  VovASe  ms70 4b  5 a tu ONG Ms*0 Ag\"S Noo  ta  SDA"
+    ],
+    "80": [
+        " 3.5.3.",
+        "Timingdiagram Modulator board 09041 in mode 1  In modulatorboard 09041 running in mode 1, the noise measurement time is only 33s, since the \"N pulse\" is measured after the delaytime, but the NS is not switched on.",
+        "Sometimes in mode 1, the noise source is not switched on after the delaytime.",
+        "Ty , T2 Ts  T, Delay time (0.71s 6000ps)  T, Noise source drivepulse length 33yst1ps T3; Delay time (0.71s 6000p1s)  T, Noise measurement time \"N-sample\" <33ps  37"
+    ],
+    "81": [
+        " 3.5.4 Timingdiagram Modulator board 09041, mode 2  In mode 2, a noise source drive pulse always comes after the specified delaytime.",
+        "The N-sample is made immediately after the drive pulse.",
+        "The total noise measurement time is therefore 66 ps.",
+        "Note: The monitor system does not always make a P-samle or a N-sample during a NS-drive pulse, but it must always be allowed for the monitor to do a NF measurement.",
+        "Trig in  $i  Th Te , Ts  T, Delay time (0.71s 6000p1s) T, Noise source drivepulse length 33:st1ps T; Noise off measuretime \"N-sample\" <33 ps  38"
+    ],
+    "82": [
+        " 3.5.5 NS-drive pulse  Trig in  NS drive pulse  T, Delay time (09041: 0.71s-6000ps).",
+        "The Delay time has a syncronization error, between the trig pulse and the NS drive pulse, at maximum 0.1:s for 09041.",
+        "T, NS Drive pulse 33pst1ps  T; Rise time <1ps  T, Fall time <1 ps  Uns Drive pulse voltage 28V+0.1V  3.5.6 Jumper setting Modulatorboard 09041:  JP1: Selects which edge (rising or falling) the trig pulse shall trig on.",
+        ": rising edge.",
+        "| : falling edge.",
+        "JP2: Defines which instrument the modulation board are used in.",
+        "The jumper shall be at 9000 for Radar Monitor 9000.",
+        "JP3: Selects the voltage level for the Noise Source pulse.",
+        "12V or +28V.",
+        "JP4:  Selects wich entry on the A/D bus is used.",
+        "This is preset by manufacturer.",
+        "Normaly the \"DEFAULT\" position is used.",
+        "39"
+    ],
+    "83": [
+        " Display board 3.6.1 Display board block schematic  3.6  T mT Hy vest TZ t os0s0ass sequoy juewnce 00127000S70008 OlivW3HOS 9078 .",
+        "Gy @Y ANSHNULENT OFLVNVE  OIlLLVWAHOS O00 14d CHVO8AV IlgS!IQd  A Vv a d S I a] QuvogusiNdWOo WOU  YaLSIO3Y TWtI3as  QuvoeuaiNdhoOo OL OL  VivacuogAay IWiwas V371VeVvd  40"
+    ],
+    "84": [
+        " 3.6.2 Display board schematic  @ ange!",
+        "/ ogosonsx  00127000S7/0008 QuvOGA3x  GY INSWNWIENI OBLYNYE  ano  ocoure  990  aly  Hig  aay otw  aer ate  aay ate  ner aw  aer aiw  Ryd vig q  9A  7s  41"
+    ],
+    "85": [
+        " 3.6.3 Key press circuit When a key is pressed the microcontroller receives a high level on pin 33 (PA1).",
+        "The  microcontroller then loads the key press information from U2 parallel to serial shift register.",
+        "42"
+    ],
+    "86": [
+        " Power supply 1.",
+        "Power supply block schematic  3.7  3.7  BY INBWNULENI OZLYNVE  OJILVWAHOS 90718 QYVOG AlddNS YAMOd  Lindwl9 YOLVINOAY SOVLIOA  LINDYIS YOLVINO3SY AOVLIOA  LINDYIS YyOLV INOS BOVLIOA  43"
+    ],
+    "87": [
+        " 3.7.2 Voltage board schematic  df/ BY LNSHNULSNI OB3LVNVE  .",
+        "ASt-  s00Ly eo/zaxs  age  Agi-  an000t v9  eo/zans  ZOOwNL ea  joov  asz 40029  go  44"
+    ],
+    "88": [
+        " 3.7.3.",
+        "Transformer connections  3.8  3.9  The connections from the transformer to the backlane is made as follows:  Coulor Signal name Connector no brown 9VAC 10 red 9 VAC 9 violette,blue 17 VAC GND 8 grey 17 VAC 7 green 17 VAC 6 white 33 VAC 5 white 33 VAC 4 not connected 3 not connected 2 not connected 1  Noise Source   Ranatec Instrument AB System Noise Source series N3 consists of a semiconductor diode mounted in.a coaxial transmission line.",
+        "In order to achieve good measurement accuracy extreme care has been put into the design of the source.",
+        "There are two types:  -  Noise Sources with a: waveguide output and.sources with a.coaxial output: In order to  protect the noise diode from too high input powers ( from the radar TX ) the source has  .. been provided with a ferrite isolator where-necessary: The noise generating element is * not.replaceable.",
+        ":The excess noise ratio is specified in overall specification in part 1 of .",
+        "this manual.",
+        "The noise output variation with temperature is less than 0.01 dB/ C. The noise output variation with drive voltage is less than 0.1 dB/1% AV.",
+        "Therefore the noise source drive circuity in the monitor has been designed to have a variation less than 0.1 V over the full temperature range -10 to +65  C, (0.001 V/ C).",
+        "This gives a noise output variation with less than 0.0001 db/ C. Subsequently the total variation is 0.0101 db/ C.  RF-Head  Ranatec Instrument AB RF-head consists of two directional couplers if fully equipped.",
+        "The coupler senses the power travelling in one direction in the main waveguide.",
+        "Connected to the output of the secondary arm of the coupler is a thermistor mount.",
+        "Between the directional coupler and the thermistor mount a calibration attenuator is mounted.",
+        "This attenuator is used to set full scale deflection of the power meter.",
+        "For full scale deflection on the power meter 5.0 mW is required in the output power thermistor mount and 1.0 mW in the reflected power thermistor mount (average power).",
+        "The coupling of the directional coupler depends on the average power in the main waveguide.",
+        "The total attenuation between the main waveguide and the thermistor mount shall equal the ratio between the maximum deflection of the power meter and 5.0 mW for the output coupler and 1.0 mW for the reflected coupler.",
+        "See section 2.2 Controls and connectors for instruction on how to make the software setup.",
+        "45"
+    ],
+    "89": [
+        " 3.10 Alarm Board  The alarm board is used if an external alarm panel are used for monitoring the alarms that can be given by the RM9000.",
+        "46"
+    ],
+    "90": [
+        " 3.10.1 Alarm Board block schematic.",
+        "A SLL   t- z ovososse Aa aequay yueunce  DILVW3HOS X0078 OkvOe WUVIV  df / 8V INBHNWISNI OBLYNVH  QuvO8s   dWO9o  WOuS  dNI WHV TV  Y3L1S193u VAaTIVeVd OL IIH3SS  SAV1a3auY  YOLOANNOOD SnNS-a SNLVLIS WHVTV OL  HSATYG  a7"
+    ],
+    "91": [
+        " LP/ GY LNBHNULSNI O3LYNVE  18d8 AvVTaH  ~~     9A vd 7  isds AvTau  4845 Aviay  DA  oszu, ovzoHee  1845 aviau 18d8 Aviay  Van x a ap y Ven cd En Es  isds Aviae  3.10.2 Alarm Board schematic.",
+        "oNnov  9A  azz vor eco eco  4 ot 4 ES  9, 9 > 9 Q > ny oO >  EY oz ot 90 08 oe cv4 28 os oF os oz on"
+    ],
+    "92": [
+        " PART 4  SYSTEM INFORMATION"
+    ],
+    "93": [
+        " 41  42  43  PART 4  SYSTEM INFORMATION  Introduction This radar monitor is a combination of a noise figure meter and a power meter.",
+        "The  noise figure meter measures the noise figure of the radar receiver and the power meter the output power from the transmitter and the reflected power in the waveguide.",
+        "System information Radar monitor 9000 is intended for a radar set using any radar band waveguide.",
+        "The monitor has up to four channels for noise figure measurement and up to four channels for power measurement.",
+        "A ssolid state noise generator is used as a noise generator.",
+        "This generator is, if required, protected by a ferrite isolator.",
+        "and coupled to the transmission line by means of.a 30 dB directional coupler.",
+        "The RF-head consists of two directional couplers, if fully equipped, each with a thermistor mount for sensing the power level.",
+        "The thermistor mount is preceeded by a power set attenuator.",
+        "The radar monitor is mounted in a cabinet.",
+        "Connection to the sensors are made by means of four multipin and six coaxial connectors at the rear of the monitor chassis.",
+        "As the radar set can operate with PRF:s in the range 200-8000 Hz adjustment of the delay of the measurement gate must be made.",
+        "Cables and connectors  The list below describes the external connections, which are required to operate the monitor.",
+        "NAME TYPE NOTE Trigger input BNC male  Serial interface 25-pol male not necessary Power CH1,CH2 9-pol female  IF CH1-CH4 BNC male  Noise source drive pulse BNC male  Alarm status 25-pol female not necessary  49"
+    ],
+    "94": [
+        " PART 5  MAINTENANCE"
+    ],
+    "95": [
+        " 5.1  PART 5  MAINTENANCE  Preventive maintenance INTRODUCTION  The radar monitor is an advanced piece of equipment, but has been designed to require a minimum of maintenance.",
+        "If the instructions below are followed the equipment give reliable service.",
+        "It is assumed that the people performing the maintenance have experience for maintaining advanced electronic equipment.",
+        "Fault location in the field is done by signal tracing and exchangeable units.",
+        "Repair of plug-in units and printed circuit boards should only be done in a repair shop, which is adequately equipped for the operation, i.e.",
+        "instruments and tools.",
+        "CAUTION!",
+        "As the circuit boards includes CMOS integrated circuits they are very sensitive to static discharge.",
+        "Discharge any static electricity before handling any board.",
+        "Avoid contact with materials that create static electricity such as plastic, vinyl, and styrofoam.",
+        "CLEANING  Chassis and units should be cleaned by means of a vacuum cleaner or dry clean cloth.",
+        "Compressed air shoud be avoided, since it will blow dirt into relay contacts.",
+        "High voltage isolator should be cleaned with a linen cloth, which has been moistened in carbontetrachloride.",
+        "Front panels and printed circuits are cleaned with a soft brush or a piece of cloth, which has been moistened in alcohol.",
+        "Inspect the equipment at regular intervals for cleanliness.",
+        "CABLES  Inspect multi-wire cables and coaxial cables for damaged isolation, which may cause future short circuits.",
+        "Check that the coaxial cables are not loose in their clamps.",
+        "Make immediate repairs.",
+        "RELAYS  Hermetic relays do not require any maintenance.",
+        "Open relays require only a minimum of service, but should be checked for dirt.",
+        "50"
+    ],
+    "96": [
+        " 5.2  CONNECTORS  All connectors should be checked for corrosion and that they are properly seated.",
+        "Check that locking mechanisms are properly fastened.",
+        "Fault finding and trouble location INTRODUCTION  The first step is to perform the normal operating procedure and then check for some important waveforms in order to establish which unit is faulty.",
+        "There is no substitute for a good knowledge of the system.",
+        "Power meter channels  With the radar transmitter off check that the channels can be set to zero.",
+        "If a unit cannot be set to zero, exchange it with another unit (switch off the monitor while exchanging the units).",
+        "If it is still impossible to set the channels to zero, it is probably the thermistor mount on the RF head for this channel which is faulty.",
+        "If none of the power channels can be set to zero, check all power supply voltages on the board (see schematic drawing part 3).",
+        "Start the.",
+        "radar transmitter.",
+        "Check that the output power channel indicates normal power readings.",
+        "If the display shows zero, exchange the faulty unit and retum it to the nearest Tepair station.",
+        "Noise figure channels  Depending on the measurement status of the radar, the fault finding procedure may have to be somewhat altered.",
+        "The instruction is based on normal operation with the trigger connected to trigger in on the rear panel.",
+        "For normal fault finding the quickest way to find a faulty unit is to substitute it with a spare unit.",
+        "For some of the tests below  it is recommended that noise signal from the radar IF to the monitor is replaced by a CW signal with the frequency specified in part 1.3, having a level of about -50 dBm.",
+        "NOISE FIGURE READS INFINITY:  Check that the delaytime is smaller than the time between two trigger pulses.",
+        "Modulatorboard 09041;  Check that the noise source drive pulse from the NOISE SOURCE DRIVE PULSE BNC on the rear panel is +28V.",
+        "If the drive pulse is missing check that the pulse at J1 is present.",
+        "If this pulse is missed the modulator board is the faulty unit.",
+        "If this pulse is missing check the trigger input signal.",
+        "If this pulse corresponds to the specifications given in part 1.3 the modulatorboard is probably the faulty unit.",
+        "51"
+    ],
+    "97": [
+        " 5.3  Computer board  If it is impossible to get information from the RS232 serial port, check all cables and setting ups on your terminal.",
+        "If it is still impossible to get data from the monitor the computerboard is probably faulty.",
+        "Exchange the unit and return it to the nearest repair station.",
+        "RF-Head  The RF-head requires a minimum of maintenance and during field conditions very little can be done.",
+        "The coupling of the directional coupler does not change unless the RF-head has been physically damaged .",
+        "The calibration attenuator is more vulnerable to damage and should therefore be checked.",
+        "Therefore check the attenuation from the main waveguide to the input of the thermistor mount.",
+        "Attenuation = 10 log Fullscale meter deflection gp  Max power into thermistor  The max.",
+        "power into the output power thermistor is 5.0 mW.",
+        "The power into the reflected power thermistor is 1.0 mW.",
+        ": If it is impossible to zero the power meter the match between the thermistors in the  mount shall be checked.",
+        "This can be done by comparing the thermistor resistances under simulated operating conditions.",
+        "In order to check the thermistors connect one of the thermistors in series with a resistor of 2.7 kohm to a DC voltage of 30 V.  The voltage across the thermistor, which is about 1.2 V, shall be measured with a digital voltmeter.",
+        "The measurement is then repeated for the other thermistor in the mount.",
+        "The thermistor match is satisfactory if the difference in voltage reading between the two thermistors is less than 15mV.",
+        "Non operating mounts can be repaired.",
+        "If the difference is more than 15 mV the mount should be returned to the manufacturer for repair unless the user has facilities for thermistor mount repair.",
+        "If the measurement above indicates an open thermistor the mount must be returned to the factory.",
+        "Note: Switch off the radar monitor before disconnecting or connecting the thermistor mount cable.",
+        "52"
+    ],
+    "98": [
+        " PART 6  INSTALLATION"
+    ],
+    "99": [
+        " PART 6  6 INSTALLATION  6.1 Introduction General  Before starting the installation, make sure that the system is fully understood.",
+        "A description of the monitor and its interconnection with the radar can be found in PART 4, SYSTEM INFORMATION of this Instruction Manual for Radar Monitor 9000.",
+        "Mechanical Inspection  Unpack the instrument and waveguide components upon receipt and inspect for signs of physical damage such as scratched panel surfaces, bent waveguide flanges or connectors, etc.",
+        "If there is any apparent damage, file a claim with the carrier.",
+        "6.2 Mechanical assembly Cables and Connectors  The recommended cables and connectors are shown in part 4.3, SYSTEM INFORMATION.",
+        "The cables recommended for the thermistor mounts ( RF-head ) must be used as the compensation of the power meter amplifier has been designed for use with this cable.",
+        "The radar monitor is adjusted for a specific cable length, (specified in part 1.3 of this manual), between the RF-head and the monitor unit.",
+        "( RG-174/U ).",
+        "For other cable lengths, adjust the cable by making it into a loop.",
+        "No cutting is therefore necessary.",
+        "Waveguide components RF-head  The RF-head may be mounted in any convenient part of the waveguide run between the duplexer and the antenna.",
+        "The coaxial output is intended for connection of a spectrum analyzer.",
+        "During installation make sure that the thermistor mounts are connected to the correct channels in the power meter.",
+        "WARNING !",
+        "Check that the power line to the radar monitor is switched off when the thermistor mount is connected to its cable.",
+        "When the power meter does not have any mount connected, the differential amplifier has full voltage which may damage the thermistors if they are being connected.",
+        "53"
+    ],
+    "100": [
+        " 6.3  F.  G.  Noise Injection Uni The noise injection unit should be connected between the receiver and the antenna.",
+        "The  noise injection unit is delivered as a part of the radar, therefore check the radar's installation instructions.",
+        "Electrical setting-up Introduction  Operation of the radar monitor is described in PART 2, OPERATION of this Instruction Manual.",
+        "The monitor is a combination of two instruments, i.e.",
+        "Noise Figure Meter Channel and a Power meter channel.",
+        "The theory of Operation can be found in PART 1.2.",
+        "When all cables have been connected and checked for continuity, check of the timing wave forms should be performed:  Disconnect BNC cable from Noise source drive pulse to Noise Source.and connect an oscilloscope to the BNC.",
+        "Connect the radar trigger BNC to the radar monitor.",
+        "Switch on the radar monitor.",
+        "Trigger the oscilloscope from the radar trigger input to the radar trigger ( same as the trigger input to the radar monitor ).",
+        "Check that the delay between the trigger and the start of the modulator pulse eee micro seconds.",
+        "The delay can be changed with front panel controls (refer to section 2.2 in this manual) .",
+        "Check that the Noise Source Drive Pulse is about 33 micro seconds.",
+        "Make sure that the transmitter pulse of the next period does not occur during the modulator pulse.",
+        "See section 3.3.8, gating circuits, in the Instruction Manual for the Noise Figure Meter Channel.",
+        "Should adjustment be required, decrease the DELAY.",
+        "Connect BNC noise source drive pulse to the noise source.",
+        "Now follow the Operating Procedure in PART 2, OPERATION of this Instruction Manual.",
+        "The Radar Monitor should now be ready for operational use.",
+        "NOTE:No value given for the DELAY are given above as this monitor can be used on radars  having many different PRF's.",
+        "Fill in value after setting up.",
+        "54"
+    ],
+    "101": [
+        " INTERCONNECTIONS OLD RADAR MONITOR TO RADAR MONITOR 9000  Use the delivered cables to connect radar monitor 9000 to the old system cables.",
+        "You will find all information you need below.",
+        "OLD MONITOR CONNECTOR MONITOR 9000 CONNECTOR J101 IF CH1 MONITOR 1 J102 IF CH2 MONITOR 1 3103 IF CH3 MONITOR 1 3104 IF CH4 MONITOR 1 J105 IF CH1 MONITOR 2 7106 IF CH2 MONITOR 2 y107 IF CH3 MONITOR 2 J108 IF CH4 MONITOR 2 y110 TRIGGER INPUT MONITOR 1 AND MONITOR 2  (USE DELIVERED BNC CABLE AND T-CONNECTOR)  NOTE: Never select different delays of monitor 1 and monitor 2.",
+        "The monitors are synchronized and must always work with the same delay.",
+        "55"
+    ],
+    "102": [
+        " PART 7  SCHEMATICS, DRAWINGS AND PART LISTS"
+    ],
+    "103": [
+        " PART 7  7 SCHEMATICS, DRAWINGS AND PART LISTS On the following pages you find the following drawings and lists:  Outline drawing radar monitor 9000 SMT09006  COMPUTER UNIT Block schematic BSA09010 PCB layout SKD09010 Circuit schematic KSD09010 Parts list SLD09010 NOISE FIGURE UNIT Block schematic BSA09020 PCB layout SK109020 Circuit schematic KSI09020 Circuit schematic cont.",
+        "KSI09021 Parts list SLI09020 POWER METER UNIT Block schematic BSA09030 External connectors DRU09030 PCB layout SKG09030 Circuit schematic KSG09030 Circuit schematic cont.",
+        "KSG09031 Parts list SLG09030 MODULATION UNIT Block schematic BSA09041 PCB layout SKB09041 Circuit schematic KSBO09041  Parts list SLB09041  56"
+    ],
+    "104": [
+        " ALARM UNIT  Block schematic BSB09040 PCB layout SKE09040 Circuit schematic KSE09040 Parts list SLE09040 POWER SUPPLY UNIT Block schematic BSB09050 PCB layout SKC09050 Circuit schematic KSC09050 Parts list SLC09050 KEYBOARD UNIT Block schematic BSB09060 PCB layout SKB09060 Circuit schematic KSB09060 Parts list SLB09060 BACKPLANE Circuit schematic KSD09070 Parts list SLD09070 ACCESSORIES CASE  Parts list SLC09090  57"
+    ],
+    "105": [
+        " T rT wesw, year Zia ev  al  o1oeovss sequay yvewnce,  OLLVWaHOS XOOTS GuvOs HALNdHOD era  Hy  df / GY INBWNHLENI O3LVNVE  St We 4300930 ST a Ve ssayaav aule woud  0008-0007 oo0r-000z  18 18 WVd WVd  aadd-0008  ACE WOWd4s  ond om LVLLOHSS B1A8 HOIH SNe seauaOy uz 0ULNOD =OUOTH 6N@ Vivo ONY 3148 KOT sna ssaucQy ox.",
+        "Vlas  OILLVWSHOS YOO019 Quyos wOLvINGOW OL GQHyVOd HALNAdWOO ouvon senor aston o1   SON-7- OO  ouvog woLvinaon o1 < seis -SA THO SOURS -SETON  quvog  ZO7 =007  ANdNI OOTWNY  58"
+    ],
+    "106": [
+        " of 1  $LD09010  RANATEC INSTRUMENT AB PCB LAYOUT COMPUTER BOARD Die 199G~:0G-OF sree 1  Document Number  Title  ooon[000 O00000000  QO000000000000 S  duoosoououoaod = poauoovoNoODOD H al_|s_|= nooonodooDONoO   pooonoONNDOoD 2S QO000000000000 =a  3  a L 2 2 >   3 2 2    4 (ord ?",
+        "5S} 4  *"
+    ],
+    "107": [
+        " 1  RIL / Ranatec AB ** PART LIST *# 155-AB3 960607 SID 1  PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO SUPPLIER NO.",
+        "srD09010  cmpuren BOARD / 46=SO ~*~< ts=   < <  < < < < < ; 2 2732D * SC P215242 CAP.",
+        "100nF 1206 1st c24 31 P215209(1) CAP.",
+        "10nF 0805 13 ST C5-c10,cl2-cls 31 P215209(2) CAP.",
+        "10nF 0805 3 ST c21,c22,c28 31 P215019 CAP.",
+        "18pF 0805 2 sT c1,c2 31 P346331 CAP.",
+        "22uF CHIPTANTAL 4 ST c29-c32 31 P215191 CAP.",
+        "330pF 0805 1st cA 31 P127104 CRYSTAL OSC.",
+        "8MHz 1sT yl 31 449-821 Dsub 25P   with cap.",
+        "1 sT opP2 1566 43-726-45 HEADER 32*2 MALE 90!",
+        "1ST JP1 19 A309852 IC 14094BD S016 2 sT U2,U11 31 73-730-38 Ic 27 56 EPROM 1 st vu10 19 A311331 Ic 33064 sos 1 sT vU15 31 310200 Ic 68HC11A1FN PLCC 1sT vl 31 309720 IC 74HCOOAD so14 1st U7 31 A310138 IC 74HC138 so16 1 st v9 31 A310148 Ic 74HC165 So16 1 sv U14 31 A310162 Ic 74HC373 so20 1st us 31 A160563 Ic 75188D so14 1st v4 31 A160529 Ic 75189AD so14 2 ST U3,U5 31 73-704-30 IC HY6264ALJ-10 so28 2 sT U12,U13 19 MAX675ESA IC MAX675ESA 1 sT v16 1524 DIN137A2 ,M2,5 M2,5 CRINKLE WASHER 2 sT 413 M6MA2 ,M2,5 M2,5 NUT 2 sT 255 MCSA2,M2,5*10 M2,5*10 SCREW 2 sT 255  Ranatec Instrument AB_ Phone +46 31 87 45 90 Org.nr 556419-8942 V.A.T.ID No SE 556419894201  Taljegardsgatan 11 Fax  +4631874591 Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG S-431 53 M indal Sweden Telex 27904RANATES Bankgiro 5334-6904 Bank account 5037-1000351 Reg.",
+        "office: G teborg Posfiiro 417 84 93-5"
+    ],
+    "108": [
+        " KTCO9010  48-109-41  60-730-43  60-230-06  60-239-72  60-197-31  60-194-91  60-193-50  60-196-57  60-198-97  E146226  A309933  SLDO9010  SLDO9010  PCB, COMPUTER BOARD PLCC SOCKET 52  RES 4,7 kOhm 0, 6W 1% RES.",
+        "0 ohm  RES.",
+        "10M 1206  RES.",
+        "10k 1206  RES.",
+        "1k 1206  RES.",
+        "270 1206  RES.",
+        "4,7k 1206  RES.",
+        "47k 1206 SOCKET SMD 28PIN  ZENERD.",
+        "12V SOT23  1  st  st  st  st  st  st  st  st  sT  st  st  st  Ranatec Instrument AB Phone +46 31 87 45 90 Org.nr 556419-8942  Taljegardsgatan 11 Fax S-431 53 M indal Sweden Telex  Reg.",
+        "office: G teborg  +46 31 87 45 91 27904 RANATE S  Postgiro 417 84 93-5  PCB Board  R10 ,R32  J2  R8 R30,R31 R9,R12  R26-R29  D2  553  19  19  19  19  19  19  19  19  31  31  V.A.T.ID No SE 556419894201  Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG Bankgiro 5334-6904  Bank account 5037-1000351"
+    ],
+    "109": [
+        " es or, 0Z060:INS | ska preog omn3ty 2stoN | ana |  dV LNAWAULSNIOALVNVA| |  fe) fe}   ie} fe} fe} fe) fe} fe} ie} ie} fe} fe} ie} ie} ie) Oo fe} ie} ie) fe) fe}   fe) fe) fe) fe)     fe) fe) fo)  Og  H  O  8 981    Ao as Bo es  O2O6OFLN GYvOG JUNSIA SSION LNSWNYISNI I3LUNUA  62"
+    ],
+    "110": [
+        " oz0601sy a3 sequay yuewn 7 auvog asunoI4s 3610N  +     r/ 8A / GV LNBWAUISNI O3LVNVE  AL*z ssu  9@1z0 WNI ssn  seo esn  on ASe Mt  hor Ast+ = as, e290  ssi GO  vol l-AWH eso tsn  199 nzst 022  zsu  mS*0 042 osu  Asie 787  est  Hos *Iz0e0Isx 1 mt  aN  334 ONOV  SSA  DA GUA ASI+ +A ASI-= =A  WuVaS.",
+        "wee"
+    ],
+    "111": [
+        " izosorsy  sequen  uvog 3unold 3S10N  332A  > int +  a  at  me  SM/ GY LNBHNUISN] O3LYNVE  Pz) ASI+  rio  elo  A 28  QUBNSZ co  LN  Eran ety  ver  zu  TO7   ZO7   o7   oa7   401 td acy ety ZS inoo or e ASZ PLY 2 eixXvy ?]",
+        "oro On nee ASt  +A_heq tae za_}ra Mlar OTK  |_| er tx lar  el 30)  anov  tNoo oir  1071  aS  Riad  etw  Aale 40t sty  aay tzu  ASE Mt so  tnoo   az  AZZ ow  zn ASt+  4OL eu 9  Zevdo 4  Agt+  Ov lyNt id  not  0006 2ex1ueH  peuueng  OO1s seeeH esnBis eeteN  vidt  zuaanne"
+    ],
+    "112": [
+        " RIL / Ranatec AB  ak  1  155-AB3 960  327 SID 1  Taljegardsgatan 11 Fax S-431 53 M Indal Sweden Telex Reg.",
+        "office: Goteborg  +46 31 87 45 91 27904 RANATE S Post!",
+        "|= 417 84 93-5  PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "\"sLI09020.+~ s Noise FigureBoard/360 (    S S* S*SCS   AD829JN AMPLIFIER 1st v5 673 INA02186 AMPLIFIER 2 ST U53,U56 672 MAV-11 AMPLIFIER MAV-11 2 st vu50,U51 673 SYAS-1 ATTENUATOR SYAS-1 2 st vU52,U55 673 KC-79-262-MO6 BNC, PCB MOUNTED 1st v1 76 65-766-31(1) CAP 100nF 0805 3 ST C3,C50,C51 19 65-766-31(2) CAP 100nF 0805 5 st C57,C58,C60-c62 19 65-766-31(3) CAP 100nF 0805 5 ST C64-C67,C69 19 65-766-31(4) CAP 100nF 0805 1 st c70 19 65-776-88 CAP 100nF 1206 7 8ST C7-C9,C11-c14 19 65-711-28 CAP 15pF 0805 1st c4 19 67-780-13 CAP luF DROPPTAN 35V 2 st cC5,C 6 19 142329 CAP 4,7pF 0805 1 st c15 31 67-726-44 CAP TANTAL 22uF 20V 1st c2 19 65-769-20 CAP.",
+        "100pF 0805 1st cl 19 67-738-24(1) CAP.",
+        "TANT.",
+        "luF 35v 3 sT c10,c54,Cc59 19 67-738-24(2) CAP.",
+        "TANT.",
+        "luF 35v 2 sT c 63,c 6 8 19 58-820-89 CHIPDROSSEL 2.2uH 1 st 160 19 58-821-21 CIHPDROSSEL 10uH 6 ST L53-L56,L63,L64 19 3ST1-2 COMPONENT OWEN 1st vu9 665 A117642 DIODE LL4148 1st D1 31 48-188-11 DIP8 SO8 SOCKET 3 sT vU4,U5,U10 19 PLP-90 FILTER PLP-90 1 st  F50 673 43-726-45 HEADER 32*2 MALE 90' 1 ST JP3 19  Ranatec Instrument AB Phone +46 31 87 45 90 Org.nr 556419-8942 V.A.T.ID No SE 556419894201  Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG Bankgiro 5334-6904  Bank account 5037-1000351"
+    ],
+    "113": [
+        " 2  DG 441 Ic 1st vu6  468 73-916-00 Ic 4094 so-16 1st vl 19 DACO8ES Ic DACOS sSO16 1st U2 673 73-155-26 Ic MAX187BCPA 1 ST U10 SELECTED 19 73-003-79 IC OP-37GP 8-DIP 1st v4 19 73-300-95 Ic TLO71 so-8 2 st U7,U8 19 73-301-11 Ic TLO74 So-14 1st vu3 19 43-709-61 JUMPER 2*20 1 ST JP1,JP2 19 KTI09020 Noise Figure PCB 1st .",
+        "553 FILTER PBP SELECTED 2 st  F51,F52 673 60-195-33 RES.",
+        "1,5k 1206 1st R11 19 60-197-31 RES.",
+        "10k 1206 4 ST R4,R8,R14,R15 19 60-194-91 RES.",
+        "1k 1206 3 ST R6,R7,R13 19 60-195-74 RES.",
+        "2,2k 1206 1st R10 19 60-195-90 RES.",
+        "2,7k 1206 1st R56 19 60-198-14 RES.",
+        "22K 1206 3 ST R16,R17,R20 19 60-191-11 RES.",
+        "27 1206 1st R9 19 2700hm1/2W RES.",
+        "270 2010 1/2W 2 ST R50,R52 1015 60-196-16 RES.",
+        "3,3k 1206 1st R53 19 60-196-57 RES.",
+        "4,7k 1206 3 ST R1,R18,R19 19 60-191-78 RES.",
+        "47 1206 3 ST R5,R54,R57 19 60-198-97 RES.",
+        "47k 1206 2 ST R2,R3 19 SXA1051704/2 SHIELDING CASE 2 st 932,33 689 SXA1051705/2 SHIELDING CASE TOP 2 st J32,53 659 Capacitor(1) Selected 3 st C52,C53,C56 Capacitor(2) Selected 3 ST C71,C72,C74  Inductor (2) Selected 2 ST L61,162  Inductor (1) Selected 6 ST 1L50-L52,L57-L59  Ranatec Instrument AB Phone +46 31 87 45 90 Org.nr 556419-8942 V.A.T.ID No SE 556419894201 Taljegardsgatan 11 Fax +46 31 87 45 91 Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG S-431 53 M Indal Sweden Telex 27904RANATES Bankgiro 5334-6904 Bank account 5037-1000351  Reg.",
+        "office: G teborg Po6fgiro 417 84 93-5"
+    ],
+    "114": [
+        " 3  Resistor (1) Selected 3 ST R12,R21,R51  Resistor (2) Selected 3 ST R55,R58,R59  HSCH3486 Shottky Diode 1st bD2 672 18-0223K TERMINAL PINS 7st J4,J36-J311 314 84X 100k TRIMMER 100k 2 ST P2,P3 332 84X 10k TRIMMER 10k 1st pP4 332 64-320-90 TRIMMER 10k 23B 1st P6 19 84P 20k TRIMMER 20k   1st Pl 332 70-302-73 ZENERD.",
+        "6.2V SOT23 1st bD3 19  SLI09020  Ranatec Instrument AB Phone +4631874590  Org.nr 556419-8942 V.A.T.ID No SE 556419894201 Taljegardsgatan 11 Fax +46 31 87 45 91 Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG S-431 53 M Indal Sweden Telex 27904 RANATE S pore 5334-6904 Bank account 5037-1000351  Reg.",
+        "office: Goteborg PoStgiro 417 8493-5"
+    ],
+    "115": [
+        " aT  Tew Feet  : 1A  al  ososove  sequaN puew  OLLYH3H9S 49O7G GuvOs waKdd  oY  GY INBWNULENI OFLYNVE  GguvogysalndWoo OL iNdinO SOTVNY YaMOd  guvogyalndwood OL LAdLNG OJOINV Y3MmMOd  GuyvodYalNdWoo Ol iNdino IOIVNY YaMOd  GguvodkysindWoo OL iNdinoO SONVNV YAMOd  LVWAHOS NOOO 1E GHdV0O0d dasdMOd  O |  co  YALA TdWV  TILNSYSS510 gv3H-4y  VOUANNVHO  YSIAIIdWV  TILNSY344510 Qv3H-3uY    EOTSTHESAT_INSWSENCVEN  ETANNVHO  YSITSAIIdWV  TWIINSYS44510 Qv3H-a4y   SUISTHESHI_INSWIENEVSR  ZTANNVHO  Y3ISITdWVv TILNSYas510  QVAH-4H  LTANNVHO  68"
+    ],
+    "116": [
+        " oeo60nyd  2equnN p euneeg   f/ GV LNAWNULENI O@LYNVE  GS-87 1-39018-6N  Lno  0006 WOLINOW wvOvU  a+ + a a yp ------------f  37avo GV3SH-4Y SZ IONIS  adog=co  84000720410  WOLGINUAHL NOLLVSNBaWOO?",
+        "Zu woLe1WuaHI-surie  QVAH-4uY  NN    o-  @e8-0t-390165-6H  qns-q jodg  89-87 1-20016-GH  V44y  B9-G71-20018-GH  ino  a   jodg a Z g 24.",
+        "~~~ ---- ~~~ ----- ft 3 g L Vv ] Z@ SdAL YOLOSNNOO 31EV0 GVSH-sY 371Eno00d | (a) S te] 6 g v Vv 8 qns-q =]   }odg ie} zZ fe) Z g L Vv 9  1 S3dAL YOLOSNNOO 378V9 GVASH-sH 37En0d  69"
+    ],
+    "117": [
+        " rr] P0840 95 [ss  o $$  Zeca JPS    ears Zo  D YaA _9 e68 DL INSHAULSNT S3LUNUY- riz} 200    i   63 is a stn jeer OOOO  En Ca] oz eeu CHET secu        ie) ie]             ie) ie) ie) O  O    ie) ie) O  ie] fe)     fe) ie) QO            70"
+    ],
+    "118": [
+        " a Ud Terug see  ze wer T ocoe00sy a rer sequen yveunceg ezisl GHVOG HSMOd 0008 HOLINOW HvOvE one OF7 sn Gy ANBHNWISNI O3LYNVE 020 Bio gio 4 i0 vor [ vos) vol vol vos] woud  LITT TT ASi+ | AGL 222 te) ae\"e L  ecu a 12 ) poz nea  o ork .",
+        "*) id o1o evuve Zio On) Az a AOLY 192738 avy : een | = s07V u Agi- IND c zdl ASI= L  AGL AZZ .",
+        "39 nee a or oS AOz \"eB8 O ML ?",
+        "Ozu 7 ] _ 4001 esa Aza a <  za x01 td 103738 ov 4] ven ASi-  ta []  33A aNOV  43a o0z i) aN az-e szu vor 20 ager a Svan o> aTHE esznt 00z B tee vsin a u 453 aSie ~wra g azn y  4713 ez aWWOBX i snd 99 9 aot Aste 3tu eszw.g ry aay ; oenesI  [P| ctu agce ot azn o0z eae aN aot zig   718 ooo) 994 a azz .",
+        "so .",
+        ":  se az'e a 7   er  ot 4k 2 to cr) 401 as2y a FAN svaw yas ar) Agi~ oTHH ?",
+        "Q ag td 7 Oo ooz zs ooz 00z e \"  8 eszwi i zu   7] ven a ven oze H  oir 04 Bu iii pp 9 a eu AS } via 970 az-e aN 994 ASI+  av- 12 = su ani.",
+        "moa  Hos *1co603sx!",
+        "NIT  939A GGA ASL+ +A ASI  A ONog  KsT= 2 ASI- = ASI+ ar ae ary ODA  2xze_wz0v3H"
+    ],
+    "119": [
+        " Cc Ts SR LAS OL et T 1eosoosy e ase sequay yvownced ort QHVOG W3IMOd 0006 HOLINOW UVO'   erat or] SN / GY LNSWAWISNI O3LVNVE =  aS vol 629 o mOL ASi+ 82 eszHT q say a3u vol = UZnE   [rd cou re e. amu q a goz ooz ASI z2u it LN d ODA s < Api nzz ri) 1eo acce roo} LS eLu vee seu aN vad 820 oeu Koz, pee \"o AOL ASL Y Svan t vot oc: yan an ETHE vHVe zeo LZ  Co Az*s e so Agi~ 5 ry OL ?",
+        "2a 7 x0LY aN | a ao AOL oz 1d su teu eszWie vein | oze ws? }",
+        "193738 G/  a 88H b   bf gan B ODA ASL+ Por) a] eeu : BRWOGX   zin 6 Cec7v> a7  ODA dh, vor a7 ezo aol $ iu I Ag+ ss vol vol vor eszwi @ yi aay 400 esu 002 zsu te vor > 0 AgL nzz szo zo az e a a> sou aL?",
+        "i aSL*Y SvaW _ OTHE }  evuve aN aN re tia aze| 229 aa Ag sa 401 ooz aol T 00z Gd ere  ve ive eszW7 @ ven oze 103738 g/v ery p a aN OA ASI* cru eat [J a Noo 6 C2d7y> 2a7 Sal op  334 NOV SBA 998 GaA ASi+ +A ASI- =A"
+    ],
+    "120": [
+        " 1  RIL / Ranatec AB ** PART LIST ** 155-AB3 960119  PRODUCT  SLG09030/Jo Power Board /B& JS  E365094 9 PIN D-SUB FEMALE 2 st 31 P215209(1) CAP.",
+        "10nF 0805 5 ST C1,C3,C6,C7,C9 31 P215209 (2) CAP.",
+        "10nF 0805 12 ST C12-Cc21,C23,C26 31 P215209(3) CAP.",
+        "10nF 0805 3 ST C27,C29,C32 31 P215209(4) CAP.",
+        "10nF 0805 10 ST C34-C38,C40-C44 31 P346331 CAP.",
+        "22uF CHIPTANTAL 4 sT  5,C11,C25,c31 31 P215236 CAP.",
+        "33nF 1206 4 ST  2,C8,C22,c28 31 67-737-58 CAPTANTAL 0,68uF 20V 4 ST C4,C10,C24,c30 19 70-300-59 DIODE SHOTTKY BAR43 4 s8T D9-D12 19 E 138851 HEADER 3 4 ST JP3-4,JP6-7 31 43-726-45 HEADER 32*2 MALE 90' 1ST JP.",
+        "19 E329670 HEADER 9 MALE 2 ST JP2,JP5 31 73-015-59 Ic 1K X9CMME 4 ST U1,U5,U8,U12 19 A162629(1) Ic LM 258 so-8 4 ST U2,U3,U6,U9 31 A162629 (2) Ic LM 258 so-8 4 ST U10,U13,015,U16 31 AD6330R IC MULTIPLIK.",
+        "S08 4 ST U4,U7,U11,U14 673 48-122-36 IC SOCKET DIP 8 4 ST U1,U5,U8,U12 19 E138861 JUMPER 4 sv 31 DIN137A2 ,M2,5 M2,5 CRINKLE WASHER 2.sT 413 M6MA2 , M2 ,5 M2,5 NUT 5 sv 255 MFSA2,M2,5*10 M2,5*10 COUNTERSUNK 1 sv 255 MCSA2 ,M2,5*10 M2,5*10 SCREW 2 st 255 MCSA2 ,M2,5*12 M2,5*12 SCREW 1 st 255 MCSA2 ,M2,5*16 M2,5*16 SCREW 1 st 255 MCSA2,M2,5*8 M2,5*8 SCREW 2 sT 255  Ranatec Instrument AB Phone +46 31 87 4590 Org.nr 556419-8942 V.A.T.ID No SE 556419894201  Taljegardsgatan 11 Fax +46 31 87 4591 Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG S-431 53 M indal Sweden Telex 27904RANATES Bankgiro 5334-6904 Bank account 5037-1000351 Reg.",
+        "office: G teborg Posttro 417 84 93-5"
+    ],
+    "121": [
+        " Taljegardsgatan 11 $-431 53 M indal Sweden Telex Reg.",
+        "office: G teborg  Fax  +46 31 87 45 91 27904 RANATE S  21100-464 MOUNTING FOR SCREW 2 st 09007 PANEL FOR POWER 1st 20808-060 PANEL HANDLE 1 st 60807-011 PCB MOUNTING BRACKET 1 st KTGO9030 PCB, POWER BOARD 1st 60-199-70 RES.",
+        "100k 1206 2 st 60-197-31(1) RES.",
+        "10k 1206 5 st 60-197-31(4) RES.",
+        "10k 1206 5 st 60-197-31(3) RES.",
+        "10k 1206 5 st 60-197-31(2) RES.",
+        "10k 1206 5 st 60-193-27(1) RES.",
+        "200 1206 4 sT 60-193-27(2) RES.",
+        "200 1206 4 st 60-193-27(3) RES.",
+        "200 1206 4 st 60-193-27(4) RES.",
+        "200 1206 4 st 60-193-27(5) RES.",
+        "200 1206 4 sT 60-196-16(1) RES.",
+        "3,3k 1206 3 st 60-196-16(2) RES.",
+        "3,3k 1206 3 st 60-196-16(3) RES.",
+        "3,3k 1206 3 sT 60-196-16(4) RES.",
+        "3,3k 1206 3 sT 60-196-57(2) RES.",
+        "4,7k 1206 4 st 60-196-57(3) RES.",
+        "4,7k 1206 4 sT 60-196-57(1) RES.",
+        "4,7k 1206 4 st 60-201-35 RES.",
+        "470k 1206 2 st 60-197-15(2) RES.",
+        "8,2k 1206 4 st 60-197-15(1) RES.",
+        "8,2k 1206 4 sT 60-194-75 RES.",
+        "820 1206 4 sv 21100-379 SCREW FOR PANEL 2 sT Ranatec Instrument AB Phone +46 31 87 4590 Org.nr 56419-8942  Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG  Bankgiro 5334-6904 PoStgiro 417 84 93-5  R18,R58 R8-R10,R14,R15 R68-R70,R74,R75 R48-R50,R54,R55 R28-R30,R34,R35 R1,R2,R7,R11 R12,R21,R22,R27 R31,R32,R41,R42 R47,R51,R52,R61 R62,R67,R71,R72 R16,R17,R19 R36,R37,R39 R56,R57,R59 R76,R77,R79 R33,R40,R44,R53 R60,R64,R73,R80 R4,R13,R20,R24 R38,R78 R43,R45,R63,R65 R3,R5,R23,R25  R6,R26,R46,R66  485  663  485  485  553  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  19  485  V.A.T.ID No SE 556419894201  Bank account 5037-1000351"
+    ],
+    "122": [
+        " 44-089-02 SCREWLOCK FEMALE 2 ST 19 E133690 SHELL 9PIN D-SUB 2 ST 31 18-0223K TERMINAL PINS 4 sv TP1-TP4 314 64-745-71 TRIMMER 10K 67X 4 sT P1-P4 19 A309926 ZENERD.",
+        "6,2V SOT23 4 ST D2,D4,D6,D8 31 A309929 ZENERD.",
+        "8,2V SOT23 4 ST D1,D3,D5,D7 31  SLGO09030  Ranatec Instrument AB_ Phone +46 31 87 45 90 Org.nr 556419-8942 V.A.T.ID No SE 556419894201 Taljegardsgatan 11 Fax +46 31 87 45 91 Moms.reg.",
+        "14 5564198942 01 Bank SE-Banken SWIFT ESSESESG S-431 53 M lndal Sweden Telex 27904RANATES Bankgiro 5334-6904 Bank account 5037-1000351  Reg.",
+        "office: G teborg Postgiro 417 84 93-5"
+    ],
+    "123": [
+        " Aa  \\yosovsa Jequen quewn  OLLVW3HOS X9O71G GVO NOILVINGOW ene  cy  F3/8V LNBHNUISNI O3LYNVE  WOSSR90NdONDIN OL  ase  E-oTorroownToc aar< wcor  E-oroacoounneE  oar< ucor  16  ual dl Td  AndNt  aviag Oo UBWIL  HOLvT  2 91007  NI OWL  SN ino OIuL"
+    ],
+    "124": [
+        "   sP4 span [OO DEFAULT |O.O spac |OO span [OO  - 3 23 SE x Be BS Es oS we ve $3  5 =3    8 .",
+        "28 so oe O  77"
+    ],
+    "125": [
+        " et TEU yest Te ae lyosoasy  s0qunN pbewnon, GUVOG NOJivINGON 0006 HOLINON uvavE  Agi  oust  GV LNAWNULSNI O3LVNVE  * aNo AOL SPL *Y SBA elo + amas | Pry 7 *ST+ J AS+ ASI- AS* adA 995A ASI+  tino GNoG talvo o31v9 iy9  oLAo z31V9 O79 zino oa  over  1nvs30 ps ea lv ca  89 70  au sa  vrdr rh 8a  GOVASE  aoqtue  Ace 4m000L  ASI- S-S292-CVH ., yH ng-o Age VOVASE See 0008  etzznz to  Ace  eu  zno09  ENGO"
+    ],
+    "126": [
+        " i  RIL / Ranatec AB  PRODUCT  ** PART LIST  **  155-AB3 941021 SID  1  SUPPLIER NO.",
+        "Modulation Board /EJ  SLB09041  3LB09041  KC-79-262-M06 4121860 65-776-88 67-738-65 65-763-00 67-077-07 A117642 70-063-80 48-124-26 48-188-11 067046R 43-726-45 73-916-00 73-900-24 73-901-72 73-010-05 43-709-38 43-709-46 DIN137A2,M2,5 M6MA2,M2,5 MFSA2,M2,5*10 MCSA2,M2,5*10 MCSA2,M2,5*12 MCSA2 ,M2,5*16 MCSA2,M2,5*8 21100-464 170-237 DRUO5006 20808-060  BNC, PCB MOUNTED BRIDGE SKB2/0425A CAP 100nF 1206  CAP TANT.",
+        "4,7uF 10V CAP.",
+        "470pF 0805 CAP.",
+        "ELYT 1000uF 63V DIODE 1N4148  DIODE 39V D041  DIP24 600 SOCKET DIP8 SO8 SOCKET HA3-2525-5  HEADER 32*2 MALE 90!",
+        "IC 4094 SO-16  IC 74HCO2  IC 74HC74 SO-14  IC uA723 DIP14 JUMPER 2*10  JUMPER 2*13  M2,5 CRINKLE WASHER M2,5 NUT  M2,5*10 COUNTERSUNK M2,5*10 SCREW M2,5*12 SCREW M2,5*16 SCREW  M2,5*8 SCREW MOUNTING FOR SCREW OSCILLATOR 10.0MHz PANEL FOR COMPUTER  PANEL HANDLE  79  10  EF NF NN FP BP BP BP Be  FPF NN FPF Fe NY FP NON BF BF Be Re  [ay  st st st st st st sT st ST ST st st st st st ST st st st st ST st st st st st  st  POS.",
+        "NO.",
+        "CON1, CON2 76 D4 328 C1-C10 19 c13 19 c12 19 cll 19 D3 31 D5 19 us 19 U1,U4 19, U1,U4 SELECTED 619 CON3 19 U5, U6 19 u2 19 u9 19 u10 19 JP1,JP2 19 JP3, IP4 19  413  255  255  255  255  255  255  485 U7 619 TEXT FOR 09040 663  485"
+    ],
+    "127": [
+        " IL / Ranatec AB **k PART LIST ** 155-AB3 941021 SID 2  PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "SLBO9041.",
+        "Modulation Board /EIJtst    S*   ( (CSN SSNSCSC;<SSCOCOC  60807-011 PCB MOUNTING BRACKET 1 ST 485 60-711-46 RES.",
+        "100 RN55 1ST R12 19 60-197-31 RES.",
+        "10k 1206 3 ST R3,R4,R10 19 60-197-98 RES.",
+        "18k 1206 1ST RIS 19 60-194-91 RES.",
+        "1k 1206 1ST R2 19 1kohm1/2W RES.",
+        "1k 2010 1/2W 1st RI 1015 60-195-74 RES.",
+        "2,2k 1206 3 ST R5,R6,R9 19 60-198-14 RES.",
+        "22K 1206 1ST R7 19 60-198-55 RES.",
+        "33k 1206 2ST R8,R11 19 60-196-57 RES.",
+        "4,7k 1206 2 ST R13,R16 19 60-196-73 RES.",
+        "5,6k 1206 1st R14 19 21100-379 SCREW FOR PANEL 2 sv 485 70-302-65 T.Z.DIOD 5,1V SOT 23.",
+        "1ST D2 19 18-0223K TERMINAL PINS 2sT J1,92 314 1240T003 TIMER TMP82C54P-2 1 ST U8 SELECTED 813 71-045-16 TRANS.",
+        "2N2219 TO5 1st Ql 19 71-004-72 TRANS.",
+        "2N2905A TO39 1sT Q2 19 64-745-63 TRIMMER 5k 67X 1st Pl 19 404829H ZENERDIODE 5.6V 0.5W 1sT Di 619  SLB09041  LB09041 80"
+    ],
+    "128": [
+        " Ld RAE: Le ovosossa aa sequen susunce,  DIAVWBHOS 4OONG GuVOE WHVIV  df 7 GV ANBHNULENI O31 YNVE  HOLOANNOO SNS-a SAVOAY  SNLVLS WHVIV OL YSATYG  guvog  dWOod  WOuHSs  SNI WHYV TV Y31SI193uY  Vallvevd Oil TIVIYSS  81"
+    ],
+    "129": [
+        " Qooo00000T O0000000  R  O00000000 \\oXoR oR oKoKoXokezokoxozoye  OONDNDDNDNONCNNNYD  ooo0000000n OO000000000  eqOL IO etyomio PpPaOL ]O ezyo CI0  a  229  fe)           fo) fo)       ro)           fo)           ro) fo)       fo)     Q  oo0000n O000000  ohowoaly G  INSWNYLSNI DALYUNYY  82"
+    ],
+    "130": [
+        " TT __ gy eet ze ae ov0e0a5  sequen yueune  QuVOE WUVIY 0008 HOLINOW HvavE  of] QV LNAWNULSNI OBLYNYE  4sds AvIau  isd8 Avia wre    =a  1sdS Av1au  iSdS AvTau  ata on  188 AvIau ises .vqau  iT rr 2  aN om ODA isds Aviay  ONnov  ODA  mt zd al es  9, o > ry o >   o >  83"
+    ],
+    "131": [
+        " 1  / Ranatec AB ** PART LIST ** 155-AB3 960311 SID 1  PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "SLEO9O40.",
+        "=SsAlarmboard 09040 /J5 KTEO9040 Alarm board 09040 1st 553 65-735-39 CAP.",
+        "10nF CKO5 2 ST C35,C36 19 67-768-27 CAP.",
+        "tantal 22uF 16V 1st c39 19 E329674 HEADER 25 MALE 1st JpPAa 31 43-726-45 HEADER 32*2 MALE 90' 1 st JP3 19 73-696-97 Ic 4094 16PIN 1st vui19 19 73-531-13 Ic 74HC240 1st vis 19 DIN137A2 ,M2,5 M2,5 CRINKLE WASHER 2 sT 413 M6MA2 ,M2,5 M2,5 NUT 7 st 255 MFSA2 ,M2,5*10 M2,5*10 COUNTERSUNK 1 st 255 MCSA2 ,M2,5*10 M2,5*10 SCREW 2 st 255 MCSA2 ,M2,5*12 M2,5*12 SCREW 1 st 255 MCSA2 ,M2,5*16 M2,5*16 SCREW 1st 255 MCSA2 ,M2,5*8 M2,5*8 SCREW 2 st 255 21100-464 MOUNTING FOR SCREW 2 st 485: DRUOS5006 PANEL FOR COMPUTER 1 ST TEXT FOR 09040 663 20808-060 PANEL HANDLE 1 st 485 60807-011 PCB MOUNTING BRACKET 1 st 485 60-386-16 RES.",
+        "SIL 47kohm 1st R25 19 37-456-01 Relay DIP 8 ST K1-K8 19 21100-379 SCREW FOR PANEL 2 st 485 44-089-02 SCREWLOCK FEMALE 1 st 19  SLEO9040 SLEO9040  84"
+    ],
+    "132": [
+        " osoeoass 2equay suewnsed g  ANd1NO/1NANI 3OVLIOA 0006 WOLINOW UvavE wnte  C3 QV LNSWNYLENI OBLVNYE  QILVWAHOS 49007198 QuYVOd AlddNS YAMOd  LINDYIS YOLVINSAY  SOVLIOA  LINDYIS YOLVINOAY SOVLIOA  LINOYIS yYOLVINSAY SOVLIOA  AST +  85"
+    ],
+    "133": [
+        " _ esesesix O GUvOs 3SVLIOA  g 11d OL 10 Of, 10 EB Ee : eqOIL_lO O_o sa Fd OG 99 | Id OD710 OL_Io valk sa0L_10 OL_]O 2a  on    fo) te) fe) fe)  o fe) ie} 1 O- ie) fe} } co 790 Qo.",
+        "fe) fe) (e)      o     9   o  o ie)  o ie) 1 O ; Oo Oo"
+    ],
+    "134": [
+        " T 02 eqesteg Tt fe)  osos00sy aq nN yuowneeg s|  QUVOG B3OVLI0A 0008 WOLINOW Lvovy  ene  df/ GY LNSWNYLSNI O3LVNVE  E  .",
+        "ASt~  4 00L7 @o/zexs  anooot ve 80/zexs  ZOO*NL ea"
+    ],
+    "135": [
+        " I 23IL / Ranatec AB ** PART LIST ** 155~-AB3 950712 SID 1  PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "SLCO9050 VOLTAGE BOARD /EJs  i= s~ s  s              CSC; OS 4121860 BRIDGE SKB2/0425A 2 ST D7,D8 328 P109624 CAP.",
+        "100nF 3 ST C1,C2,C3 31 P115988 CAP.",
+        "100uF/25v STA 3 ST C7,C8,C9 31 P109645 CAP.",
+        "4700uF/16V 1ST C6 31 P109661 CAP.1000uF/63V ELYT 1st c4 31 A117601 DIODE 1N4002 1 ST D9 31 67-053-21 Elyt 4700uF 25V 1st cS 19 43-726-45 HEADER 32*2 MALE 90' 1ST JPl 19 A116788 HEATSINK 3 ST 31 DIN137A2,M2,5 M2,5 CRINKLE WASHER 2 sT 413 M6MA2 ,M2,5 M2,5 NUT 7 ST 255 MFSA2 ,M2,5*10 M2,5*10 COUNTERSUNK 1 st 255 MCSA2,M2,5*10 M2,5*10 SCREW 2 ST 255 MCSA2,M2,5*12 M2,5*12 SCREW 1 ST 255 MCSA2,M2,5*16 M2,5*16 SCREW 1 st 255 MCSA2,M2,5*8 M2,5*8 SCREW 2st 255 DIN137A2,M3.",
+        "M3 FJAD.BRICKA 6 sT 413 M6MA2,M3 M3 NUT 6 ST 255 MCSA2 ,M3*8 M3*8 SCREW 6 ST 255 21100-464 MOUNTING FOR SCREW 2 ST 485 DRUO5004 PANEL 6HP 1 s?t 663 20808-060 PANEL HANDLE 1 ST 485 60807-011 PCB MOUNTING BRACKET 1 st 485 KTCO9050 PCB, VOLTAGE BOARD 1 ST 553 A108428 REGULATOR 7815CT 1ST Ul 31 73-094-12 REGULATOR 78TOSCT 1st wu2 A108446 REGULATOR 7915CT 1ST U3 31 21100-379 SCREW FOR PANEL 2s?",
+        "485 A117462 ZENERD.",
+        "18V 2ST D3,D4 31  SLCO9050  88"
+    ],
+    "136": [
+        "  IL / Ranatec AB ** PART LIST  155-AB3  POS.",
+        "NO.",
+        "950712 SID 2  SUPPLIER NO.",
+        "PRODUCT PART NO DESCRIPTION  SLCO9050 VOLTAGE BOARD /EJ A117489 ZENERD.",
+        "24V A117491 ZENERD.",
+        "30V A117476 ZENERD.",
+        "6, 8V  SLCO9050  'LCO9050  89  DS D1,D6  D2  31 31 31"
+    ],
+    "137": [
+        "  TT  See OL] ah  osoeogsa  TY  00127/000S/0008 SILVWaHOS 49078  ty  @Y LNBHAULSNI OBLYNVE  OLLVWAHOS MIO ld GCHVOGAV IldSId  QuyOeuziNdWOo Hous VLVGAVIdS 10 WIS  AV 1dSId  Y31S1934  ItIwaSs  auvaguaindWoo OL OL  vivaquoaaay IWIuas VTIVeVd  90"
+    ],
+    "138": [
+        " CVO AVIESIG LNOAV Gd C3/ gy inawnuisnl OFLVNVA  om   @ YSA B986ENLA DALYNYY [660000000]  fe) 1 fe) fe) fe) iO fe (e) ce) iO re) iO ro) 1O fe) (a  oo00000 O000000  91"
+    ],
+    "139": [
+        " @ 3ncsi / oBoeonE  sequen yuewn  006270008/0008 GuvogAa   @Y LNBHNUISNI OBLYNVE  ano  QecoHT,  =  O<ov00wns  i  9A  aer  Hie  ney ow  acy ate  La ate  ney aw  acy ow  92"
+    ],
+    "140": [
+        " IL / Ranatec AB / } ** PART LIST ** 155-AB3 940527 SID 1  PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "09060 KEYBOARD E159660 BUTTON 7 ST S1-S7 31 E152181 HEADER 2*5 90  1 ST JP1 31 E133202 HEADER 2*8 FEMALE 1st 31 E137425 HEADER 2*8 MALE 1 ST JP2 31 A260031 IC 74HC165 1st vu2 31 A260055 IC 74HC30 1st vl 31 E152430 LOCK 1 st 31 KTBO9060 PCB, KEYBOARD 1 ST 553 P105937 RES.",
+        "47k*8 SIL 1st Ri 31 P133103 RIBBONCABLE 16 WAY 1st 7 cm 31 A167015 SOCKET 14DIL 1ST 31 A167016 SOCKET 16DIP 1 st 31  09060  LBO9060  93"
+    ],
+    "141": [
+        " a  Vetus, veel ce Furr  A3u  sn / ocosousy  sequen yuewn  | &  BNV1dx9VG 0006 WOLINON Uvavy  GV LNSWNBISNI OBLYNVE  S| -we  etd  Avid610  tar wzqvaH zx oze vzep d bz Z D16 VIE Pp d omar i 4 906 voc bss 1d  q oes yee pee Wi  q D4z v2z P d o42 viz Peses =  vag p z3aud ui 382 y$2 Braud i: avz v9ZP pi  d pez vez b Oes itd azz vzz p Sud Ng oz viz Bae 1 q Doz voz fund O61 vel Tdo a/v | Del vet oF aZt vet gd O81 vet | asi vst qed avi vat va q Oct vet gacy ig ozb vet 1d ois vit oe q Bot VOL 4a 26 6 4 d oe 24 os as or oc oz at  Zar  uaa: Ooze vze ote vic 206 vor 262 vez ogz vez 242 vez og2 vez osz vsz Ove vez O62 vez zz vz2 Dz wie 202 voz O61 vel oel vet o4t vat og!",
+        "vat ost vst ork vert oct vel vet  oul vit Dot vot 06  vB ve  vs  ve  vs  vy  ve  vz  ve  or  2080900000 SHAN tHOnes  BOVLIOA  et  :  Tar  2X) pz rr | 524 pT q b _la P saug gag p a3t P sau tz b  sas b_ysud ihe = | b rauad q peau vid q b eaud ic g P isut ~ozn 4 p t3u 9 q P aa ol q B  gai 9 q p- sud J q p st Nd p70, Tov 5 do By} q J ozv p J d ps0 gary 4 p28 D W Os q D Pr gary 9 pt Pp\" x90\" 4 p   4 b 2 E90W id 5 Q b  3 d a > g 10\" d b __-9 p oy 4 p   ~3 Pp g ov ps p v__to07_4 bp   _____AS* dg  i Ne Ab &  Ba il  :  ONOV  exze  992 osz ore oz azz oz 902 OBL oet Eas ost ost ov oct ozt Ou 908 28  oe  aL  28  i  Qv3H  wo1vingon  9 x  vee vic  San ie  i  wy  iit  5 i<|<|  il  voc vez vez vez vez vsz vz vez vzz viz voz vet vel ve vot vst vet vet vat vit vot  vs  ve  ve  ve  vs  i  |  4)  OW.",
+        "a:  ov 20V.",
+        "vy ABs.",
+        "ve  vz p  _Agis 7\" vp  var  4]  | eB |  il a G  ) 4  bh  ae  Mm  ll slale  2xZe_W3OVaH  tt  <a lo}oje| <|<I  94"
+    ],
+    "142": [
+        " RANATEC INSTRUMENT AB H  RIL / Ranatec AB ** PART LIST ** 155-AB3 950214 SID 1 PRODUCT PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "\"SED09070 BACKPIANE / US 43-726-52 HEADER 32*2 11 sT JP1-JP11 19 E 133200 HEADER 5*2 FEMALE 1 ST 31 E137423 HEADER 5*2 MALE 1ST JP12 31 E138824 HEADER 8 1st gpP13 31 DIN137A2,M2,5 M2,5 CRINKLE WASHER 38 ST 413 M6MA2,M2,5 M2,5 NUT 22 st 255 MCSA2,M2,5*12 M2,5*12 SCREW 16 ST 255 MCSA2,M2,5*8 M2,5*8 SCREW 22 ST 255 KTD09070 PCB, BACKPLANE 9000 1 st 553 P133101 RIBBONCABLE 10 WAY 1st 18 cm 31 SLD09070 SLD09070 Datavagen 61 Telephone +46 31 68 15 30 Org.nr 556417-2269 S-436 32 Askim Telefax +46 31 28 44 96 Bankgiro 5853-0601 Sweden Telex 27904 RANATE S Postgiro 638 48 47-7"
+    ],
+    "143": [
+        " RANATEC INSTRUMENT AB  ee / Ranatec AB ** PART LIST ** 155-AB3 941220 SID 1 PRODUCT PART NO DESCRIPTION QTY.",
+        "Pos.",
+        "NO.",
+        "SUPPLIER NO.",
+        "SLC09090 CASE AND ACCESS.",
+        "/EJ 21100-554 ANTI VIBRATION CLIP 32 485 55-284-01 BLACK WIRE 1st im 19 55-046-75 CABLE SLEEVING 6-10 1st im 19 55-035-94 CABLE TIE 100mm 5 sv 19 MB4A CABLE TIE BASE 3 st 99 60817-097 CARD RETAINER 4 st 485 740-5215-1 CU20045SCPB-T23A 1st DISPLAY 332 HGCP21-sTD FILTER FOR DISPLAY 1 st 670 09002 FRONTPANEL 1 st 663 33-105-21 FUSE 0.5AT 5*20mm 1 st 19 33-160-07 FUSE HOLDER 1 st 19 55-300-50 GREEN/YELLOW WIRE 1st 50 cam 19 55-284-84 GREY WIRE 1st in 19 60817-053 GUIDE RAIL 16 sT 485 30118-410 HORIZONTAL RAIL 2 st 485 43-218-32 INLET 1 st 19 60817-061 INSULATING STRIP 2 st 485 161758 LEXAN DL1360-112250 1 sf FILM FOR PANEL 670 M6MA2 ,M2,5 M2,5 NUT 32 sv 255 MCSA2 ,M2,5*12 M2,5*12 SCREW 32 sT 255 P165458 MAIN SUPPLY CABLE 1 st 31 21100-464 MOUNTING FOR SCREW 8 ST MAX 14st 485 09009 PANEL 3TE 2 st 663 DRU05004 PANEL 6HP 2 sT MAX Sst 663 DRUO5003 PANEL FOR TRANSF.",
+        "1 sv 663 20842-750 RATIOPAC 1 st 485 30837-476 REAR RAIL 2 st 485 036673A RETAINING KIT, INLET 1 st 619 21100-379 SCREW FOR PANEL 8 ST MAX l4st 485 SLC09090 Datavagen 61 Telephone +46 31 68 15 30 Org.nr 556417-2269 S-436 32 Askim Telefax +4631 28 4496 Bankgiro 5853-0601  Sweden Telex 27804 RANATE S Postgiro 638 48 47-7"
+    ],
+    "144": [
+        " RANATEC INSTRUMENT AB  RIL / Ranatec AB ** PART LIST ** 155-AB3 941220 SID 2 PRODUCT , : PART NO DESCRIPTION QTY.",
+        "POS.",
+        "NO.",
+        "SUPPLIER NO.",
+        "\"s1c09090 ~= CASE AND ACCESS.",
+        "/EJ eee 48-931-03 SOLDER TERMINAL RING 1 st 19 DRM 3260*8 SPACER 8 sT 255 35-039-76 SWITCH 1 st 19 48-209-32 TERMINAL 2,5 CRIMP 2 st 19 48-224-25 TERMINAL 2,8 CRIMP 6 st 19 48-224-90 TERMINAL 4.8 CRIMP 5 sv 19 48-229-12 TERMINAL 6,3 CRIMP 1 st 19 48-225-16 TERMINAL 6,3 CRIMP 3 sT 19 30819-594 THREADED INSERT M2,5 4 sv 485 25565/3 TOROIDTRAFO 1st 291 181541B VOLTAGE SELECTOR 1 st 619 SLC09090 SLCO9090 Datavigen 61 Telephone +46 31 68 15 30 Org.nr 556417-2269 S-436 32 Askim Telefax +46 3128 4496 Bankgiro 5853-0601 Sweden Telex 27904 RANATE S Postgiro 638 48 47-7  97"
+    ],
+    "145": [
+        " RESTRICTED  RESTRICTED"
+    ]
+}

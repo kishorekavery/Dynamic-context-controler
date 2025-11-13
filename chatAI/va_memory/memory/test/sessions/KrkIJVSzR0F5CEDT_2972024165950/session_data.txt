@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["radar not working ", "Radar not rotating ", " Antenna not rotating "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["radar not working ", "radar not rotating ", "antenna not rotating "]}

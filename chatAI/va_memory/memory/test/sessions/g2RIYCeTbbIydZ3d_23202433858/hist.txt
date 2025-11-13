@@ -1,0 +1,1 @@
+{1: {'user': 'calculate bmi ', 'bot': ["Body Mass Index (BMI) is calculated by dividing a person's weight in kilograms by their height in meters squared. The formula is BMI = weight (kg) / height^2 (m). This calculation helps determine if a person is underweight, normal weight, overweight, or obese."]}}

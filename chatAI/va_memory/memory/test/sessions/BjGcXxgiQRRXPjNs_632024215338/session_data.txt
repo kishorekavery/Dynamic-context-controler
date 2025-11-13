@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["calculate bmi "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["calculate bmi "]}

@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["car parts ", "search engine "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["car parts ", "search engine "]}

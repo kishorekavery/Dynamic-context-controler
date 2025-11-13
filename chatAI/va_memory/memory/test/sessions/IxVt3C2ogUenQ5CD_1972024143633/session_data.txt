@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["antenna overheating ", "unusual noise from antenna ", "what must operating personnel not remain in a place where the heat produced by radiation can be felt ", "physical damage to antenna ", "no ", "yes ", "yes ", "yes ", "yes "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

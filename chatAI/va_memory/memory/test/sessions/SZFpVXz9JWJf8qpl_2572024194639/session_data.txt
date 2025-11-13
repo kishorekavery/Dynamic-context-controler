@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["unusual noise from antenna ", "unusual noise from antenna "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

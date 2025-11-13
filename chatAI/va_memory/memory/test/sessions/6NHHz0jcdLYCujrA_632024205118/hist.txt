@@ -1,0 +1,1 @@
+{1: {'user': 'search engine ', 'bot': ['A search engine is a web-based tool that allows users to search for information on the internet. Examples of search engines include Google, Bing, and Yahoo. Users can type in keywords or phrases, and the search engine will return relevant results from its database.']}}

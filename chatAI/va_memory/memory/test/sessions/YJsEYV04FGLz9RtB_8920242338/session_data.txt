@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["weekly schedule", "what is power and supply unit", "what is power and supply unit", "what is power and supply unit\n", "Hydralic powerunit", "power supply unit ", "what are the antenna weekly routines", "antenna daily routine "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

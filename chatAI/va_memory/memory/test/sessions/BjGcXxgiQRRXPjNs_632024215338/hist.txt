@@ -1,0 +1,1 @@
+{1: {'user': 'calculate bmi ', 'bot': ['To calculate BMI (Body Mass Index), divide your weight in kilograms by your height in meters squared. The formula is: BMI = weight (kg) / height^2 (m). A BMI below 18.5 is considered underweight, 18.5-24.9 is normal, 25-29.9 is overweight, and 30 or above is obese.']}}

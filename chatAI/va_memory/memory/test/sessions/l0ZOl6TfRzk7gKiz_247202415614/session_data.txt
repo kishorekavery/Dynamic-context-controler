@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["not rotating ", "not rotating ", "test vid for demo ", "test vid for demo ", "not rotating ", "radar not rotating ", "how to reset transmitter led "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

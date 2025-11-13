@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["test _ 1 ", "test data for image ", "test data for image ", "test data for image ", "test data for image "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

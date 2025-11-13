@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["airpress ", "yes ", "yes ", "radar not calibrating ", "software update required ", "software update required ", "yes ", "unusual noise from antenna "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

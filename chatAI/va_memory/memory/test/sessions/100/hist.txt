@@ -1,0 +1,1 @@
+{1: {'user': 'what is apple ', 'bot': ["Sorry, I couldn't get any answer from knowledge base."]}}

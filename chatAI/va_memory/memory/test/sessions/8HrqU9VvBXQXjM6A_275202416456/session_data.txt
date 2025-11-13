@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["transmitter start procedure ", "transmitter start procedure ", "transmitter start procedure ", "vision master  -  gps data to the aft v / m display ( kept in bridge )  not available ", "end of conversation "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

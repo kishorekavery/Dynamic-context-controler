@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["correlator failure ", "transmitter start procedure ", "transmitter start procedure "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

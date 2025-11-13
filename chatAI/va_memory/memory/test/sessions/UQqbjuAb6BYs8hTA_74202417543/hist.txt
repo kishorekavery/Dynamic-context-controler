@@ -1,0 +1,1 @@
+{1: {'user': 'fault detection ', 'bot': ["Sorry, can't get relevant information."]}}

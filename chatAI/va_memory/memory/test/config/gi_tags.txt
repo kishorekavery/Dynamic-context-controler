@@ -1,0 +1,14 @@
+{
+"quest1":["wat","what","when","why","who","how","where","which"],
+"quest2":["do","did","does","is","was","can","Could","may","should","are","were","shall","will","would","have","had"],
+"intro":["your name","about you","who are you","who is this","what are you"],
+"redirect":["urgent","connect to","customer support","executive","helpline","representative","talk to","speak to"],
+"good":["good","wow","wonderful","awesome","on you","of you","great","fantastic","wondering","happy","glad","nice"],
+"bad":["not","poor","disappoint","never","sad","unhappy","sick","bad","problem","complaint"],
+"reject":["nothing","no","n't","not","nup","nt","don't","cancel","wait","bye","later", "no", "definitely not", "nope", "never", "do not proceed", "you shall not", "i did not find the document", "i was not looking for this", "no indeed", "absolutely not", "most certainly not", "of course not", "under no circumstances", "by no means", "not at all", "negative", "not really", "no thanks", "nae", "nah", "no way", "nay","i am not happy"],
+"accept":["ya","yah","yup","yes","ok","sure","fine","go","submit","proceed","ahead", "sure", "okay", "ok", "please do", "please proceed", "of course", "definitely", "go ahead", "yes", "all right", "alright", "very well", "by all means", "certainly", "absolutely", "indeed", "affirmative", "in the affirmative", "agreed", "roger", "aye aye", "yeah", "yah", "yep", "yup", "uh-huh", "okey-dokey", "okey-doke", "surely","i am happy"],
+"greet":["hi","hello","wish","hey","good morning","good evening","good afternoon","good night"],
+"thank":["thanks","thank", "thank you", "thank u", "thk u", "take care"],
+"blind_ask":["favour","need","want","help","require","assistance","furher","more","some","answer"],
+"profile":["your","ur","you"]
+}

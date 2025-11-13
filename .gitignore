@@ -1,0 +1,32 @@
+.venv/
+TF_ENA~1
+
+# Large files
+*.gguf
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.egg-info/
+
+# Build artifacts
+dist/
+build/
+*.o
+*.so
+
+#file
+*.mov
+*.mp4
+*.MOV

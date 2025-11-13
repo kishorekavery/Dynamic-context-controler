@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["car engine images ", "car engine images ", "car engine images ", "car engine images ", "car engien parts "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["car engine images ", "car engine images ", "car engine images ", "car engine images ", "car engien parts "]}

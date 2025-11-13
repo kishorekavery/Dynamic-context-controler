@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["radar not working", "SDN redundant", "SDN redundant"], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["radar not working "]}

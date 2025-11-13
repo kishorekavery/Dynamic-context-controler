@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what do you know ", "top good ai companies in india "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": ["top good ai companies in india "]}

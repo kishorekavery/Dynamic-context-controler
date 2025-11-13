@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["txc - c ", "txc - c ", "transmitter start procedure "], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}
