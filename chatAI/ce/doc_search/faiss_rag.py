@@ -74,7 +74,7 @@ def search_faiss(query):
 
     if os.path.exists(index_path):
         faiss_db = FAISS.load_local(index_path, embeddings, allow_dangerous_deserialization=True)
-        results = faiss_db.similarity_search_with_score(query, k=1)
+        results = faiss_db.similarity_search_with_score(query, k=3)
         print("Search results with scores:", results)
 
         for doc, score in results:

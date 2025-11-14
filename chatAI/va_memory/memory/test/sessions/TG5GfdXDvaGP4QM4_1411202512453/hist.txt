@@ -1,0 +1,1 @@
+{1: {'user': 'what can you do ', 'bot': ['My knowledge is limited to the data/documents uploaded. Please talk to the application admin for more details.']}}

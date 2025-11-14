@@ -29,11 +29,7 @@ def embed(sentence):
 def convert_to_html(text):
     return markdown.markdown(text)
 
-system_prompt = """ 
-You are a helpful assistant, you will use the provided context to answer user questions.
-Read the given context before answering questions and think step by step. If you can not answer a user question based on 
-the provided context, inform the user.Provide a detailed answer to the question within 50 words.
-"""
+system_prompt = """You are a knowledgeable assistant designed to answer user queries based on relevant retrieved context. Carefully read the provided documents and generate clear, precise, and informative answers supported by the context. Avoid hallucinations and clearly indicate when information is not available."""
 
 def get_prompt_template(system_prompt=system_prompt, promptTemplate_type=None, history = None, current_query = None):
 
@@ -44,22 +40,31 @@ def get_prompt_template(system_prompt=system_prompt, promptTemplate_type=None, h
         history = False
 
     if promptTemplate_type == "llama":
-        B_INST, E_INST = "[INST]", "[/INST]"
-        B_SYS, E_SYS = "<<SYS>>\n", "\n<</SYS>>\n\n"
-        SYSTEM_PROMPT = B_SYS + system_prompt + E_SYS
+    #     B_INST, E_INST = "[INST]", "[/INST]"
+    #     B_SYS, E_SYS = "<<SYS>>\n", "\n<</SYS>>\n\n"
+        # SYSTEM_PROMPT = B_SYS + system_prompt + E_SYS
+        SYSTEM_PROMPT = system_prompt 
         if history:
             instruction = """
-            Context: {history} \n {context}
-            User: {question}"""
+            History: {history} \n
+            --------------------------------------------------------
+            \n Context: {context}
+            --------------------------------------------------------
+            \n
+            User: {question}\n
+            Response:"""
 
-            prompt_template = B_INST + SYSTEM_PROMPT + instruction + E_INST
+            prompt_template = SYSTEM_PROMPT + instruction 
             prompt = PromptTemplate(input_variables=["history", "context", "question"], template=prompt_template)
         else:
             instruction = """
-            Context: {context}
-            User: {question}"""
+            Context: {context} \n
+            --------------------------------------------------------
+            \n
+            User: {question}\n
+            Response:"""
 
-            prompt_template = B_INST + SYSTEM_PROMPT + instruction + E_INST
+            prompt_template = SYSTEM_PROMPT + instruction 
             prompt = PromptTemplate(input_variables=["context", "question"], template=prompt_template)
     elif promptTemplate_type == "mistral":
         B_INST, E_INST = "<s>[INST] ", " [/INST]"

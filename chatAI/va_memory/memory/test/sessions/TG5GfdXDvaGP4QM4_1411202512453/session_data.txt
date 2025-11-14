@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what can you do ?", "what is python", "explain python", "What is attention mechanism in transformers"], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

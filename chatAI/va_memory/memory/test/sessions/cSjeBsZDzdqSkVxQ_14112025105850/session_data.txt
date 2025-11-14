@@ -1,0 +1,1 @@
+{"stage": 0, "recall": 0, "queries": ["what is apple", "what is apple", "what is attention mechanism", "what is attention meachanism", "explain attention mechanism"], "unanswered": [], "answered": [], "refused": [], "accepted": [], "rejected": [], "skipped": [], "non-domain": []}

@@ -388,8 +388,8 @@ def search(user_query, userid, bot_name, sessionid, gender, doc_index, domain_da
                 history = {'llm_response': []}
 
             # Determine the past response
-            past_response = history['llm_response'][-1] if history['llm_response'] else response
-            print("past_response--->",past_response)
+            # past_response = history['llm_response'][-1] if history['llm_response'] else response
+            # print("past_response--->",past_response)
 
             
 
@@ -547,11 +547,12 @@ def search(user_query, userid, bot_name, sessionid, gender, doc_index, domain_da
                 #     search_result['chat'] = ["2nd API CALL"]
                 else:
                     print("query to llm------------>", combined_query)
+
                     print("summary---->",summary_data)
-                    print('Past_response--->',past_response)
-                    print("1")
-                    llm_response = invoke_llm(summary_data, combined_query, past_response = str(past_response))
-                    print("2")
+                    # print('Past_response--->',past_response)
+                    print("org_query---->",org_query)
+                    # llm_response = invoke_llm(summary_data, combined_query, past_response = str(past_response))
+                    llm_response = invoke_llm(summary_data, org_query)
                     
                     # llm_response = conversational_rag_chain.invoke(    
                     #                         {"input": combined_query[-1]},
@@ -562,13 +563,9 @@ def search(user_query, userid, bot_name, sessionid, gender, doc_index, domain_da
                 
                     search_result['chat'] = [pre_text
                                             +"<p>"+convert_to_html(str(llm_response))+"</p>"]
-                    print("3")
                     search_result['api_handler_id'] = 2
-                    print("4")
                     search_result['mr_data']['llm_response'] = str(llm_response)
-                    print("5")
-                    logging(session,session_file,feedback,feedback_file);
-                    print("6")
+                    logging(session,session_file,feedback,feedback_file)
                     
                     # search_log = fileHandler (search_log_file,'r').read()
                     # if search_log == "{}":

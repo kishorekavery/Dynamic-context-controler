@@ -66,7 +66,7 @@ llm = LlamaCpp(model_path=model_path
 
 
 
-def invoke_llm(context, query, past_response):
+def invoke_llm(context, query, past_response = ""):
     pt = get_prompt_template(promptTemplate_type = "llama", history = past_response, current_query = query)
     # context = summarize(context)
     try:
